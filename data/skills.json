@@ -1047,8 +1047,8 @@
     "Ask Claude to perform a migration or analysis task. Example prompts:",
     "migrate .NET Framework to .NET 8"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Migrate, modernize, and upgrade codebases to AWS. Transforms .NET Framework to .NET 8/10, mainframe COBOL to Java, VMware VMs to EC2, SQL Server to Aurora, and upgrades Java/Python/Node.js versions and AWS SDKs. AWS Transform - continuous modernization analyzes codebases for tech debt, security issues, and upgrade opportunities, then remediates them."
+   "descriptionOriginal": "Migrate, modernize, and upgrade codebases to AWS. Transforms .NET Framework to .NET 8/10, mainframe COBOL to Java, VMware VMs to EC2, SQL Server to Aurora, and upgrades Java/Python/Node.js versions and AWS SDKs. AWS Transform - continuous modernization analyzes codebases for tech debt, security issues, and upgrade opportunities, then remediates them.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "community:aws-skills",
@@ -2087,8 +2087,8 @@
     "Install the plugin, run /claude-security, and choose an option.",
     "covers the whole repository, including code you didn't write"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Find and fix vulnerabilities before attackers exploit them. A team of agents maps your code, hunts for exploitable flaws and challenges every finding, so you spend your time on real bugs. Get patches analyzed by a panel of agents, and apply them when you choose. Triage other scanners' results, build a threat model, review pull requests with a GitHub Action, and see your hosted Claude Security findings."
+   "descriptionOriginal": "Find and fix vulnerabilities before attackers exploit them. A team of agents maps your code, hunts for exploitable flaws and challenges every finding, so you spend your time on real bugs. Get patches analyzed by a panel of agents, and apply them when you choose. Triage other scanners' results, build a threat model, review pull requests with a GitHub Action, and see your hosted Claude Security findings.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "official:claude-api",
@@ -9106,8 +9106,8 @@
    "installs": 0,
    "maker": "Steadybit",
    "about": [],
-   "firstSeen": "2026-11-28",
-   "descriptionOriginal": "Explore your systems, assess service reliability, design and run chaos experiments, and explain experiment runs in Steadybit."
+   "descriptionOriginal": "Explore your systems, assess service reliability, design and run chaos experiments, and explain experiment runs in Steadybit.",
+   "firstSeen": "2026-11-28"
   },
   {
    "id": "marketplace:streaming-skills-plugin",
@@ -9690,8 +9690,8 @@
    "about": [
     "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products."
+   "descriptionOriginal": "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "community:twitter-algorithm-optimizer",
@@ -10624,7 +10624,7 @@
   "marketplace:catalyst-by-zoho",
   "marketplace:document-skills"
  ],
- "updated": "2026-11-28T00:10:54.887051+00:00",
+ "updated": "2026-11-28T22:33:34.397088+00:00",
  "tonight": {
   "date": "2026-11-28",
   "id": "marketplace:document-skills",
