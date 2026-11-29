@@ -2575,7 +2575,7 @@
    "description": "Contentstudio voor het beheren van thought leadership-inhoud met een visuele editor, Claude Code-skills en hulpprogrammascripts.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/content-studio",
-   "source": "https://github.com/techwolf-ai/ai-first-toolkit/tree/ac797fb18a75f7b584f67074a0c7b6ef9c03bd84/plugins/content-studio",
+   "source": "https://github.com/techwolf-ai/ai-first-toolkit/tree/2ee78415674eaaead2082a55691b68ffb1003e87/plugins/content-studio",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -5576,8 +5576,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics."
+   "descriptionOriginal": "Price bonds, analyze yield curves, evaluate FX carry trades, value options, and build macro dashboards using LSEG financial data and analytics.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:lua-lsp",
@@ -6785,9 +6785,9 @@
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/oracledb",
    "source": "https://github.com/gemini-cli-extensions/oracledb",
-   "verified": false,
+   "verified": true,
    "installs": 460,
-   "maker": "Google LLC",
+   "maker": "",
    "about": [
     "Connect, query, and interact with Oracle Databases and their data."
    ],
@@ -9658,8 +9658,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "The first official TRES Finance plugin for Claude Code — blockchain accounting workflows, ledger management, and transaction analysis. Connects to the hosted TRES Finance MCP server; collects no usage telemetry. Privacy: https://tres.finance/privacy-policy/"
+   "descriptionOriginal": "The first official TRES Finance plugin for Claude Code — blockchain accounting workflows, ledger management, and transaction analysis. Connects to the hosted TRES Finance MCP server; collects no usage telemetry. Privacy: https://tres.finance/privacy-policy/",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:twelvelabs",
@@ -9712,7 +9712,7 @@
    "description": "TypeScript/JavaScript-taalserver voor verbeterde code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/typescript-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/typescript-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/typescript-lsp",
    "verified": true,
    "installs": 212522,
    "maker": "",
@@ -10622,12 +10622,13 @@
   "marketplace:regulatory-legal",
   "marketplace:noibu",
   "marketplace:catalyst-by-zoho",
-  "marketplace:document-skills"
+  "marketplace:document-skills",
+  "marketplace:oak-national-academy"
  ],
- "updated": "2026-11-28T22:33:34.397088+00:00",
+ "updated": "2026-11-29T22:49:04.831826+00:00",
  "tonight": {
-  "date": "2026-11-28",
-  "id": "marketplace:document-skills",
+  "date": "2026-11-29",
+  "id": "marketplace:oak-national-academy",
   "text": [],
   "textOriginal": []
  }
