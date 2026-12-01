@@ -1,6 +1,147 @@
 {
  "editions": [
   {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.333",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.333",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+     "published": "2026-11-30T22:30:49+00:00",
+     "summary": "REVIEW.md-ondersteuning toegevoegd aan `/code-review`: lokale beoordelingen volgen nu de root REVIEW.md op de standaardvertakking van uw repository · De mogelijkheid toegevoegd voor Claude om één actieve agent van een workflow te stoppen terwijl de anderen doorgaan · Gateway: `error.details.error_code toegevoegd:…",
+     "bullets": [
+      "REVIEW.md-ondersteuning toegevoegd aan `/code-review`: lokale beoordelingen volgen nu de root REVIEW.md op de standaardvertakking van uw repository",
+      "De mogelijkheid voor Claude toegevoegd om één actieve agent van een workflow te stoppen terwijl de anderen doorgaan",
+      "Gateway: `error.details.error_code: spend_limit_reached` toegevoegd aan de 429 voor de bereikte bestedingslimiet van een gebruiker",
+      "`CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` toegevoegd om een langzame PowerShell-parser te stoppen voordat de nieuwe poging begint, zodat de twee niet samen worden uitgevoerd",
+      "Er is een melding toegevoegd wanneer een vastgehouden bericht van een andere sessie onbeantwoord verloopt",
+      "Zelfgehoste runner: Een eenmalige melding toegevoegd aan een subagent die wordt hervat door een nieuw Claude Code-proces, op elke runner, dat eerdere niet-gepushte bestandswijzigingen mogelijk verdwenen zijn",
+      "Een `Runs`-lijst toegevoegd aan `claude plugin validate` voor de opdrachten en servers die de eigen bestanden van een plug-in of marktplaats noemen",
+      "Er is een ingebouwd tabblad toegevoegd aan `/plugin` dat de ingebouwde plug-ins per groep weergeeft met gewone namen, en de plug-ins laat zien waarvan de instellingen van uw organisatie zijn vergrendeld of uitgeschakeld"
+     ],
+     "titleOriginal": "claude-code v2.1.333",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Geverifieerde Amerikaanse cyberverdedigers uit de publieke sector kunnen nu verborgen kwetsbaarheden vinden en oplossen met Claude Mythos in AWS GovCloud",
+     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+     "published": "2026-11-30T00:00:00+00:00",
+     "summary": "Geverifieerde beveiligingsteams uit de publieke sector kunnen nu Claude Mythos 5.2, Opus 5.5 en Sonnet 5.5 gebruiken voor cyberverdediging, beschikbaar in AWS GovCloud (VS).",
+     "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
+     "titleOriginal": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:K2IxihMHFZ8",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Samen met Claude een bedrijf starten",
+     "url": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
+     "published": "2026-11-30T17:34:01+00:00",
+     "summary": "Vraag Claude voordat je je startup bouwt om ertegen te protesteren. Het draaiboek van onze oprichter verdeelt het bouwen van een startup in vier fasen: idee, MVP, lancering en schaal. Ze hebben allemaal iets te bewijzen voordat je verder gaat, en deze video laat zien wat je Claude bij elk ervan moet vragen.",
+     "image": "https://i.ytimg.com/vi/K2IxihMHFZ8/hqdefault.jpg",
+     "videoId": "K2IxihMHFZ8",
+     "titleOriginal": "Starting a company with Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Claude-projecten zijn nu in bèta voor Team- en Enterprise-abonnementen",
+     "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+     "published": "2026-11-30T00:00:00+00:00",
+     "summary": "Claude-projecten bevinden zich in de bètafase van Team- en Enterprise-abonnementen, zodat leden grotere projecten met Claude kunnen uitvoeren, van onderzoek en documenten tot code.",
+     "image": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&amp;w=2388&amp;h=1254&amp;fit=crop",
+     "titleOriginal": "Claude projects now in beta on Team and Enterprise plans",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50698797",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Mensen melden dat Claude alle ML-gerelateerde projecten/taken saboteert",
+     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+     "published": "2026-11-30T12:09:28+00:00",
+     "summary": "1054 punten · 353 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50698797",
+     "score": 1054,
+     "titleOriginal": "People report Claude sabotages any ML-related projects/tasks",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:I2uKGtp57r8",
+     "kind": "video",
+     "source": "Cole Medin",
+     "title": "Hoe Anthropic Claude Code daadwerkelijk gebruikt bij hun moeilijkste problemen (kopieer dit)",
+     "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
+     "published": "2026-11-30T16:34:02+00:00",
+     "summary": "Open een Revolut Business-account en ontvang een welkomstbonus van $ 200: https://get.revolut.com/Kjth/nn8ax572 Anthropic liet zojuist zien hoe ze Claude Code en hun eigen AI-softwarefabriek gebruikten om het meest kritieke deel van hun infrastructuur van Python naar Rust te migreren. Ik leg uit waarom...",
+     "image": "https://i.ytimg.com/vi/I2uKGtp57r8/hqdefault.jpg",
+     "videoId": "I2uKGtp57r8",
+     "titleOriginal": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50707834",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Eerste beoordeling van de bevindingen van Anthropic op het gebied van roostercryptografie",
+     "url": "https://cirg.org/statements/1/",
+     "published": "2026-11-30T22:55:32+00:00",
+     "summary": "542 punten · 289 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50707834",
+     "score": 542,
+     "titleOriginal": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:hW-DwhEY8FA",
+     "kind": "video",
+     "source": "Wes Roth",
+     "title": "Anthropic heeft zojuist een EMERGENCY-paneel geactiveerd...",
+     "url": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
+     "published": "2026-11-30T05:31:54+00:00",
+     "summary": "Een noodpanel van cryptografie-experts komt bijeen om in het geheim \"Anthropic\" te bespreken... GERELATEERDE VIDEO'S: De AI-wiskundedoorbraakweek en Factoring in P-geruchten (HOLY S*** HOLY S*** HOLY S*** HOLY S*** HOLY S***): https://www.youtube.com/watch?v=RlemAajyNrQ Anthropic en Claude's...",
+     "image": "https://i.ytimg.com/vi/hW-DwhEY8FA/hqdefault.jpg",
+     "videoId": "hW-DwhEY8FA",
+     "titleOriginal": "Anthropic just triggered an EMERGENCY panel...",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:8FZPXup49MQ",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Anthropic heeft zojuist de volgende Claude uitgesteld",
+     "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
+     "published": "2026-11-30T15:49:55+00:00",
+     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=anthropic-delays-next-claude&sl=yt_anthropic-delays-next-claude Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
+     "image": "https://i.ytimg.com/vi/8FZPXup49MQ/hqdefault.jpg",
+     "videoId": "8FZPXup49MQ",
+     "titleOriginal": "Anthropic Just Delayed the Next Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:vQx0NAkGtnQ",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Anthropic heeft zojuist het volgende Claude-model uitgesteld",
+     "url": "https://www.youtube.com/watch?v=vQx0NAkGtnQ",
+     "published": "2026-11-30T14:32:58+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/vQx0NAkGtnQ/hqdefault.jpg",
+     "videoId": "vQx0NAkGtnQ",
+     "titleOriginal": "Anthropic Just Delayed the Next Claude Model",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "items": [
     {
@@ -1582,63 +1723,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-08",
-   "items": [
-    {
-     "id": "hn:50410107",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Dag Claude, hallo Pi",
-     "url": "https://caleb.software/posts/claude-to-pi.html",
-     "published": "2026-11-08T03:11:48+00:00",
-     "summary": "623 punten · 401 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50410107",
-     "score": 623,
-     "titleOriginal": "Goodbye Claude, hello Pi",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50407882",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Claude Code's \"Don't Ask Again\" onthult wachtwoorden in 1.122 openbare GitHub-bestanden",
-     "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-     "published": "2026-11-07T20:45:32+00:00",
-     "summary": "540 punten · 384 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50407882",
-     "score": 540,
-     "titleOriginal": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xqtwu0",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "claudisme",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xqtwu0/claudism/",
-     "published": "2026-11-08T08:48:23+00:00",
-     "summary": "ingediend door /u/Pulku [link] [opmerkingen]",
-     "image": "https://preview.redd.it/ugolw8isqc0i1.jpeg?width=640&crop=smart&auto=webp&s=db9a9a56055c8ee3b3b4d63a0eec9006b345e126",
-     "score": 100,
-     "titleOriginal": "claudism",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xqp0p0",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "Ik heb een oneindige, zichzelf ontwikkelende achterkamer gebouwd met Opus 5.5. Zelfs ik weet niet meer wat erin zit",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xqp0p0/i_built_an_infinite_selfevolving_backrooms_with/",
-     "published": "2026-11-08T03:46:59+00:00",
-     "summary": "Ik heb een oneindig, zichzelf ontwikkelend Backrooms-spel gebouwd dat je in je browser kunt spelen: dimension9.space Opus 5.5 volgt een beklijvende richtlijn die ik ervoor heb geschreven: blijf deze wereld bouwen. Nieuwe kamers, personages, entiteiten en ervaringen blijven verschijnen, en zelfs als de maker weet ik het niet…",
-     "image": "https://external-preview.redd.it/bjU2enBoYmM4YjBpMQ5tC54ykbnPKKlcSm1anYW5ziIHpZaXTmlaBVatTEnb.png?width=640&crop=smart&auto=webp&s=c352e1bc5d3bb8a4d37a0d8116a5bc4bab73c621",
-     "score": 99,
-     "titleOriginal": "I built an infinite, self-evolving Backrooms with Opus 5.5. Even I don’t know what’s in it anymore",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2018,6 +2102,7 @@
     "https://claude.com/resources/articles/claude-model-and-effort-level-in-claude-code",
     "https://claude.com/resources/articles/claude-models-explained-choosing-the-best-model-for-your-use-case",
     "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
     "https://claude.com/resources/articles/claude-now-available-in-microsoft-365-copilot",
     "https://claude.com/resources/articles/claude-now-works-in-google-docs-sheets-and-slides",
     "https://claude.com/resources/articles/claude-on-google-cloud-fedramp-high",
@@ -2025,6 +2110,7 @@
     "https://claude.com/resources/articles/claude-platform-compliance-api",
     "https://claude.com/resources/articles/claude-platform-on-aws",
     "https://claude.com/resources/articles/claude-powered-artifacts",
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
     "https://claude.com/resources/articles/claude-security-public-beta",
     "https://claude.com/resources/articles/claude-tag-guide-for-startups",
@@ -2092,7 +2178,7 @@
     "https://claude.com/resources/articles/how-anthropic-uses-claude-marketing",
     "https://claude.com/resources/articles/how-anthropics-business-development-team-uses-claude-to-run-inbound-and-outbound-at-scale",
     "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers",
-    "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-cowork-to-automate-reporting-and-campaign-builds",
+    "https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
     "https://claude.com/resources/articles/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents",
     "https://claude.com/resources/articles/how-block-orchestrates-claude-fable-across-thousands-of-pull-requests",
     "https://claude.com/resources/articles/how-brex-improves-code-quality-and-productivity-with-claude-code",
@@ -2253,6 +2339,7 @@
    "gh:anthropics/claude-code:v2.1.330",
    "gh:anthropics/claude-code:v2.1.331",
    "gh:anthropics/claude-code:v2.1.332",
+   "gh:anthropics/claude-code:v2.1.333",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2328,6 +2415,10 @@
    "hn:50676390",
    "hn:50691466",
    "hn:50692564",
+   "hn:50693649",
+   "hn:50698797",
+   "hn:50701252",
+   "hn:50707834",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2641,8 +2732,11 @@
    "web:https://claude.com/resources/articles/claude-enterprise-security-updates",
    "web:https://claude.com/resources/articles/claude-for-manufacturing",
    "web:https://claude.com/resources/articles/claude-meetings",
+   "web:https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "web:https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
    "web:https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "web:https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+   "web:https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
    "web:https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
    "web:https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
    "web:https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
@@ -2744,6 +2838,7 @@
    "yt:6a1QSJlsYpU",
    "yt:80fV5H-Wc_4",
    "yt:8Aoq6mJeAXI",
+   "yt:8FZPXup49MQ",
    "yt:8Pg6G5h05hk",
    "yt:8nh1dcH4uJU",
    "yt:9GtcbnmldcY",
@@ -2772,11 +2867,13 @@
    "yt:Gy1jSeSzAhk",
    "yt:H7KruLVX2Rk",
    "yt:I0Fasi1-teQ",
+   "yt:I2uKGtp57r8",
    "yt:ICGS7LlRfpI",
    "yt:INGOC6-LLv0",
    "yt:IeW7DDQeTgU",
    "yt:JDsFHmq9hlA",
    "yt:JFoMJ17MOOA",
+   "yt:K2IxihMHFZ8",
    "yt:MkeKXJzJo98",
    "yt:MnW6mm_dHpM",
    "yt:Mrl_jKJ3VtA",
@@ -2831,6 +2928,7 @@
    "yt:fdtkh30oFA8",
    "yt:gNMN-7D9130",
    "yt:h76wUNmRqxc",
+   "yt:hW-DwhEY8FA",
    "yt:hc34VXRoX7s",
    "yt:i2TQy33mYhE",
    "yt:iF5IWjOWcA4",
@@ -2860,13 +2958,14 @@
    "yt:tcb5q_6jwvY",
    "yt:uJuxenfe-NU",
    "yt:uVS88gnaxcg",
+   "yt:vQx0NAkGtnQ",
    "yt:vdYynH177h0",
    "yt:xOiPjXvj49Y",
    "yt:xjX3jESpZqs",
    "yt:z7cNbsr3b5s",
    "yt:zTfpVoIT03s"
   ],
-  "last_run": "2026-11-29T22:48:38.336624+00:00"
+  "last_run": "2026-12-01T07:11:11.556278+00:00"
  },
- "generated": "2026-11-29T22:48:38.336624+00:00"
+ "generated": "2026-12-01T07:11:11.556278+00:00"
 }

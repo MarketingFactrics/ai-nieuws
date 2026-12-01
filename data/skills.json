@@ -1031,6 +1031,36 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:aws-startup-advisor-aws",
+   "name": "AWS Startup Advisor",
+   "origin": "marketplace",
+   "description": "AWS Startup Advisor plaatst een AWS Startups Solutions Architect in uw codeerassistent. Het beveelt de kleinste architectuur aan die bij uw podium, credits en team past, kan deze vervolgens ondersteunen, u migreren van Azure, Google Cloud, Heroku of Render, uw modelaanroepen naar Amazon Bedrock verplaatsen en productie-incidenten onderzoeken. Het beantwoordt ook uw vragen over het in aanmerking komen van AWS Activate-credits en vindt opstartaanbiedingen waar u gebruik van kunt maken.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/aws-startup-advisor-aws",
+   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/66ed933fc12781fcc4d5a99e21df33330234d1a6/plugins/aws-startup-advisor",
+   "verified": true,
+   "installs": 0,
+   "maker": "Amazon Web Services",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "AWS Startup Advisor puts an AWS Startups Solutions Architect in your coding assistant. It recommends the smallest architecture that fits your stage, credits, and team, then can scaffold it, migrate you from Azure, Google Cloud, Heroku, or Render, move your model calls to Amazon Bedrock, and investigate production incidents. It also answers your AWS Activate credits eligibility questions and finds startup offers you can use."
+  },
+  {
+   "id": "marketplace:aws-startups-solution-architecture",
+   "name": "AWS Startups Solution Architecture",
+   "origin": "marketplace",
+   "description": "Technische AWS-oplossingen voor de problemen waar startups mee vastlopen, van het AWS Startups Solution Architecture-team. SaaS-isolatie voor meerdere tenants wordt afgedwongen in IAM in plaats van in applicatiecode, en er wordt een beoordelingsagent zoals een LLM-reviewer binnen een CI-pad uitgevoerd. Opstarten betekent hier dat de technische beperkingen opstartbeperkingen zijn: geen speciaal platform of beveiligingsteam, een kostenplafond dat iemands landingsbaan is, en een deadline die een financieringsmijlpaal is. Tekent alle algemene AWS-servicedieptes",
+   "category": "Security",
+   "url": "https://claude.com/marketplace/plugins/aws-startups-solution-architecture",
+   "source": "https://github.com/awslabs/startups/tree/8bf656a55e3bf79a5d8118740d23a0d1281005d7/solution-architecture/plugins/aws-startups-solution-architecture",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Technical AWS solutions for the problems startups get stuck on, from the AWS Startups Solution Architecture team. Multi-tenant SaaS isolation enforced in IAM rather than application code, and running a judgment agent such as an LLM reviewer inside a CI path. Startup here means the technical constraints are startup constraints: no dedicated platform or security team, a cost ceiling that is someone's runway, and a deadline that is a funding milestone. Draws all general-purpose AWS service depth"
+  },
+  {
    "id": "marketplace:aws-transform",
    "name": "AWS Transform",
    "origin": "marketplace",
@@ -1794,8 +1824,8 @@
    "installs": 0,
    "maker": "Chattermill",
    "about": [],
-   "firstSeen": "2026-11-27",
-   "descriptionOriginal": "Connect your AI agent to Chattermill customer feedback. Includes the Chattermill MCP server (sign in with your Chattermill account) and the chattermill-best-practices skill, which covers discovery, filters and deep links back into the app."
+   "descriptionOriginal": "Connect your AI agent to Chattermill customer feedback. Includes the Chattermill MCP server (sign in with your Chattermill account) and the chattermill-best-practices skill, which covers discovery, filters and deep links back into the app.",
+   "firstSeen": "2026-11-27"
   },
   {
    "id": "marketplace:chdb",
@@ -1939,6 +1969,21 @@
    ],
    "descriptionOriginal": "Circleback conversational context integration. Search and access meetings, emails, calendar events, and more.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:citellm",
+   "name": "CiteLLM",
+   "origin": "marketplace",
+   "description": "Antwoorden uit uw pdf's, geciteerd naar de exacte passage en gemarkeerd in een interactieve viewer.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/citellm",
+   "source": "https://github.com/superdocsio/citellm-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Superdocs",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Answers from your PDFs, cited to the exact passage and highlighted in an interactive viewer."
   },
   {
    "id": "marketplace:ckeditor",
@@ -2698,6 +2743,36 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:creparser-deal-review",
+   "name": "CREparser Deal Review",
+   "origin": "marketplace",
+   "description": "Bekijk huurlijsten, T12's, aanbiedingsnota's, leningen en huurcontracten voor screening en due diligence, waarbij elk cijfer wordt vermeld op de bronpagina of cellen. Inclusief lease-abstractie, dus CREparser Lease Abstraction is er niet naast nodig.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/creparser-deal-review",
+   "source": "https://github.com/superdocsio/creparser-deals-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Superdocs",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Review rent rolls, T12s, offering memoranda, loans and leases for screening and due diligence, with every figure cited to its source page or cells. Includes lease abstraction, so CREparser Lease Abstraction is not needed alongside it."
+  },
+  {
+   "id": "marketplace:creparser-lease-abstraction",
+   "name": "CREparser Lease Abstraction",
+   "origin": "marketplace",
+   "description": "Vat huurovereenkomsten voor commercieel onroerend goed samen in sleutelvoorwaarden, huurschema's, kritieke data en risicovlaggen, waarbij elke term is gekoppeld aan de gemarkeerde clausule in de pdf.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/creparser-lease-abstraction",
+   "source": "https://github.com/superdocsio/creparser-leases-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Superdocs",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Abstract commercial real estate leases into key terms, rent schedules, critical dates and risk flags, with every term linked to its highlighted clause in the PDF."
+  },
+  {
    "id": "marketplace:crossbeam-skills",
    "name": "Crossbeam Skills",
    "origin": "marketplace",
@@ -2808,7 +2883,7 @@
    "id": "marketplace:customer-io",
    "name": "Customer.io",
    "origin": "marketplace",
-   "description": "Verbind Claude met Customer.io met de officiële MCP-connector, plus skills en slash-opdrachten voor Journeys, Pipelines, Design Studio en SDK-installatie.",
+   "description": "Verbind Claude met Customer.io met de officiële MCP-connector: bouw en analyseer automatiseringen, segmenten en profielen in Journeys, stel e-mails van Design Studio op, voeg de SDK's toe aan uw apps en stel integraties in met uw datawarehouse, CRM en andere tools. Nieuw bij Customer.io? Maak uw account aan terwijl u verbinding maakt.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/customer-io",
    "source": "https://github.com/customerio/claude-plugin",
@@ -2816,8 +2891,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "descriptionOriginal": "Connect Claude to Customer.io with the official MCP connector, plus skills and slash commands for Journeys, Pipelines, Design Studio, and SDK setup.",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Connect Claude to Customer.io with the official MCP connector: build and analyze automations, segments and profiles in Journeys, draft Design Studio emails, add the SDKs to your apps, and set up integrations with your data warehouse, CRM and other tools. New to Customer.io? Create your account while you connect."
   },
   {
    "id": "marketplace:cwc-makers",
@@ -3170,7 +3245,7 @@
    "description": "Versnel ontwerpworkflows: kritiek, ontwerpsysteembeheer, UX-schrijven, toegankelijkheidsaudits, onderzoekssynthese en overdracht van dev. Van verkenning tot pixel-perfecte specificaties.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/design",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/0e0fcacddcc892eb92a1b7873ff9d68159c47571/design",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/0f9465302d18cc503f46846404d270678dc2e971/design",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -4045,6 +4120,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:form-creator",
+   "name": "Form Creator",
+   "origin": "marketplace",
+   "description": "Bouw enquêtes, registratie- en RSVP-formulieren en feedbackformulieren. Bekijk formulieren en analyseer antwoorden.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/form-creator",
+   "source": "https://github.com/jotform/mcp-server/tree/07213a68e06e3311f82319d39e35e29f026e4438/integrations/claude/form-creator",
+   "verified": true,
+   "installs": 0,
+   "maker": "Jotform Inc.",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Build surveys, registration and RSVP forms, and feedback forms. Preview forms and analyze responses."
+  },
+  {
    "id": "marketplace:form-io",
    "name": "Form.io",
    "origin": "marketplace",
@@ -4213,6 +4303,21 @@
    "about": [],
    "descriptionOriginal": "Safety for Agents - Agent Detection & Response (ADR) for AI agents",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:getsearchablepdf",
+   "name": "GetSearchablePDF",
+   "origin": "marketplace",
+   "description": "Zet gescande PDF's en afbeeldingen om in doorzoekbare PDF's met selecteerbare, kopieerbare tekst.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/getsearchablepdf",
+   "source": "https://github.com/superdocsio/getsearchablepdf-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Superdocs",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Turn scanned PDFs and images into searchable PDFs with selectable, copyable text."
   },
   {
    "id": "community:git-pushing",
@@ -4700,6 +4805,21 @@
    ],
    "descriptionOriginal": "HyperFrames by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceov...",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:idc-quanta",
+   "name": "IDC Quanta",
+   "origin": "marketplace",
+   "description": "IDC-marktinformatie en technologiesourcing in Claude, gebaseerd op live IDC-gegevens met geciteerde bronnen. Vraag naar de omvang en prognoses van de markt, het aandeel en de rangschikking van leveranciers, IT-uitgaven, MarketScape-positionering en concurrentiestrategie, of krijg hulp bij het kiezen van een technologie: vereisten, een gescoorde shortlist van leveranciers, een RFP en voorbereiding van onderhandelingen. Vereist een IDC-abonnement.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/idc-quanta",
+   "source": "https://github.com/idc-research/idc-quanta/tree/45c5a041f03137a377a451fae2e933080003af94/idc-quanta",
+   "verified": true,
+   "installs": 0,
+   "maker": "IDC",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "IDC market intelligence and technology sourcing in Claude, grounded in live IDC data with cited sources. Ask about market size and forecasts, vendor share and rankings, IT spending, MarketScape positioning and competitive strategy, or get help choosing a technology: requirements, a scored vendor shortlist, an RFP, and negotiation preparation. Requires an IDC subscription."
   },
   {
    "id": "marketplace:idmp-plugin",
@@ -5599,6 +5719,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:lucid",
+   "name": "Lucid",
+   "origin": "marketplace",
+   "description": "Maak Lucidchart-diagrammen, vind heldere documenten en elimineer het wisselen van context.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/lucid",
+   "source": "https://github.com/lucidsoftware/lucid-mcp-server/tree/31763842451d3b62a78e1c959fe7b558d6065bdd/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lucid Software",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Create Lucidchart diagrams, find Lucid documents, and eliminate context switching."
+  },
+  {
    "id": "marketplace:lumen",
    "name": "Lumen",
    "origin": "marketplace",
@@ -6064,7 +6199,7 @@
    "description": "Deze gratis tool beoordeelt het gebruik, de geografie en de factureringsgegevens van uw huidige cloudprovider om AWS-services en -prijzen te schatten en te vergelijken, en beveelt migratie of voortgezet gebruik van uw huidige provider aan. Ondersteunt GCP- en Heroku-migraties. De AWS-prijzen zijn gebaseerd op de huidige gepubliceerde prijzen en kunnen in de loop van de tijd variëren. De tool kan een .migration-map genereren met vergelijkings- en migratie-uitvoeringsgegevens, die u na voltooiing kunt verwijderen of kunt gebruiken om naar AWS te migreren.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/migration-to-aws",
-   "source": "https://github.com/awslabs/startups/tree/d124bd4bd9cae2ae66e2e2907ad29b6301882858/migrate/plugins/migration-to-aws",
+   "source": "https://github.com/awslabs/startups/tree/8bf656a55e3bf79a5d8118740d23a0d1281005d7/migrate/plugins/migration-to-aws",
    "verified": true,
    "installs": 2370,
    "maker": "",
@@ -6074,8 +6209,8 @@
     "(parse Terraform files to inventory GCP resources),",
     "(gather migration requirements via a structured questionnaire),"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "This no-cost tool assesses your current cloud provider's usage, geography, and billing data to estimate and compare AWS services and pricing, and recommends migration or continued use of your current provider. Supports GCP and Heroku migrations. AWS pricing is based on current published pricing and may vary over time. The tool may generate a .migration folder containing comparison and migration execution data, which you may delete upon completion or use to migrate to AWS."
+   "descriptionOriginal": "This no-cost tool assesses your current cloud provider's usage, geography, and billing data to estimate and compare AWS services and pricing, and recommends migration or continued use of your current provider. Supports GCP and Heroku migrations. AWS pricing is based on current published pricing and may vary over time. The tool may generate a .migration folder containing comparison and migration execution data, which you may delete upon completion or use to migrate to AWS.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:mintlify",
@@ -6521,6 +6656,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:nimbus-land",
+   "name": "Nimbus Land",
+   "origin": "marketplace",
+   "description": "Implementeer, inspecteer en bedien uw Nimbus Land-apps van Claude: de Nimbus Land-connector plus een skill voor de nimbus CLI.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/nimbus-land",
+   "source": "https://github.com/nimbus-land/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Nimbus Land",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Deploy, inspect and operate your Nimbus Land apps from Claude: the Nimbus Land connector plus a skill for the nimbus CLI."
+  },
+  {
    "id": "marketplace:noibu",
    "name": "Noibu",
    "origin": "marketplace",
@@ -6806,8 +6956,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-11-19",
-   "descriptionOriginal": "Discover APIs using Postman Orbit, an agent-friendly search API designed for AI-powered app design."
+   "descriptionOriginal": "Discover APIs using Postman Orbit, an agent-friendly search API designed for AI-powered app design.",
+   "firstSeen": "2026-11-19"
   },
   {
    "id": "marketplace:ory-agent-plugin",
@@ -6982,7 +7132,7 @@
    "description": "Bekijk, annoteer en onderteken PDF's in een live interactieve viewer. Markeer contracten, vul formulieren in met visuele feedback, stempel goedkeuringen en plaats handtekeningen - download vervolgens de geannoteerde kopie.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/pdf-viewer",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/1c7187c4fc17feefa6cde39517f12dae1249e6c4/pdf-viewer",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/0f9465302d18cc503f46846404d270678dc2e971/pdf-viewer",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -7550,6 +7700,21 @@
    "about": [],
    "descriptionOriginal": "Create, send, and track agreements for e-signature — generate documents from templates, place signature fields, route for signing, and monitor status.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:proxy-mail-qa",
+   "name": "Proxy Mail QA",
+   "origin": "marketplace",
+   "description": "Test de inbox voor de aanmeldings-, inlogcode-, magic-link- en wachtwoordreset-e-mails van uw app. Ontvang een adres, de code of link op het moment dat deze binnenkomt (nooit de rest van de e-mail) en waarom er geen e-mail is ontvangen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/proxy-mail-qa",
+   "source": "https://github.com/aaquib90/proxymail-qa-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Proxy Mail QA",
+   "about": [],
+   "firstSeen": "2026-12-01",
+   "descriptionOriginal": "Test inboxes for your app's sign-up, login-code, magic-link and password-reset emails. Get an address, the code or link the moment it arrives (never the rest of the email), and why an email didn't come."
   },
   {
    "id": "marketplace:pubmed",
@@ -9266,8 +9431,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Marketing reporting, analytics and campaign management for Google Ads, Meta Ads, GA4, Search Console, Instagram, LinkedIn, TikTok Ads, Microsoft Ads, Amazon Ads, Shopify, HubSpot and 150+ sources via Supermetrics. Find wasted spend, track ROAS and budget pacing, spot ad fatigue, launch and edit campaigns with your approval, schedule social posts and reply to comments, and share live Studio dashboards. 42 workflows, daily checks and multi-account sweeps for agencies. Analysis never changes ad"
+   "descriptionOriginal": "Marketing reporting, analytics and campaign management for Google Ads, Meta Ads, GA4, Search Console, Instagram, LinkedIn, TikTok Ads, Microsoft Ads, Amazon Ads, Shopify, HubSpot and 150+ sources via Supermetrics. Find wasted spend, track ROAS and budget pacing, spot ad fatigue, launch and edit campaigns with your approval, schedule social posts and reply to comments, and share live Studio dashboards. 42 workflows, daily checks and multi-account sweeps for agencies. Analysis never changes ad",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:superpowers",
@@ -9438,8 +9603,8 @@
    "about": [
     "Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more."
+   "descriptionOriginal": "Agent skill for interacting with TeamCity CI/CD using the teamcity CLI. Enables Claude to explore builds, view logs, start jobs, manage queues, agents, and more.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:telegram",
@@ -10623,12 +10788,13 @@
   "marketplace:noibu",
   "marketplace:catalyst-by-zoho",
   "marketplace:document-skills",
-  "marketplace:oak-national-academy"
+  "marketplace:oak-national-academy",
+  "marketplace:idc-quanta"
  ],
- "updated": "2026-11-29T22:49:04.831826+00:00",
+ "updated": "2026-12-01T07:11:44.127596+00:00",
  "tonight": {
-  "date": "2026-11-29",
-  "id": "marketplace:oak-national-academy",
+  "date": "2026-12-01",
+  "id": "marketplace:idc-quanta",
   "text": [],
   "textOriginal": []
  }
