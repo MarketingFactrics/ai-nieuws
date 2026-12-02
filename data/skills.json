@@ -281,8 +281,8 @@
     "to configure your Aikido API key (get one from app.aikido.dev → Settings → Integrations → IDE Plugins). Then use",
     "to scan modified or new files for security issues, apply fixes, and re-scan until clean. You can also ask Claude naturally — for example, \"scan my code for security vulnerabilities\" or \"check for exposed secrets in the files I changed.\""
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Aikido Security scanning for Claude Code — SAST, secrets, and IaC vulnerability detection by Aikido MCP server."
+   "descriptionOriginal": "Aikido Security scanning for Claude Code — SAST, secrets, and IaC vulnerability detection by Aikido MCP server.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:airtable",
@@ -597,20 +597,20 @@
   },
   {
    "id": "marketplace:apollo-skills",
-   "name": "apollo-skills",
+   "name": "Apollo Skills",
    "origin": "marketplace",
-   "description": "Apollo GraphQL-agentvaardigheden voor Claude Code - Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, ...",
+   "description": "Agentvaardigheden voor AI-codeeragenten die werken met Apollo GraphQL-tools en -technologieën",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/apollo-skills",
    "source": "https://github.com/apollographql/skills",
-   "verified": false,
+   "verified": true,
    "installs": 800,
-   "maker": "Apollo GraphQL",
+   "maker": "",
    "about": [
     "Apollo GraphQL agent skills for Claude Code — Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, Kotlin, and the Apollo MCP server. Covers schema design, query optimization, and GraphQL best practices."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Apollo GraphQL agent skills for Claude Code — Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, ..."
+   "descriptionOriginal": "Agent skills for AI coding agents working with Apollo GraphQL tools and technologies"
   },
   {
    "id": "marketplace:appfollow-ai-toolkit",
@@ -628,19 +628,19 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:apptweak-api",
+   "id": "marketplace:apptweak-api-apptweak",
    "name": "AppTweak API",
    "origin": "marketplace",
-   "description": "Verbind Claude Code met de AppTweak API via een OAuth-beveiligde MCP-server.",
-   "category": "Ontwikkeling",
-   "url": "https://claude.com/marketplace/plugins/apptweak-api",
-   "source": "https://github.com/apptweak/mcp-crossclient/tree/7de78dbeeaa53eeb1940b919afaade698d9358ec/plugins/claude-code",
+   "description": "Verken de AppTweak API-documentatie en voer API-verzoeken uit vanuit uw codeeragent.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/apptweak-api-apptweak",
+   "source": "https://github.com/apptweak/ai-plugins/tree/6eff60cab48eb0abe1c1def3a559d879c77442fb/plugins/apptweak-api",
    "verified": true,
    "installs": 0,
-   "maker": "",
+   "maker": "AppTweak",
    "about": [],
-   "descriptionOriginal": "Connect Claude Code to the AppTweak API through an OAuth-protected MCP server.",
-   "firstSeen": "2026-11-18"
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Explore the AppTweak API documentation and execute API requests from your coding agent."
   },
   {
    "id": "marketplace:appwrite",
@@ -1067,7 +1067,7 @@
    "description": "Migreer, moderniseer en upgrade codebases naar AWS. Transformeert .NET Framework naar .NET 8/10, mainframe COBOL naar Java, VMware VM's naar EC2, SQL Server naar Aurora, en upgrades van Java/Python/Node.js-versies en AWS SDK's. AWS Transform - continue modernisering analyseert codebases op technische schulden, beveiligingsproblemen en upgrademogelijkheden, en herstelt deze vervolgens.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/aws-transform",
-   "source": "https://github.com/awslabs/agent-plugins/tree/097fe8ad56d8a1d5e2c81d7880adf145553cf244/plugins/aws-transform",
+   "source": "https://github.com/awslabs/agent-plugins/tree/c93ce03b9c3e8f1f4c40e3503699ee5555f74827/plugins/aws-transform",
    "verified": true,
    "installs": 378,
    "maker": "",
@@ -2417,8 +2417,8 @@
    "id": "marketplace:coderabbit",
    "name": "CodeRabbit",
    "origin": "marketplace",
-   "description": "AI-aangedreven codebeoordeling in Claude Code, mogelijk gemaakt door CodeRabbit",
-   "category": "Code review & testen",
+   "description": "CodeRabbit is de bestuurs- en controlelaag voor agentische softwareontwikkeling, waardoor ontwikkelaars kunnen vertrouwen op door AI geschreven code.",
+   "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/coderabbit",
    "source": "https://github.com/coderabbitai/skills",
    "verified": true,
@@ -2431,7 +2431,7 @@
     "Requires installing and authenticating the CodeRabbit CLI before use. The plugin is free to use and works within any Git repository."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "AI-powered code review in Claude Code, powered by CodeRabbit"
+   "descriptionOriginal": "CodeRabbit is the governance and control layer for agentic software development helping developers trust AI written code."
   },
   {
    "id": "marketplace:codspeed",
@@ -3080,18 +3080,18 @@
    "id": "marketplace:datadog",
    "name": "Datadog",
    "origin": "marketplace",
-   "description": "Gebruik Datadog rechtstreeks in Claude Code via een vooraf geconfigureerde Datadog MCP-server. Querylogboeken, statistieken, sporen, dashboard...",
-   "category": "Data & analyse",
+   "description": "Gebruik Datadog rechtstreeks in Claude Code via een vooraf geconfigureerde Datadog MCP-server. Querylogboeken, statistieken, traceringen, dashboards en meer via natuurlijke gesprekken. Deze plug-in is in preview.",
+   "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/datadog",
    "source": "https://github.com/datadog-labs/claude-code-plugin",
-   "verified": false,
+   "verified": true,
    "installs": 15678,
-   "maker": "Datadog",
+   "maker": "",
    "about": [
     "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview."
    ],
-   "descriptionOriginal": "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboar...",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview."
   },
   {
    "id": "marketplace:datahub-cloud",
@@ -3656,6 +3656,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:equibles",
+   "name": "Equibles",
+   "origin": "marketplace",
+   "description": "Aandelen- en marktonderzoek voor Claude op basis van gegevens van Equibles: één skill die elke vraag doorstuurt naar de bijbehorende workflow (momentopnamen, financiële gegevens en modellen, winstvooruitzichten en samenvattingen, dossiers met regelcitaten, eigendom en insiders, korte rentes, opties, waardering, krediet, screens, vergelijkingen met collega's en sectoren, toeleveringsketens, congres- en overheidscontracten, fondsen, macro's, crypto en forex, internationale bedrijven en uw Equibles-portfolio's), waarbij elk cijfer is gedateerd en afkomstig.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/equibles",
+   "source": "https://github.com/equibles/equibles-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Equibles, Lda",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Stock and market research for Claude on Equibles data: one skill that routes each question to the matching workflow (snapshots, financials and models, earnings previews and recaps, filings with line citations, ownership and insiders, short interest, options, valuation, credit, screens, peer and industry comparisons, supply chains, Congress and government contracts, funds, macro, crypto and forex, international companies, and your Equibles portfolios), with every figure dated and sourced."
+  },
+  {
    "id": "marketplace:equity-research",
    "name": "Equity Research",
    "origin": "marketplace",
@@ -3953,16 +3968,16 @@
    "id": "marketplace:financial-analysis",
    "name": "Financial Analysis",
    "origin": "marketplace",
-   "description": "Bouw DCF-modellen, voer comp-analyses uit, structureer LBO's en bekijk pitchdecks",
-   "category": "Code review & testen",
+   "description": "Belangrijkste tools voor financiële modellering en analyse: DCF, composers, LBO, 3-statement-modellen, concurrentieanalyse en deck-QC",
+   "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/financial-analysis",
-   "source": "https://github.com/anthropics/financial-services-plugins",
+   "source": "https://github.com/anthropics/financial-services/tree/574ed3624aebd0418c7e96cd101262f30210ab26/plugins/vertical-plugins/financial-analysis",
    "verified": true,
    "installs": 0,
-   "maker": "Anthropic",
+   "maker": "",
    "about": [],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Build DCF models, run comps analysis, structure LBOs, and review pitch decks"
+   "descriptionOriginal": "Core financial modeling and analysis tools: DCF, comps, LBO, 3-statement models, competitive analysis, and deck QC"
   },
   {
    "id": "marketplace:fingerprint",
@@ -4392,7 +4407,7 @@
    "description": "GitLab DevOps-platformintegratie. Beheer opslagplaatsen, samenvoegverzoeken, CI/CD-pijplijnen, problemen en wiki's. Volledige toegang tot de uitgebreide DevOps-levenscyclustools van GitLab.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/gitlab",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/external_plugins/gitlab",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/9555ab2ea7f859f614e6302923fc9a4b559c3f99/external_plugins/gitlab",
    "verified": true,
    "installs": 40805,
    "maker": "",
@@ -5725,13 +5740,13 @@
    "description": "Maak Lucidchart-diagrammen, vind heldere documenten en elimineer het wisselen van context.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/lucid",
-   "source": "https://github.com/lucidsoftware/lucid-mcp-server/tree/31763842451d3b62a78e1c959fe7b558d6065bdd/claude",
+   "source": "https://github.com/lucidsoftware/lucid-mcp-server/tree/07b3845ac46713af7fe08b86bc053e340f4fb8cd/claude",
    "verified": true,
    "installs": 0,
    "maker": "Lucid Software",
    "about": [],
-   "firstSeen": "2026-12-01",
-   "descriptionOriginal": "Create Lucidchart diagrams, find Lucid documents, and eliminate context switching."
+   "descriptionOriginal": "Create Lucidchart diagrams, find Lucid documents, and eliminate context switching.",
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "marketplace:lumen",
@@ -6248,8 +6263,8 @@
     "to explore and summarize what's on a board,",
     "to write documents on the canvas, and"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Secure access to Miro boards. Read board context, create new boards, generate diagrams, docs, and tables, and turn designs into code from Claude Code."
+   "descriptionOriginal": "Secure access to Miro boards. Read board context, create new boards, generate diagrams, docs, and tables, and turn designs into code from Claude Code.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:mixpanel",
@@ -6459,6 +6474,21 @@
    "about": [],
    "descriptionOriginal": "The Morningstar plugin enables financial analysis using Morningstar's proprietary data and research through the Morningstar MCP server.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:motley",
+   "name": "Motley",
+   "origin": "marketplace",
+   "description": "Doorzoek uw bedrijfsgegevens via een semantische laag van gedeelde metrische definities en maak rapporten, dashboards en automatiseringen mogelijk met live gegevens.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/motley",
+   "source": "https://github.com/motleyai/motley-skills-directory",
+   "verified": true,
+   "installs": 0,
+   "maker": "Motley Stories AG",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Query your business data through a semantic layer of shared metric definitions, and power reports, dashboards, and automations with live data."
   },
   {
    "id": "community:move-code-quality-skill",
@@ -7066,6 +7096,21 @@
    "descriptionOriginal": "Plugin that includes the PandaDoc MCP server and Skills for common workflows"
   },
   {
+   "id": "marketplace:papers-with-code",
+   "name": "Papers with Code",
+   "origin": "marketplace",
+   "description": "Zoek en lees AI/ML-papers, vind gerelateerd werk en papers, blader door taken, methoden, conferenties en organisaties, en inspecteer benchmark-klassementen via de openbare Papers with Code-catalogus.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/papers-with-code",
+   "source": "https://github.com/huggingface/pwc-cli/tree/cad1ce17cb2fd047ae63bbe08d030baf2f1ecb49/claude_plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hugging Face",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Search and read AI/ML papers, find related work and paper lineage, browse tasks, methods, conferences, and organizations, and inspect benchmark leaderboards through the public Papers with Code catalog."
+  },
+  {
    "id": "marketplace:parallel",
    "name": "Parallel",
    "origin": "marketplace",
@@ -7521,7 +7566,7 @@
   },
   {
    "id": "marketplace:privacy-legal",
-   "name": "privacy-legal",
+   "name": "Privacy Legal",
    "origin": "marketplace",
    "description": "Triageert verwerkingsactiviteiten, genereert PIA's, beoordeelt gegevensbeschermingsautoriteiten als verwerkingsverantwoordelijke of verwerker, stelt DSAR-reacties op binnen wettelijke termijnen en houdt toezicht op de afwijking van het beleid ten opzichte van de praktijk.",
    "category": "Code review & testen",
@@ -7531,8 +7576,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Triages processing activities, generates PIAs, reviews DPAs as controller or processor, drafts DSAR responses within statutory timelines, and monitors policy drift against practice."
+   "descriptionOriginal": "Triages processing activities, generates PIAs, reviews DPAs as controller or processor, drafts DSAR responses within statutory timelines, and monitors policy drift against practice.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:private-equity",
@@ -7626,7 +7671,7 @@
    "description": "Beheer taken, plan uw dag en bouw een geheugen op voor belangrijke context over uw werk. Synchroniseert met uw agenda, e-mail en chat om alles georganiseerd en op het goede spoor te houden.",
    "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/productivity",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/5e504ae11498f2b8daa30d86b7dab97b2ecd8092/productivity",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/7c79abd1e3d642ae1c56c128d65c9e818d121c33/productivity",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -7793,6 +7838,201 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Python language server (Pyright) for Claude Code, providing static type checking and code intelligence."
+  },
+  {
+   "id": "marketplace:pyvar-alm",
+   "name": "Pyvar Alm",
+   "origin": "marketplace",
+   "description": "33 functies: Duration gap, NII/EVE, IRRBB 6 schokken, herprijzing, NMD, FTP",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-alm",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/alm",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "33 functions: Duration gap, NII/EVE, IRRBB 6 shocks, repricing, NMD, FTP"
+  },
+  {
+   "id": "marketplace:pyvar-arch-api-gateway",
+   "name": "Pyvar Arch API Gateway",
+   "origin": "marketplace",
+   "description": "Boog: FastAPI, Pydantic v2, JWT en API-sleutelauthenticatie, orjson, snelheidsbeperking, OpenAPI",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/pyvar-arch-api-gateway",
+   "source": "https://github.com/fibtecltd/pyvar/tree/64a1b16f847a19bd0019d885e1be06cefca890fc/plugins/arch/api-gateway",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Arch: FastAPI, Pydantic v2, JWT and API-key auth, orjson, rate limiting, OpenAPI"
+  },
+  {
+   "id": "marketplace:pyvar-arch-compute",
+   "name": "Pyvar Arch Compute",
+   "origin": "marketplace",
+   "description": "Boog: NumPy/Numba JIT, SciPy, Dask, Ray, Celery+Redis taakverzending",
+   "category": "Productiviteit",
+   "url": "https://claude.com/marketplace/plugins/pyvar-arch-compute",
+   "source": "https://github.com/fibtecltd/pyvar/tree/2cffed88edfb2bc7cb959e357597e42cf2488015/plugins/arch/compute",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Arch: NumPy/Numba JIT, SciPy, Dask, Ray, Celery+Redis task dispatch"
+  },
+  {
+   "id": "marketplace:pyvar-arch-data-ingestion",
+   "name": "Pyvar Arch Data Ingestion",
+   "origin": "marketplace",
+   "description": "Arch: Polars lazy scan, PyArrow, Parquet, Arrow IPC, schemavalidatie",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/pyvar-arch-data-ingestion",
+   "source": "https://github.com/fibtecltd/pyvar/tree/2cffed88edfb2bc7cb959e357597e42cf2488015/plugins/arch/data-ingestion",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Arch: Polars lazy scan, PyArrow, Parquet, Arrow IPC, schema validation"
+  },
+  {
+   "id": "marketplace:pyvar-arch-observability",
+   "name": "Pyvar Arch Observability",
+   "origin": "marketplace",
+   "description": "Boog: Prometheus, Grafana, Sentry, Bandit, invoervalidatiebeveiliging",
+   "category": "Security",
+   "url": "https://claude.com/marketplace/plugins/pyvar-arch-observability",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/arch/observability",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Arch: Prometheus, Grafana, Sentry, Bandit, input validation security"
+  },
+  {
+   "id": "marketplace:pyvar-arch-storage",
+   "name": "Pyvar Arch Storage",
+   "origin": "marketplace",
+   "description": "Arch: Redis-cache, PostgreSQL/SQLAlchemy, S3/MinIO Parquet-objectarchief",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/pyvar-arch-storage",
+   "source": "https://github.com/fibtecltd/pyvar/tree/51c04ad1d4b2df1c19a547736ea9163c02ae7c47/plugins/arch/storage",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Arch: Redis cache, PostgreSQL/SQLAlchemy, S3/MinIO Parquet object store"
+  },
+  {
+   "id": "marketplace:pyvar-credit-risk",
+   "name": "Pyvar Credit Risk",
+   "origin": "marketplace",
+   "description": "55 functies: PD/LGD/EAD, IRB/SA, XVA volledige suite, IFRS 9 ECL, CDS, SA-CCR, scoring",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-credit-risk",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/credit-risk",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "55 functions: PD/LGD/EAD, IRB/SA, XVA full suite, IFRS 9 ECL, CDS, SA-CCR, scoring"
+  },
+  {
+   "id": "marketplace:pyvar-derivatives",
+   "name": "Pyvar Derivatives",
+   "origin": "marketplace",
+   "description": "62 functies: BS/Heston/SABR/Dupire/LSM, exotische opties, obligaties, IRS/CDS, FX",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-derivatives",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/derivatives",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "62 functions: BS/Heston/SABR/Dupire/LSM, exotic options, bonds, IRS/CDS, FX"
+  },
+  {
+   "id": "marketplace:pyvar-liquidity-risk",
+   "name": "Pyvar Liquidity Risk",
+   "origin": "marketplace",
+   "description": "40 functies: LCR, NSFR, HQLA, cashflow, ILAAP, intraday, LiqVaR",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-liquidity-risk",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/liquidity-risk",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "40 functions: LCR, NSFR, HQLA, cash flow, ILAAP, intraday, LiqVaR"
+  },
+  {
+   "id": "marketplace:pyvar-market-risk",
+   "name": "Pyvar Market Risk",
+   "origin": "marketplace",
+   "description": "68 functies: VaR, ES, stress, Grieken, P&L-attributie, backtesting, GARCH, FRTB SA/IMA",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/pyvar-market-risk",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/market-risk",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "68 functions: VaR, ES, stress, Greeks, P&L attribution, backtesting, GARCH, FRTB SA/IMA"
+  },
+  {
+   "id": "marketplace:pyvar-operational-risk",
+   "name": "Pyvar Operational Risk",
+   "origin": "marketplace",
+   "description": "44 functies: LDA, AMA, SMA, RCSA, KRI, scenario, BEICF, cyber/model/IT-risico",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-operational-risk",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/operational-risk",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "44 functions: LDA, AMA, SMA, RCSA, KRI, scenario, BEICF, cyber/model/IT risk"
+  },
+  {
+   "id": "marketplace:pyvar-portfolio-analytics",
+   "name": "Pyvar Portfolio Analytics",
+   "origin": "marketplace",
+   "description": "50 functies: Markowitz/BL/risicopariteit, Sharpe/Sortino, Brinson, FF5, PCA, HMM, ESG",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/pyvar-portfolio-analytics",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/portfolio-analytics",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "50 functions: Markowitz/BL/risk-parity, Sharpe/Sortino, Brinson, FF5, PCA, HMM, ESG"
+  },
+  {
+   "id": "marketplace:pyvar-regulatory",
+   "name": "Pyvar Regulatory",
+   "origin": "marketplace",
+   "description": "30 functies: Bazel III/IV, FRTB, ICAAP/SREP, MiFID II, EMIR, Solvency II, CRR2",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/pyvar-regulatory",
+   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/regulatory",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "30 functions: Basel III/IV, FRTB, ICAAP/SREP, MiFID II, EMIR, Solvency II, CRR2"
   },
   {
    "id": "marketplace:qdrant-skills",
@@ -7986,7 +8226,7 @@
    "description": "Continue zelfreferentiële AI-loops voor interactieve iteratieve ontwikkeling, waarbij de Ralph Wiggum-techniek wordt geïmplementeerd. Voer Claude uit in een while-true-lus met dezelfde prompt totdat de taak is voltooid.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/ralph-loop",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/6985b2d88dc08b4a0d202f5f0301f02e360b9cb1/plugins/ralph-loop",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/ralph-loop",
    "verified": true,
    "installs": 196527,
    "maker": "",
@@ -8568,8 +8808,8 @@
    "about": [
     "Create polished audio episodes with TTS narration, rich timelines, cover images, and save them to Spotify via the save-to-spotify CLI."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Create polished audio episodes with TTS narration, rich timelines, cover images, and save them to Spotify via the save-to-spotify CLI."
+   "descriptionOriginal": "Create polished audio episodes with TTS narration, rich timelines, cover images, and save them to Spotify via the save-to-spotify CLI.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:scandit-sdk",
@@ -8643,7 +8883,7 @@
    "description": "Beveiligingsbeoordeling voor door Claude gegenereerde code. Op patronen gebaseerde waarschuwingen bij bewerkingen, door LLM aangedreven diff-beoordeling bij Stop en een agentische commit-recensent die injectie, XSS, SSRF, hardgecodeerde geheimen en meer dan 25 andere kwetsbaarheidsklassen onderschept.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/security-guidance",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/security-guidance",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/security-guidance",
    "verified": true,
    "installs": 241800,
    "maker": "",
@@ -8767,7 +9007,7 @@
    "description": "Creëer, bewerk en implementeer ServiceNow-applicaties moeiteloos met de Fluent SDK via Claude. Helpt ontwikkelaars bij het bouwen, uitbreiden en beheren van ServiceNow-applicaties, workflows en agents met behulp van de ServiceNow SDK.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/servicenow-sdk",
-   "source": "https://github.com/servicenow/sdk/tree/c84c1ef545c9f5c363caacb33a14e3469027daa4/providers/claude/plugin",
+   "source": "https://github.com/servicenow/sdk/tree/e90a6f953021fc97b267908687be60a4a95abb6a/providers/claude/plugin",
    "verified": true,
    "installs": 1028,
    "maker": "",
@@ -8862,7 +9102,7 @@
    "description": "Creëer nieuwe skills, verbeter bestaande skills en meet de prestaties van skills. Gebruik dit wanneer gebruikers een skill helemaal opnieuw willen creëren, een bestaande skill willen bijwerken of optimaliseren, evaluaties willen uitvoeren om een skill te testen of de prestaties van skills willen benchmarken met variantieanalyse.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/skill-creator",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/skill-creator",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/9555ab2ea7f859f614e6302923fc9a4b559c3f99/plugins/skill-creator",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -9006,6 +9246,21 @@
    ],
    "descriptionOriginal": "Pre-built small business workflows to help you run and grow your business. Supports a majority of the tools you already use. You approve every step that touches money or customers. Install and then ask Claude to help you get onboarded.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:smartbear",
+   "name": "SmartBear",
+   "origin": "marketplace",
+   "description": "Verbindt Claude met SmartBear-tools, waaronder BearQ, BugSnag, Collaborator, PactFlow, QMetry, QTM4J, Reflect, Swagger en Zephyr, via de SmartBear MCP-server.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/smartbear",
+   "source": "https://github.com/smartbear/smartbear-mcp/tree/311282211e08cdb88b44c49f1cc0d82907f21e2e/plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "SmartBear Software",
+   "about": [],
+   "firstSeen": "2026-12-02",
+   "descriptionOriginal": "Connects Claude to SmartBear tools, including BearQ, BugSnag, Collaborator, PactFlow, QMetry, QTM4J, Reflect, Swagger and Zephyr, through the SmartBear MCP server."
   },
   {
    "id": "marketplace:snowflake-cortex-code",
@@ -10184,7 +10439,7 @@
   },
   {
    "id": "marketplace:versori-skills",
-   "name": "versori-skills",
+   "name": "Versori Skills",
    "origin": "marketplace",
    "description": "Skills voor het bouwen van data-integraties met behulp van het Versori-platform en de door Versori uitgevoerde SDK. Claude kan projecten opstarten, ...",
    "category": "Data & analyse",
@@ -10451,8 +10706,8 @@
     "Ask Claude to build features for your Wix CLI app and the orchestrator skill automatically activates. Try prompts like:",
     "\"Create a dashboard page for managing customer orders\" · \"Add a backend API endpoint for handling form submissions\" · \"Build a site widget that displays a product carousel\" · \"Add a service plugin for custom shipping rate calculations\" · \"Set up a data collection for storing user reviews\" · \"Create a dashboard modal for editing product details\""
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Build your entire site and buy a domain right from the chat. Just ask Wix for the website you want, including all the functionality you need, and get a complete, business-ready site generated for you in minutes. You can also connect the perfect custom domain to your site and manage everything seamlessly in one place. If you like, you can edit your site with your AI agent or inside the Wix Harmony editor using tons more AI tools and smooth drag and drop. For developers: build and deploy Wix apps"
+   "descriptionOriginal": "Build your entire site and buy a domain right from the chat. Just ask Wix for the website you want, including all the functionality you need, and get a complete, business-ready site generated for you in minutes. You can also connect the perfect custom domain to your site and manage everything seamlessly in one place. If you like, you can edit your site with your AI agent or inside the Wix Harmony editor using tons more AI tools and smooth drag and drop. For developers: build and deploy Wix apps",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:workday-developer-agent-for-claude",
@@ -10789,12 +11044,13 @@
   "marketplace:catalyst-by-zoho",
   "marketplace:document-skills",
   "marketplace:oak-national-academy",
-  "marketplace:idc-quanta"
+  "marketplace:idc-quanta",
+  "marketplace:proxy-mail-qa"
  ],
- "updated": "2026-12-01T07:11:44.127596+00:00",
+ "updated": "2026-12-02T14:03:11.546686+00:00",
  "tonight": {
-  "date": "2026-12-01",
-  "id": "marketplace:idc-quanta",
+  "date": "2026-12-02",
+  "id": "marketplace:proxy-mail-qa",
   "text": [],
   "textOriginal": []
  }
