@@ -16,6 +16,21 @@
    "descriptionOriginal": "Keep secrets, API keys, and tokens out of committed .env files by importing and mounting them as 1Password Developer Environments."
   },
   {
+   "id": "marketplace:3d-cad-converter",
+   "name": "3D CAD Converter",
+   "origin": "marketplace",
+   "description": "3D CAD Converter op uw Windows-pc vanaf uw AI-agent: STEP-, IGES-, STL-, OBJ-, FBX-, glTF-, 3MF- en andere 3D/CAD-bestanden converteren. Wordt lokaal uitgevoerd op uw bestanden.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/3d-cad-converter",
+   "source": "https://github.com/contentasoftware/contentasoft-cad-converter-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ContentaSoft AB",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "3D CAD Converter on your Windows PC from your AI agent: converting STEP, IGES, STL, OBJ, FBX, glTF, 3MF and other 3D/CAD files. Runs locally on your files."
+  },
+  {
    "id": "marketplace:42crunch-api-security-testing",
    "name": "42Crunch API Security Testing",
    "origin": "marketplace",
@@ -181,6 +196,36 @@
    "descriptionOriginal": "Run Amazon Ads and Walmart Connect retail media from Claude through Adspirer's hosted Retail Ads MCP server. Report on ACoS, ROAS, spend and attributed sales, find products and search terms wasting spend, research shopper keywords, and create and optimize Sponsored Products campaigns, keywords, bids and budgets. New campaigns are created paused, and every spend change needs your approval."
   },
   {
+   "id": "marketplace:adspirer-search-ads",
+   "name": "Adspirer Search Ads",
+   "origin": "marketplace",
+   "description": "Voer Google Ads- en Microsoft Advertising-zoekcampagnes (Bing Ads) van Claude uit via de gehoste Search Ads MCP-server van Adspirer. Onderzoek Google-zoekwoorden met live CPC en zoekvolume, bekijk zoektermen en voeg uitsluitingszoekwoorden toe, vind verspilde uitgaven, controleer het vertoningspercentage en de kwaliteitsscore en beheer biedingen, budgetten en responsieve zoekadvertentieteksten voor Zoeken, Shopping en Performance Max. Het kan ook Google Analytics 4, Search Console en Tag Manager lezen wanneer u ze aansluit, en auditen",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/adspirer-search-ads",
+   "source": "https://github.com/adspirer/adspirer-search-ads-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Adspirer",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Run Google Ads and Microsoft Advertising (Bing Ads) search campaigns from Claude through Adspirer's hosted Search Ads MCP server. Research Google keywords with live CPC and search volume, review search terms and add negative keywords, find wasted spend, check impression share and Quality Score, and manage bids, budgets and responsive search ad copy across Search, Shopping and Performance Max. It can also read Google Analytics 4, Search Console and Tag Manager when you connect them, and audit"
+  },
+  {
+   "id": "marketplace:adspirer-social-ads",
+   "name": "Adspirer Social Ads",
+   "origin": "marketplace",
+   "description": "Voer meta-advertenties (Facebook en Instagram) en TikTok-advertenties van Claude uit via de gehoste MCP-server voor sociale advertenties van Adspirer. Rapporteer over uitgaven, ROAS, CPA en CTR, vang creatieve vermoeidheid op, analyseer doelgroepen en plaatsingen, vind verspilde uitgaven, onderzoek advertenties van concurrenten, lees leadformulierinzendingen en bouw beeld-, video-, carrousel- en Advantage+-cataloguscampagnes op Meta- en videocampagnes op TikTok. Nieuwe campagnes worden onderbroken gemaakt en voor elke uitgavenwijziging is uw goedkeuring nodig.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/adspirer-social-ads",
+   "source": "https://github.com/adspirer/adspirer-social-ads-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Adspirer",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Run Meta Ads (Facebook and Instagram) and TikTok Ads from Claude through Adspirer's hosted Social Ads MCP server. Report on spend, ROAS, CPA and CTR, catch creative fatigue, analyze audiences and placements, find wasted spend, research competitor ads, read lead-form submissions, and build image, video, carousel and Advantage+ catalog campaigns on Meta and video campaigns on TikTok. New campaigns are created paused, and every spend change needs your approval."
+  },
+  {
    "id": "marketplace:agent-sdk-dev",
    "name": "Agent SDK Dev",
    "origin": "marketplace",
@@ -276,6 +321,21 @@
    "about": [],
    "firstSeen": "2026-11-25",
    "descriptionOriginal": "Create an editable talking-head video in chat. Upload footage, direct cuts, captions, reframing, and motion graphics, then open the AI Producer preview to refine or export."
+  },
+  {
+   "id": "marketplace:ai-video-enhancer-studio",
+   "name": "AI Video Enhancer Studio",
+   "origin": "marketplace",
+   "description": "AI Video Enhancer Studio op uw Windows-pc vanaf uw AI-agent: opschalen, stabiliseren, ruis verwijderen en framesnelheidconversie van video's op een NVIDIA RTX GPU. Wordt lokaal uitgevoerd op uw bestanden.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/ai-video-enhancer-studio",
+   "source": "https://github.com/contentasoftware/contentasoft-ai-video-enhancer-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ContentaSoft AB",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "AI Video Enhancer Studio on your Windows PC from your AI agent: upscaling, stabilizing, denoising and frame-rate conversion of videos on an NVIDIA RTX GPU. Runs locally on your files."
   },
   {
    "id": "marketplace:ai-firstify",
@@ -471,13 +531,13 @@
    "description": "Bouw applicaties inclusief reisgerelateerde mogelijkheden op live Amadeus-gegevens met Amadeus Travel Builder API's. Maak het zoeken naar vluchten, rondleidingen en activiteiten, realtime prijs- en boekingslinks, opzoeken van luchthavens en steden en andere reismogelijkheden zichtbaar zonder dat u eerst API-documenten hoeft te lezen.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/amadeus-travel-builder",
-   "source": "https://github.com/amadeusitgroup/amadeus-travel-toolkit/tree/5fa06305a8e8acb41abfba805ddd6b4c9d5d37c2/plugins/amadeus-travel-builder",
+   "source": "https://github.com/amadeusitgroup/amadeus-travel-toolkit/tree/019dace65f07ad3f8e8c556544ab4d38135f8e68/plugins/amadeus-travel-builder",
    "verified": true,
    "installs": 0,
    "maker": "Amadeus",
    "about": [],
-   "firstSeen": "2026-11-10",
-   "descriptionOriginal": "Build applications including travel-related capabilities on live Amadeus data with Amadeus Travel Builder APIs. Expose flight search, tour and activity recommendations, real-time pricing and booking links, airport and city lookup, and other travel capabilities with no API docs to read first."
+   "descriptionOriginal": "Build applications including travel-related capabilities on live Amadeus data with Amadeus Travel Builder APIs. Expose flight search, tour and activity recommendations, real-time pricing and booking links, airport and city lookup, and other travel capabilities with no API docs to read first.",
+   "firstSeen": "2026-11-10"
   },
   {
    "id": "marketplace:amazon-location-service",
@@ -990,18 +1050,18 @@
    "id": "marketplace:aws-core",
    "name": "AWS Core",
    "origin": "marketplace",
-   "description": "Bouw, implementeer en beheer applicaties op AWS. Skills om infrastructuur-als-code te schrijven (CDK, CloudFormation), kernservices te gebruiken (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock met Knowledge Bases en Guardrails, AWS Blocks), databases te selecteren en te bedienen in relationele, sleutelwaarde-, document-, brede kolom-, grafiek-, tijdreeks- en in-memory-engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune, Timestream",
+   "description": "Bouw, implementeer en beheer applicaties op AWS. Skills om infrastructuur-als-code te schrijven (CDK, CloudFormation), kernservices te gebruiken (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock met Knowledge Bases en Guardrails, AWS Blocks, AWS Amplify), databases te selecteren en te bedienen in relationele, sleutelwaarde-, document-, brede kolom-, grafiek-, tijdreeks- en in-memory-engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/aws-core",
-   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/e1f50d7224bc7a1ee7cccd2c00564b66956b0223/plugins/aws-core",
+   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/31f535d8dffb53a73dce653a49a533e438cdddb2/plugins/aws-core",
    "verified": true,
-   "installs": 6716,
+   "installs": 13693,
    "maker": "",
    "about": [
     "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code, use core services, and complete common tasks."
    ],
-   "descriptionOriginal": "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code (CDK, CloudFormation), use core services (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock with Knowledge Bases and Guardrails, AWS Blocks), select and operate databases across relational, key-value, document, wide-column, graph, time-series, and in-memory engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune, Timestream",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Build, deploy, and operate applications on AWS. Skills to author infrastructure-as-code (CDK, CloudFormation), use core services (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock with Knowledge Bases and Guardrails, AWS Blocks, AWS Amplify), select and operate databases across relational, key-value, document, wide-column, graph, time-series, and in-memory engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune"
   },
   {
    "id": "marketplace:aws-data-analytics",
@@ -1219,6 +1279,21 @@
    "about": [],
    "descriptionOriginal": "B12 plugin with two skills: Website Generator (create a B12 website from a brief description) and B12 Website Editor (edit a live B12 website using Claude's browser access in Claude Cowork).",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:background-remover",
+   "name": "Background Remover",
+   "origin": "marketplace",
+   "description": "Achtergrondverwijderaar: knip het onderwerp uit een foto of afbeelding uit uw MegaScenes-bibliotheek en zet het op een transparante PNG, voor productfoto's, stickers, profielfoto's en ontwerpen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/background-remover",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/806c2be3c3775ad4cebd9b05ff853b78fffce5fa/background-remover",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Background remover: cut the subject out of a photo or image from your MegaScenes library and get it on a transparent PNG, for product shots, stickers, profile pictures and designs."
   },
   {
    "id": "marketplace:base44",
@@ -1827,8 +1902,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Build integrations on the Celigo platform with AI -- 30 skills covering flows, syncs, connections, exports/imports, mappings, scripts, settings forms, B2B/EDI, AI agents, APIs, topics, file storage, integrations, templates, access control, and troubleshooting."
+   "descriptionOriginal": "Build integrations on the Celigo platform with AI -- 30 skills covering flows, syncs, connections, exports/imports, mappings, scripts, settings forms, B2B/EDI, AI agents, APIs, topics, file storage, integrations, templates, access control, and troubleshooting.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:cerebrium-skills",
@@ -2122,13 +2197,13 @@
    "description": "De productieplug-in. Skills voor het werk waar een fabriek feitelijk mee bezig is: het samenvoegen van de exporten en systemen in één dataset, het citeren van op bestelling gemaakte opdrachten op basis van tekeningen, het schrijven van non-conformiteiten en 8D's, het diagnosticeren van storingen en het rapporteren van de ochtendcijfers. Werkt met Microsoft 365, Oracle NetSuite, Infor M3 en Autodesk Fusion zodra ze zijn verbonden, verbindt al het andere via een aangepaste connector en draait op geplande bestandsexports wanneer een systeem helemaal geen connector heeft. Installeer het en vraag het vervolgens aan Claude",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/claude-for-manufacturing",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/e0ab6e51219eef74e417a0e1d89e5d53e5e763d4/plugins/claude-for-manufacturing",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/claude-for-manufacturing",
    "verified": true,
    "installs": 0,
    "maker": "Anthropic",
    "about": [],
-   "firstSeen": "2026-11-12",
-   "descriptionOriginal": "The manufacturing plugin. Skills for the work a plant actually runs on: joining the exports and systems into one dataset, quoting make-to-order jobs from drawings, writing nonconformances and 8Ds, diagnosing breakdowns, and reporting the morning numbers. Works with Microsoft 365, Oracle NetSuite, Infor M3 and Autodesk Fusion once connected, connects anything else through custom-connector, and runs on scheduled file exports when a system has no connector at all. Install and then ask Claude to"
+   "descriptionOriginal": "The manufacturing plugin. Skills for the work a plant actually runs on: joining the exports and systems into one dataset, quoting make-to-order jobs from drawings, writing nonconformances and 8Ds, diagnosing breakdowns, and reporting the morning numbers. Works with Microsoft 365, Oracle NetSuite, Infor M3 and Autodesk Fusion once connected, connects anything else through custom-connector, and runs on scheduled file exports when a system has no connector at all. Install and then ask Claude to",
+   "firstSeen": "2026-11-12"
   },
   {
    "id": "marketplace:claude-for-msft-365-install",
@@ -2198,12 +2273,12 @@
   },
   {
    "id": "marketplace:claude-md-management",
-   "name": "claude-md-management",
+   "name": "CLAUDE.md Management",
    "origin": "marketplace",
    "description": "Hulpmiddelen voor het onderhouden en verbeteren van CLAUDE.md-bestanden: controleer de kwaliteit, leg sessie-ervaringen vast en houd het projectgeheugen actueel.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/claude-md-management",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/a7ba5b93db0c7c8d17f3f1d25853adca79598a1a/plugins/claude-md-management",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/claude-md-management",
    "verified": true,
    "installs": 287247,
    "maker": "",
@@ -2213,8 +2288,8 @@
     "command helps you capture learnings at the end of a session—bash commands discovered, code patterns followed, environment quirks encountered—and suggests updates to the appropriate CLAUDE.md or .claude.local.md file.",
     "Say \"audit my CLAUDE.md files\" or \"check if my CLAUDE.md is up to date\" to trigger the audit skill. Run"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current."
+   "descriptionOriginal": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:clickhouse",
@@ -2350,8 +2425,8 @@
     "After installing, authorize via OAuth to connect your Cloudinary account (the Mediaflows server requires manual API key setup). Then ask Claude to perform tasks like:",
     "\"Upload this image to my Cloudinary account\""
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation."
+   "descriptionOriginal": "Use Cloudinary directly in Claude. Manage assets, apply transformations, optimize media, and more through natural conversation.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:cockroachdb",
@@ -2446,7 +2521,7 @@
    "description": "Agent die code vereenvoudigt en verfijnt voor duidelijkheid, consistentie en onderhoudbaarheid, terwijl de functionaliteit behouden blijft",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/code-simplifier",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ea0a38e1d671aa18a30431c9160e31193dc9860b/plugins/code-simplifier",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/code-simplifier",
    "verified": true,
    "installs": 346763,
    "maker": "",
@@ -2509,6 +2584,21 @@
    "about": [],
    "descriptionOriginal": "Cognee knowledge graph memory for Claude Code — session-aware storage, auto-routing recall, and persistent learning across sessions. Supports local mode and Cognee Cloud.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:colorize-photos",
+   "name": "Colorize Photos",
+   "origin": "marketplace",
+   "description": "Breng zwart-witfoto's uit uw MegaScenes-bibliotheek naar kleur: familiefoto's, oude portretten, bruiloften en plaatsen, met dezelfde compositie en dezelfde mensen.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/colorize-photos",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/538ff241773d11da14091e5abae9f074930cf3b4/colorize-photos",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Bring black and white photos from your MegaScenes library to color: family photos, old portraits, weddings and places, with the same composition and the same people."
   },
   {
    "id": "marketplace:commercial-legal",
@@ -2674,6 +2764,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:contenta-converter",
+   "name": "Contenta Converter",
+   "origin": "marketplace",
+   "description": "Contenta Converter op uw Windows-pc vanaf uw AI-agent: batchconversie van afbeeldingen, formaat wijzigen, effecten, metadata, PDF-albums en diavoorstellingen voor meer dan 100 afbeeldingsformaten. Wordt lokaal uitgevoerd op uw bestanden.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/contenta-converter",
+   "source": "https://github.com/contentasoftware/contenta-converter-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ContentaSoft AB",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Contenta Converter on your Windows PC from your AI agent: batch image conversion, resizing, effects, metadata, PDF albums and slideshows for 100+ image formats. Runs locally on your files."
+  },
+  {
    "id": "marketplace:context7",
    "name": "Context7",
    "origin": "marketplace",
@@ -2799,8 +2904,8 @@
    "installs": 0,
    "maker": "Superdocs",
    "about": [],
-   "firstSeen": "2026-12-01",
-   "descriptionOriginal": "Review rent rolls, T12s, offering memoranda, loans and leases for screening and due diligence, with every figure cited to its source page or cells. Includes lease abstraction, so CREparser Lease Abstraction is not needed alongside it."
+   "descriptionOriginal": "Review rent rolls, T12s, offering memoranda, loans and leases for screening and due diligence, with every figure cited to its source page or cells. Includes lease abstraction, so CREparser Lease Abstraction is not needed alongside it.",
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "marketplace:creparser-lease-abstraction",
@@ -3566,6 +3671,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:eksplane",
+   "name": "Eksplane",
+   "origin": "marketplace",
+   "description": "Eksplane voor AWS: skills om het platform op te zetten, omgevingen toe te voegen, applicaties aan boord te nemen, plannen te implementeren en te beoordelen, met de alleen-lezen Eksplane MCP-server voor documenten, configuratiecontroles en planbeoordeling.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/eksplane",
+   "source": "https://github.com/khalidsaidi/eksplane/tree/dcd491af6c467b5a6fcd586b89659b24ef185a08/plugins/eksplane",
+   "verified": true,
+   "installs": 0,
+   "maker": "Eksplane",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Eksplane for AWS: skills to set up the platform, add environments, onboard applications, deploy and review plans, with the read-only Eksplane MCP server for docs, config checks and plan review."
+  },
+  {
    "id": "marketplace:elastic",
    "name": "Elastic",
    "origin": "marketplace",
@@ -3704,8 +3824,8 @@
    "id": "marketplace:equibles",
    "name": "Equibles",
    "origin": "marketplace",
-   "description": "Aandelen- en marktonderzoek voor Claude op basis van gegevens van Equibles: één skill die elke vraag doorstuurt naar de bijbehorende workflow (momentopnamen, financiële gegevens en modellen, winstvooruitzichten en samenvattingen, dossiers met regelcitaten, eigendom en insiders, korte rentes, opties, waardering, krediet, screens, vergelijkingen met collega's en sectoren, toeleveringsketens, congres- en overheidscontracten, fondsen, macro's, crypto en forex, internationale bedrijven en uw Equibles-portfolio's), waarbij elk cijfer is gedateerd en afkomstig.",
-   "category": "Code review & testen",
+   "description": "Aandelenonderzoek op basis van live marktgegevens: prijzen, opties, financiële gegevens, deponeringen met regelcitaten, winstoproepen, eigendom van 13F en insider, schermen en waarderingen, elk cijfer gedateerd en afkomstig.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/equibles",
    "source": "https://github.com/equibles/equibles-claude-plugin",
    "verified": true,
@@ -3713,7 +3833,7 @@
    "maker": "Equibles, Lda",
    "about": [],
    "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Stock and market research for Claude on Equibles data: one skill that routes each question to the matching workflow (snapshots, financials and models, earnings previews and recaps, filings with line citations, ownership and insiders, short interest, options, valuation, credit, screens, peer and industry comparisons, supply chains, Congress and government contracts, funds, macro, crypto and forex, international companies, and your Equibles portfolios), with every figure dated and sourced."
+   "descriptionOriginal": "Stock research on live market data: prices, options, financials, filings with line citations, earnings calls, 13F and insider ownership, screens and valuations, every figure dated and sourced."
   },
   {
    "id": "marketplace:equity-research",
@@ -3776,6 +3896,21 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Exa web search, content fetching, and multi-step research via MCP tools and skills."
+  },
+  {
+   "id": "marketplace:scrimba-explain",
+   "name": "Explain by Scrimba",
+   "origin": "marketplace",
+   "description": "Uitleg door Scrimba — vraag uw agent om alles uit te leggen in de vorm van een direct vertelde diavoorstelling: een concept, een document, een architectuur, een codebase, een git branch of PR. Live gebouwd met animaties, diagrammen, wiskunde en code, via een deelbare scrimba.com-link.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/scrimba-explain",
+   "source": "https://github.com/scrimba/explainer-mcp-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "descriptionOriginal": "Explain by Scrimba — ask your agent to explain anything as an instant narrated slideshow: a concept, a document, an architecture, a codebase, a git branch or PR. Built live with animations, diagrams, maths, and code, at a shareable scrimba.com link.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:explanatory-output-style",
@@ -4929,6 +5064,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:image-enhancer",
+   "name": "Image Enhancer",
+   "origin": "marketplace",
+   "description": "Beeldverbetering: verscherp en herstel een wazige, luidruchtige of oude foto uit uw MegaScenes-bibliotheek, met schonere details, minder korrel en herstelde gezichten, met een hogere resolutie.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/image-enhancer",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/806c2be3c3775ad4cebd9b05ff853b78fffce5fa/image-enhancer",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Image enhancer: sharpen and restore a blurry, noisy or old photo from your MegaScenes library, with cleaner detail, less grain and restored faces, at a higher resolution."
+  },
+  {
    "id": "community:image-enhancer",
    "name": "Image Enhancer",
    "origin": "community",
@@ -4939,6 +5089,21 @@
    "raw": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/image-enhancer/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation."
+  },
+  {
+   "id": "marketplace:image-upscaler",
+   "name": "Image Upscaler",
+   "origin": "marketplace",
+   "description": "Beeldopschaler: vergroot, verbeter en verscherp een afbeelding uit uw MegaScenes-bibliotheek tot 2x of 4x voor afdrukken, achtergronden en 4K-schermen. Het grotere bestand wordt binnen enkele seconden gegenereerd.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/image-upscaler",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/538ff241773d11da14091e5abae9f074930cf3b4/image-upscaler",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Image upscaler: enlarge, enhance and sharpen an image from your MegaScenes library to 2x or 4x for print, wallpapers and 4K screens. The larger file is generated in seconds."
   },
   {
    "id": "community:imagen",
@@ -5036,13 +5201,13 @@
    "id": "marketplace:intercom",
    "name": "Intercom",
    "origin": "marketplace",
-   "description": "Intercomintegratie voor Claude Code. Zoek gesprekken, analyseer klantondersteuningspatronen, zoek contacten op en c...",
-   "category": "Ontwikkeling",
+   "description": "Intercomintegratie voor Claude Code. Zoek gesprekken, analyseer klantondersteuningspatronen, zoek contacten en bedrijven op en installeer de Intercom Messenger. Verbind uw Intercom-werkruimte om realtime inzichten uit klantgegevens te krijgen.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/intercom",
    "source": "https://github.com/intercom/claude-plugin-external",
-   "verified": false,
+   "verified": true,
    "installs": 2952,
-   "maker": "Intercom",
+   "maker": "",
    "about": [
     "Connect your Intercom workspace to Claude Code for real-time access to customer support data. Search conversations, analyze support patterns, look up contacts and companies, and generate comprehensive customer profiles — all from your terminal. The plugin connects to Intercom's MCP server for read-only access to your workspace data.",
     "The plugin provides three core skills:",
@@ -5050,7 +5215,7 @@
     "builds full customer profiles by aggregating contact info, conversation history, key themes, and outstanding items into a single view."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and c..."
+   "descriptionOriginal": "Intercom integration for Claude Code. Search conversations, analyze customer support patterns, look up contacts and companies, and install the Intercom Messenger. Connect your Intercom workspace to get real-time insights from customer data."
   },
   {
    "id": "community:internal-comms",
@@ -5180,6 +5345,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:itinovo-crm",
+   "name": "itinovo CRM",
+   "origin": "marketplace",
+   "description": "Werk aan itinovo, het CRM voor reisbureaus, touroperators en DMC's, door met Claude te praten: zet de aanvraag van een klant om in een conceptofferte, laad de prijslijsten en klantenbestanden van leveranciers in, bekijk de vertrekken van de week, herzie een offerte na een wijzigingsverzoek.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/itinovo-crm",
+   "source": "https://github.com/itinovo-crm/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Itinovo S.r.l.",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Work on itinovo, the CRM for travel agencies, tour operators and DMCs, by talking to Claude: turn a client's request into a draft quote, load suppliers' price lists and client files, review the week's departures, revise a quote after a change request."
+  },
+  {
    "id": "marketplace:jdtls-lsp",
    "name": "Java LSP (Eclipse JDT.LS)",
    "origin": "marketplace",
@@ -5243,8 +5423,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Juniper Square is the operating system for the private markets. Query and act on your data across investor contacts, fund offerings, positions, subscriptions, documents, and more."
+   "descriptionOriginal": "Juniper Square is the operating system for the private markets. Query and act on your data across investor contacts, fund offerings, positions, subscriptions, documents, and more.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "community:kaizen",
@@ -5319,6 +5499,36 @@
    "about": [],
    "firstSeen": "2026-12-03",
    "descriptionOriginal": "Shared team memory for the AI tools your team uses. Your assistant checks what your team already knows before working on your team's code, services or decisions, with who checked each fact and when; saves a team decision you state and tells you what it saved; keeps notes when you ask; and shows who is working on what. One remote server at https://mcp.koalafix.com/mcp; you sign in through the browser the first time a tool is used. Nothing runs on your machine."
+  },
+  {
+   "id": "marketplace:kolena",
+   "name": "Kolena",
+   "origin": "marketplace",
+   "description": "Voer documenten uit een gesprek door via uw Kolena-agenten, volg de verwerking en lees de resultaten, met behulp van uw eigen Kolena-aanmelding en machtigingen.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/kolena",
+   "source": "https://github.com/kolenaio/kolena-plugins/tree/1504930e029a5003d0e210330342130abfb33047/plugins/kolena",
+   "verified": true,
+   "installs": 0,
+   "maker": "Kolena",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Run documents through your Kolena Agents from a conversation, follow processing, and read the results, using your own Kolena sign-in and permissions."
+  },
+  {
+   "id": "marketplace:kombai",
+   "name": "Kombai",
+   "origin": "marketplace",
+   "description": "Ontwerp en bouw gebruikersinterfaces met de geïnstalleerde Kombai desktop-app van Claude Code.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/kombai",
+   "source": "https://github.com/kombai-io/agent-plugins/tree/edb0c79c5dd85921d5e52e812dc0ad69efe8b47c/plugins/claude-code",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Design and build user interfaces with the installed Kombai desktop app from Claude Code."
   },
   {
    "id": "marketplace:kotlin-lsp",
@@ -6978,13 +7188,13 @@
    "description": "Optimaliseer de bedrijfsvoering: leveranciersbeheer, procesdocumentatie, wijzigingsbeheer, capaciteitsplanning en het bijhouden van naleving. Zorg ervoor dat uw organisatie efficiënt blijft draaien.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/operations",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/operations",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/93a4bd1e3f6d2fcdb8a826e036fe4a2c2fa006c6/operations",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Optimize business operations — vendor management, process documentation, change management, capacity planning, and compliance tracking. Keep your organization running efficiently."
+   "descriptionOriginal": "Optimize business operations — vendor management, process documentation, change management, capacity planning, and compliance tracking. Keep your organization running efficiently.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:operations-anthropics",
@@ -7336,13 +7546,28 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:photo-restoration",
+   "name": "Photo Restoration",
+   "origin": "marketplace",
+   "description": "Herstel oude of beschadigde foto's uit uw MegaScenes-bibliotheek: krassen, scheuren, vouwen, vlekken en vervaagde kleuren gerepareerd, dezelfde foto met dezelfde mensen.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/photo-restoration",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/538ff241773d11da14091e5abae9f074930cf3b4/photo-restoration",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Restore old or damaged photos from your MegaScenes library: scratches, tears, creases, stains and faded colors repaired, the same photo with the same people."
+  },
+  {
    "id": "marketplace:php-lsp",
    "name": "PHP LSP",
    "origin": "marketplace",
    "description": "PHP-taalserver (Intelefense) voor code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/php-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/php-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/php-lsp",
    "verified": true,
    "installs": 32856,
    "maker": "",
@@ -7516,7 +7741,7 @@
    "description": "Toolkit voor plug-inontwikkeling met skills voor het maken van agents, opdrachten, hooks, MCP-integraties en uitgebreide richtlijnen voor de plug-instructuur",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/plugin-dev",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ad30d62cd52ad0d0af1beda1eab7f61c601045d0/plugins/plugin-dev",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/plugin-dev",
    "verified": true,
    "installs": 67663,
    "maker": "",
@@ -8248,7 +8473,7 @@
    "description": "Optionele Qodo-regels ontdekken en standaardbeheerworkflows.",
    "category": "Productiviteit",
    "url": "https://claude.com/marketplace/plugins/qodo-standards",
-   "source": "https://github.com/qodo-ai/qodo-skills/tree/f51a92c8650fee41ba5e83369811e017b371a676/packages/qodo-standards",
+   "source": "https://github.com/qodo-ai/qodo-skills/tree/6be86b6a6bbc451d0194b80c99bdceb98e04d39a/packages/qodo-standards",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -8703,13 +8928,28 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:rootly-rootlyhq",
+   "name": "Rootly",
+   "origin": "marketplace",
+   "description": "Reactie op incidenten, triage van waarschuwingen, implementatiecontroles, servicestatus, bereikbaarheid, communicatie en retrospectives.",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/rootly-rootlyhq",
+   "source": "https://github.com/rootlyhq/agent-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Rootly",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Incident response, alert triage, deploy checks, service health, on-call, communications, and retrospectives."
+  },
+  {
    "id": "marketplace:ruby-lsp",
    "name": "Ruby LSP",
    "origin": "marketplace",
-   "description": "Ruby-taalserver voor Claude Code, die code-intelligentie en -analyse biedt.",
+   "description": "Ruby-taalserver voor code-intelligentie en -analyse",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/ruby-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ea0a38e1d671aa18a30431c9160e31193dc9860b/plugins/ruby-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/ruby-lsp",
    "verified": true,
    "installs": 8903,
    "maker": "",
@@ -8720,7 +8960,7 @@
     "Analysis features surface syntax errors and linting violations inline, while formatting support keeps your code consistent on save or on demand — including range formatting and on-type completion of"
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Ruby language server for Claude Code, providing code intelligence and analysis."
+   "descriptionOriginal": "Ruby language server for code intelligence and analysis"
   },
   {
    "id": "marketplace:runpod",
@@ -8974,21 +9214,6 @@
    "maker": "",
    "about": [],
    "descriptionOriginal": "AI agent skills for integrating the Scandit Data Capture SDK — product selection, documentation, and implementation guides for barcode scanning, ID capture, and smart label capture.",
-   "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:scrimba-explain",
-   "name": "Scrimba Explain",
-   "origin": "marketplace",
-   "description": "Uitleg door Scrimba — vraag uw agent om alles uit te leggen in de vorm van een direct vertelde diavoorstelling: een concept, een document, een architectuur, een codebase, een git branch of PR. Live gebouwd met animaties, diagrammen, wiskunde en code, via een deelbare scrimba.com-link.",
-   "category": "Documenten",
-   "url": "https://claude.com/marketplace/plugins/scrimba-explain",
-   "source": "https://github.com/scrimba/explainer-mcp-plugin",
-   "verified": true,
-   "installs": 0,
-   "maker": "",
-   "about": [],
-   "descriptionOriginal": "Explain by Scrimba — ask your agent to explain anything as an instant narrated slideshow: a concept, a document, an architecture, a codebase, a git branch or PR. Built live with animations, diagrams, maths, and code, at a shareable scrimba.com link.",
    "firstSeen": "2000-01-01"
   },
   {
@@ -9716,7 +9941,7 @@
    "description": "Stripe-ontwikkelingsplug-in voor Claude",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/stripe",
-   "source": "https://github.com/stripe/ai/tree/72e7e79e08e245063e87d61f60340e55e54c68f4/providers/claude/plugin",
+   "source": "https://github.com/stripe/ai/tree/6a71a48307fbae89b1b8dc414c2e040a9e633606/providers/claude/plugin",
    "verified": true,
    "installs": 61066,
    "maker": "",
@@ -9740,6 +9965,21 @@
    "raw": "https://raw.githubusercontent.com/NeoLabHQ/context-engineering-kit/master/plugins/sadd/skills/subagent-driven-development/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Dispatches independent subagents for individual tasks with code review checkpoints between iterations for rapid, controlled development."
+  },
+  {
+   "id": "marketplace:subbly-ecommerce-toolkit",
+   "name": "Subbly Ecommerce Toolkit",
+   "origin": "marketplace",
+   "description": "Verbind uw AI-assistent met Subbly, het e-commerceplatform. Beheer producten, bundels, abonnementen, klanten, bestellingen, kortingsbonnen en webhooks in uw winkel en bouw aangepaste winkelpuien met de Subbly SDK en winkelwagenwidget.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/subbly-ecommerce-toolkit",
+   "source": "https://github.com/subbly/subbly-ai-toolkit",
+   "verified": true,
+   "installs": 0,
+   "maker": "Subbly",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Connect your AI assistant to Subbly, the ecommerce platform. Manage products, bundles, subscriptions, customers, orders, coupons and webhooks in your store, and build custom storefronts with the Subbly SDK and cart widget."
   },
   {
    "id": "marketplace:subtext",
@@ -9881,7 +10121,7 @@
    "description": "Deskundige assistent voor het testen van PactFlow- en Pact-contracten: consumentgestuurde contracten, providerverificatie, can-i-deploy, BDCT, Drift CLI en OpenAPI-specificatieparsing. Inclusief gespecialiseerde agenten voor het beoordelen en genereren van pacttests.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/swagger-contract-testing",
-   "source": "https://github.com/pactflow/pactflow-agent-skills/tree/f91fadf00ec4cfcd24689f133487fa8ac9b57499/plugins/swagger-contract-testing",
+   "source": "https://github.com/pactflow/pactflow-agent-skills/tree/4259055a23ee41e9875781d3c5662dad29501888/plugins/swagger-contract-testing",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -10521,7 +10761,7 @@
    "id": "marketplace:vaadin-skills",
    "name": "Vaadin Skills",
    "origin": "marketplace",
-   "description": "Skills en tools voor het bouwen van hoogwaardige Vaadin 25-applicaties met Java/Flow - thema's, visueel ontwerp en formulierindeling. Inclusief de gehoste Vaadin MCP-server voor actuele documentatie en API-zoekopdrachten.",
+   "description": "Skills en tools voor het bouwen van hoogwaardige Vaadin 25-applicaties met Java/Flow - thema's, visueel ontwerp, formulierindeling, browserloze UI-testen en het beoordelen van code voor oplossingen waar Vaadin al een API heeft. Inclusief de gehoste Vaadin MCP-server voor actuele documentatie en API-zoekopdrachten.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/vaadin-skills",
    "source": "https://github.com/vaadin/agent-skills",
@@ -10529,8 +10769,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "descriptionOriginal": "Skills and tools for building high-quality Vaadin 25 applications with Java/Flow — theming, visual design, and form layout. Includes the hosted Vaadin MCP server for current documentation and API lookup.",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Skills and tools for building high-quality Vaadin 25 applications with Java/Flow — theming, visual design, form layout, browserless UI testing, and reviewing code for workarounds where Vaadin already has an API. Includes the hosted Vaadin MCP server for current documentation and API lookup."
   },
   {
    "id": "marketplace:valtown",
@@ -10633,6 +10873,21 @@
    "descriptionOriginal": "Official EU and national law for AI assistants: cited provisions as in force on any date."
   },
   {
+   "id": "marketplace:verity-by-codacy",
+   "name": "Verity by Codacy",
+   "origin": "marketplace",
+   "description": "Een paarprogrammeur voor codeeragenten. Verity werkt samen met de agent, spoort logische fouten, gaten in de bedoelingen en beveiligingsfouten op voordat de code Git bereikt, en geeft de oplossing terug. Bij logica waarbij de volgorde van gebeurtenissen ertoe doet, zoals betalingen en authenticatie, zoekt formele verificatie naar de volgorde die uw regel overtreedt, en alleen een bug die wordt gereproduceerd op de echte codeblokken. Wat het opvangt, voedt een kennisbasis waarop de volgende sessie voortbouwt.",
+   "category": "Security",
+   "url": "https://claude.com/marketplace/plugins/verity-by-codacy",
+   "source": "https://github.com/codacy/verity/tree/6b1f6a84690b6ccd4f8cfaa8345d6ec7e4043de6/plugins/verity",
+   "verified": true,
+   "installs": 0,
+   "maker": "Codacy",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "A pair programmer for coding agents. Verity works alongside the agent, catches logic errors, intent gaps and security flaws before the code reaches Git, and hands the fix back. On logic where the order of events matters, such as payments and authentication, formal verification searches for the sequence that breaks your rule, and only a bug it reproduces on the real code blocks. What it catches feeds a knowledge base the next session builds on."
+  },
+  {
    "id": "marketplace:versori-skills",
    "name": "Versori Skills",
    "origin": "marketplace",
@@ -10694,6 +10949,21 @@
    "descriptionOriginal": "Edit, clip, subtitle and search videos. The VideoDB server uploads media, creates shareable playback/download links, switches collections between public and private, sends webhook alerts and feedback, and can permanently delete media, collections and analysis data. Processing and GPU sandbox compute use account credits. Desktop screen/audio capture requires a local desktop app on macOS or Windows; it is unavailable through web/mobile chat or the hosted connector. Live monitoring and capture"
   },
   {
+   "id": "marketplace:videorecompress-studio",
+   "name": "VideoRecompress Studio",
+   "origin": "marketplace",
+   "description": "VideoRecompress Studio op uw Windows-pc vanaf uw AI-agent: videobestanden verkleinen met H.265/AV1- en GPU-codering, één bestand of een hele map. Wordt lokaal uitgevoerd op uw bestanden.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/videorecompress-studio",
+   "source": "https://github.com/contentasoftware/videorecompress-studio-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ContentaSoft AB",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "VideoRecompress Studio on your Windows PC from your AI agent: shrinking video files with H.265/AV1 and GPU encoding, one file or a whole folder. Runs locally on your files."
+  },
+  {
    "id": "marketplace:vidiq",
    "name": "vidIQ",
    "origin": "marketplace",
@@ -10727,6 +10997,21 @@
    ],
    "descriptionOriginal": "Skills for VillageSQL (MySQL with extensions): build extensions end-to-end (including porting PostgreSQL extensions to MySQL) and install VillageSQL Server.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:vocal-remover",
+   "name": "Vocal Remover",
+   "origin": "marketplace",
+   "description": "Vocal remover: splits een nummer uit je MegaScenes-bibliotheek op in instrumentale nummers en zang, twee bestanden voor karaoke, covers, oefenen en remixen, of in zes stems.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/vocal-remover",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/806c2be3c3775ad4cebd9b05ff853b78fffce5fa/vocal-remover",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems."
   },
   {
    "id": "marketplace:voila-api",
@@ -11116,6 +11401,36 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:zapier-for-home-services",
+   "name": "Zapier for Home Services",
+   "origin": "marketplace",
+   "description": "Beheer de kantoorkant van een thuisservicebedrijf met Jobber, Housecall Pro en ServiceTitan: beantwoord nieuwe leads, volg openstaande schattingen, sms afspraakherinneringen en ontvang meer Google-recensies. Werkt via Zapier met JobNimbus, ServiceM8, Workiz, CompanyCam en QuickBooks Online, plus leads van Yelp, Angi, Thumbtack, CallRail en Facebook Lead Ads. Gebouwd voor loodgieters-, HVAC-, dakdekkers-, elektriciteits-, schoonmaak- en landschapsbedrijven. Doe het eenmalig vanuit een chat of laat het draaien als een automatisering.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/zapier-for-home-services",
+   "source": "https://github.com/zapier/mcp/tree/ebc2accdfc2854f58fd3f1143bda8c1849ee0778/plugins/zapier-home-services",
+   "verified": true,
+   "installs": 0,
+   "maker": "Zapier",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Run the office side of a home service business with Jobber, Housecall Pro and ServiceTitan: answer new leads, chase open estimates, text appointment reminders and get more Google reviews. Works through Zapier with JobNimbus, ServiceM8, Workiz, CompanyCam and QuickBooks Online, plus leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads. Built for plumbing, HVAC, roofing, electrical, cleaning and landscaping companies. Do it once from a chat or keep it running as an automation."
+  },
+  {
+   "id": "marketplace:zapier-for-sales",
+   "name": "Zapier for Sales",
+   "origin": "marketplace",
+   "description": "Werk aan leads en deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM en LeadConnector: sms nieuwe leads binnen enkele minuten, log notities van Plaud, Fathom en Fireflies in de CRM, maak deals wanneer een Calendly-vergadering is geboekt en volg PandaDoc- en Docusign-voorstellen. Werkt via Zapier met Quo, Twilio, RingCentral en Aircall voor bellen en sms'en. Doe het eenmalig vanuit een chat of als automatisering voor elke nieuwe lead of geboekte meeting.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/zapier-for-sales",
+   "source": "https://github.com/zapier/mcp/tree/ebc2accdfc2854f58fd3f1143bda8c1849ee0778/plugins/zapier-sales",
+   "verified": true,
+   "installs": 0,
+   "maker": "Zapier",
+   "about": [],
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Work leads and deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM and LeadConnector: text new leads within minutes, log Plaud, Fathom and Fireflies call notes to the CRM, create deals when a Calendly meeting is booked, and track PandaDoc and Docusign proposals. Works through Zapier with Quo, Twilio, RingCentral and Aircall for calls and texts. Do it once from a chat or as an automation for every new lead or booked meeting."
+  },
+  {
    "id": "marketplace:zilliz",
    "name": "zilliz",
    "origin": "marketplace",
@@ -11149,7 +11464,7 @@
   },
   {
    "id": "marketplace:zoom-plugin",
-   "name": "zoom-plugin",
+   "name": "Zoom Plugin",
    "origin": "marketplace",
    "description": "Claude-plug-in voor het plannen, bouwen en debuggen van Zoom-integraties tussen REST API's, SDK's, webhooks, bots en MCP...",
    "category": "Code review & testen",
@@ -11161,8 +11476,8 @@
    "about": [
     "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP workflows."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP..."
+   "descriptionOriginal": "Claude plugin for planning, building, and debugging Zoom integrations across REST APIs, SDKs, webhooks, bots, and MCP...",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:zoominfo",
@@ -11256,17 +11571,24 @@
   "marketplace:oak-national-academy",
   "marketplace:idc-quanta",
   "marketplace:proxy-mail-qa",
-  "marketplace:monday-crm"
+  "marketplace:monday-crm",
+  "marketplace:microsoft-docs"
  ],
- "updated": "2026-12-03T18:24:23.650795+00:00",
+ "updated": "2026-12-04T23:27:28.221516+00:00",
  "tonight": {
-  "date": "2026-12-03",
-  "id": "marketplace:monday-crm",
+  "date": "2026-12-04",
+  "id": "marketplace:microsoft-docs",
   "text": [
-   "Voer uw maandag-CRM uit in duidelijke taal. Bouw een pijplijn vanaf het begin, begin de dag met een gerangschikte dealbriefing, start een prognosedashboard, controleer de gezondheid van het bord, ruim rommelige gegevens in bulk op en zet vergadernotities om in dealupdates. Elke skill wordt maandag teruggeschreven als een echte update, document of dashboard. Gebouwd op de officiële Monday MCP-connector."
+   "Verbindt Claude rechtstreeks met officiële Microsoft-documentatie op learn.microsoft.com, waardoor u nauwkeurige, actuele technische informatie krijgt voor Azure, .NET, Windows, Microsoft 365, Power Platform en meer. De plug-in biedt drie kernhulpmiddelen: semantisch zoeken in de documentatiebibliotheek van Microsoft, het ophalen van volledige pagina's waarmee documenten worden omgezet in markdown, en een speciale zoekactie naar codevoorbeelden met taalfiltering. Dit helpt hallucinaties te voorkomen door reacties te baseren op first-party Microsoft-inhoud.",
+   "De plug-in bevat drie skills. De",
+   "documentatiezoekopdrachten voor vaardighedengidsen voor concepten, tutorials, configuratie en best practices. De",
+   "skill valideert SDK-code aan de hand van officiële API-referenties en werkvoorbeelden, waarbij de handtekeningen van de methoden, parametertypen en de afschrijvingsstatus worden bevestigd voordat u deze verzendt. De"
   ],
   "textOriginal": [
-   "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector."
+   "Connects Claude directly to official Microsoft documentation on learn.microsoft.com, giving you accurate, up-to-date technical information for Azure, .NET, Windows, Microsoft 365, Power Platform, and more. The plugin provides three core tools: semantic search across Microsoft's documentation library, full-page fetching that converts docs to markdown, and a dedicated code sample search with language filtering. This helps prevent hallucinations by grounding responses in first-party Microsoft content.",
+   "The plugin includes three skills. The",
+   "skill guides documentation lookups for concepts, tutorials, configuration, and best practices. The",
+   "skill validates SDK code against official API references and working examples — confirming method signatures, parameter types, and deprecation status before you ship. The"
   ]
  }
 }

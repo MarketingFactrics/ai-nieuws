@@ -1,6 +1,88 @@
 {
  "editions": [
   {
+   "date": "2026-12-05",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.337",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code: 2 nieuwe versies (v2.1.336 → v2.1.337)",
+     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+     "published": "2026-12-04T19:25:32+00:00",
+     "summary": "`overflowY=\"scroll\"` toegevoegd voor het venster van een mod, ongebonden akkoorden in `ui.key`, een spinner voor een lopende `Progress`, en klikbare bestandspaden in de Markdown van een mod · `/plugin install ` toegevoegd in de terminal: typ of plak een `git@`, `https://` of `owner/repo` adres om een plug-in te installeren en deze meteen te gebruiken · Afbeeldingskaarten voor mods toegevoegd: in de terminal een `Button` kan de elementen 'Box' en 'Image' als één besturingselement bevatten",
+     "bullets": [
+      "`overflowY=\"scroll\"` toegevoegd voor het mod-venster, ongebonden akkoorden in `ui.key`, een spinner voor een actieve `Progress` en klikbare bestandspaden in de Markdown van een mod",
+      "`/plugin install ` toegevoegd in de terminal: typ of plak een `git@`, `https://` of `owner/repo` adres om een plug-in te installeren en deze meteen te gebruiken",
+      "Afbeeldingskaarten toegevoegd voor mods: in de terminal kan een 'Button' de elementen 'Box' en 'Image' als één besturingselement bevatten",
+      "`built_in` toegevoegd aan de MCP-serverdetails die hooks ontvangen: Claude Desktop zet het op zijn eigen servers, waarvan sommige opdrachten uitvoeren of de computer besturen",
+      "\"Uitvoeren op de achtergrond\" toegevoegd voor een hardloopvaardigheid in desktop-, cloud- en afstandsbedieningssessies, behalve bij externe providers; `achtergrond: false` in zijn...",
+      "Meer gevallen opgelost waarbij Claude en artefactpublicatieprompts een artefact privé noemden terwijl andere mensen het konden openen",
+      "Probleem opgelost dat Claude de git branch en status verloor na een compressie in mappen waar de `git status` langzaam is",
+      "Een probleem opgelost waarbij opdrachten met meerdere regels die werden gekopieerd uit Claude's antwoorden, waarbij de linkermarge niet correct werd weergegeven wanneer ze in de shell-modus werden geplakt",
+      "Hooks en een statusregel toegevoegd aan de instellingen die Claude Code toepast vanuit een organisatie die wordt beheerd in de Enterprise Admin Console van Anthropic, inclusief hooks...",
+      "Ondersteuning toegevoegd voor een basis-URL op Amazon Bedrock-, Mantle-, Google Cloud's Agent Platform- en Microsoft Foundry-verbindingen in organisaties die worden beheerd in Anthropic's...",
+      "Aanmelding door identiteitsprovider toegevoegd voor een Amazon Bedrock-proxy in Enterprise Admin Console-organisaties: voer `/login` uit, zodra een beheerder de…",
+      "Rijen toegevoegd aan `/status` voor organisaties die worden beheerd in de Enterprise Admin Console van Anthropic: het AWS-profiel dat ze hebben gekozen en hoe hun aanmelding betrekking heeft op uw..."
+     ],
+     "titleOriginal": "claude-code: 2 nieuwe versies (v2.1.336 → v2.1.337)",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50764475",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Claude valt nog steeds voor oude jailbreak-exploits",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "published": "2026-12-04T18:03:19+00:00",
+     "summary": "251 punten · 127 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50764475",
+     "score": 251,
+     "titleOriginal": "Claude still falls for old jailbreak exploits",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:Tdpf7fKePpo",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "WAT? Deze 6 skills kunnen van Claude Code een technisch systeem maken",
+     "url": "https://www.youtube.com/watch?v=Tdpf7fKePpo",
+     "published": "2026-12-04T09:15:19+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video loop ik door de vaardighedenrepository van Matt Pocock met behulp van de momentopname van 27 november 2026 en laat ik zien hoe je deze kunt installeren via plug-ins of npx-skills, en vervolgens de installatievaardigheid kunt uitvoeren.…",
+     "image": "https://i.ytimg.com/vi/Tdpf7fKePpo/hqdefault.jpg",
+     "videoId": "Tdpf7fKePpo",
+     "titleOriginal": "WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50754549",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Persoonlijke financiën in Claude",
+     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+     "published": "2026-12-04T00:23:05+00:00",
+     "summary": "207 punten · 200 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50754549",
+     "score": 207,
+     "titleOriginal": "Personal Finance in Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:hdFfDdPXRVk",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "39 essentiële Claude-codetrucs in slechts 17 minuten",
+     "url": "https://www.youtube.com/watch?v=hdFfDdPXRVk",
+     "published": "2026-12-04T13:00:47+00:00",
+     "summary": "500 gratis Clay Leads: http://clay.link/l00nE7F GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=39-claude-code-tricks&sl=yt_39-claude-code-tricks Mijn GRATIS bronnen:…",
+     "image": "https://i.ytimg.com/vi/hdFfDdPXRVk/hqdefault.jpg",
+     "videoId": "hdFfDdPXRVk",
+     "titleOriginal": "39 Essential Claude Code Tricks in Just 17 Minutes",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "items": [
     {
@@ -1518,121 +1600,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-12",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.323",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.323",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.323",
-     "published": "2026-11-12T22:12:13+00:00",
-     "summary": "Codemodus toegevoegd, een experimentele opt-in waarin Claude JavaScript schrijft om zijn tools aan te roepen; zie https://code.claude.com/docs/en/code-mode om het in te schakelen, of om... · `engines[\"claude-code\"]` toegevoegd aan `plugin.json`: plug-ins buiten het aangegeven Claude Code-versiebereik zijn niet...",
-     "bullets": [
-      "Codemodus toegevoegd, een experimentele opt-in waarin Claude JavaScript schrijft om zijn tools aan te roepen; zie https://code.claude.com/docs/en/code-mode om het in te schakelen, of om…",
-      "`engines[\"claude-code\"]` toegevoegd aan `plugin.json`: plug-ins buiten het aangegeven Claude Code-versiebereik worden niet geïnstalleerd, bijgewerkt of geladen, en installeren en...",
-      "Typecontrole van de TypeScript hooks-module van een plug-in toegevoegd aan `claude plugin validate`; elke bevinding is een waarschuwing, en `--strict` faalt",
-      "Toegevoegd aan `claude plugin validate` de `$` zelfstandige naamwoorden de `engine.create` hook van een mod voegt toe, onthoudt of vervangt",
-      "Ondersteuning toegevoegd voor `CLAUDE_CODE_AUTO_MODE_MODEL` in beheerde instellingen voor Claude Desktop-sessies op externe providers (wordt van kracht zodra Claude Desktop...",
-      "Een optiemenu toegevoegd (stoppen, overschakelen naar gebruikskredieten, upgraden) wanneer een model gebruikskredieten nodig heeft die zijn uitgeschakeld of opgebruikt",
-      "Elke 30 seconden een voortgangshartslag toegevoegd terwijl hooks lang duren in `claude -p`- en SDK-sessies, zodat een host zoals Claude Desktop de beurt niet beëindigt als vastgelopen...",
-      "Ondersteuning voor `.docx` toegevoegd aan het uploaden van artefact-tools"
-     ],
-     "titleOriginal": "claude-code v2.1.323",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/claude-for-manufacturing",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Claude for Manufacturing: AI-plug-in voor fabrieksteams",
-     "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-     "published": "2026-11-12T00:00:00+00:00",
-     "summary": "Claude for Manufacturing stelt offertes, kwaliteitsrapporten en leveranciersverzoeken op uit de eigen administratie van uw fabriek, zodat uw team deze kan beoordelen en goedkeuren.",
-     "image": "https://claude.com/resources/articles/claude-for-manufacturing/opengraph-image/og",
-     "titleOriginal": "Claude for Manufacturing: AI plugin for plant teams",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:YUYeHMsqbmY",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Maak kennis met Claude Meetings",
-     "url": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
-     "published": "2026-11-12T20:10:59+00:00",
-     "summary": "Maak kennis met Claude Meetings: voeg Claude toe aan het videogesprek van uw team en het bouwt samen met u documenten, whiteboards en andere artefacten terwijl u nog aan het praten bent. Claude sluit zich aan als zichtbare deelnemer. Stel hem hardop of in de chat een vraag, of laat hem een document starten. Jouw team kan zien...",
-     "image": "https://i.ytimg.com/vi/YUYeHMsqbmY/hqdefault.jpg",
-     "videoId": "YUYeHMsqbmY",
-     "titleOriginal": "Introducing Claude Meetings",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/claude-meetings",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Maak kennis met Claude Meetings, nu in bèta",
-     "url": "https://claude.com/resources/articles/claude-meetings",
-     "published": "2026-11-12T00:00:00+00:00",
-     "summary": "Voeg Claude toe aan uw videogesprekken om aantekeningen te maken, vragen te beantwoorden en documenten en whiteboards te maken terwijl uw team praat.",
-     "image": "https://claude.com/resources/articles/claude-meetings/opengraph-image/og",
-     "titleOriginal": "Introducing Claude Meetings, now in beta",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50465829",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Antropische beursgang",
-     "url": "https://ipo.anthropic.com/us/",
-     "published": "2026-11-12T11:46:41+00:00",
-     "summary": "749 punten · 749 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50465829",
-     "score": 749,
-     "titleOriginal": "Anthropic IPO",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:fLjGgbW0Ki8",
-     "kind": "video",
-     "source": "Cole Medin",
-     "title": "Uw complete gids voor Fable 5.2 (wanneer te gebruiken, inspanningsniveaus, aanwijzingen)",
-     "url": "https://www.youtube.com/watch?v=fLjGgbW0Ki8",
-     "published": "2026-11-12T04:24:26+00:00",
-     "summary": "Fable 5.2 is het slimste model dat je momenteel in Claude Code kunt gebruiken, en het is ook de snelste manier om je tarieflimieten te overschrijden. Dit is dus mijn gids om er het maximale uit te halen! Ik bespreek waar Fable het eigenlijk waard is ten opzichte van Opus 5.5 (en waar dat niet het geval is), het inspanningsniveau …",
-     "image": "https://i.ytimg.com/vi/fLjGgbW0Ki8/hqdefault.jpg",
-     "videoId": "fLjGgbW0Ki8",
-     "titleOriginal": "Your Complete Guide to Fable 5.2 (When to Use It, Effort Levels, Prompting)",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xul18m",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "Mijn game is verwijderd uit de gamedev-subs vanwege het gebruik van AI, dus hier is precies hoe ik het met Claude heb gemaakt",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xul18m/my_game_got_removed_from_gamedev_subs_for_using/",
-     "published": "2026-11-12T18:46:30+00:00",
-     "summary": "Ik maak al 19 jaar games. De afgelopen jaren was het een baan geworden en ik vond het niet meer leuk. Een paar weken geleden heb ik mezelf een uitdaging gesteld: in mijn eentje een klein spel door de hele pijplijn spelen met AI. Dat betekende ontwikkeling, kunst, marketing, de Steam-pagina, ...",
-     "image": "https://external-preview.redd.it/aG9raXl5MnY4ODFpMbje467g1BDMjuevrmY1hfpANzbJiCNApR1NH8LZyVzD.png?width=640&crop=smart&auto=webp&s=09e714f6c46e46722c31030375f2d14eb7f83c6a",
-     "score": 100,
-     "titleOriginal": "My game got removed from gamedev subs for using AI, so here’s exactly how I made it with Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xuhanm",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "Mogen we niet eens fundamentele biologievragen stellen?",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xuhanm/are_we_not_allowed_to_even_ask_basic_biology/",
-     "published": "2026-11-12T16:28:51+00:00",
-     "summary": "ingediend door /u/EndLineTech03 [link] [opmerkingen]",
-     "image": "https://preview.redd.it/2uzu1x7lk71i1.jpeg?width=640&crop=smart&auto=webp&s=741b8211f3f25b10fd1060336f2c66b742bb601d",
-     "score": 99,
-     "titleOriginal": "Are we not allowed to even ask basic biology questions?",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2257,6 +2224,8 @@
    "gh:anthropics/claude-code:v2.1.333",
    "gh:anthropics/claude-code:v2.1.334",
    "gh:anthropics/claude-code:v2.1.335",
+   "gh:anthropics/claude-code:v2.1.336",
+   "gh:anthropics/claude-code:v2.1.337",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2339,6 +2308,8 @@
    "hn:50716345",
    "hn:50717029",
    "hn:50735572",
+   "hn:50754549",
+   "hn:50764475",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2822,6 +2793,7 @@
    "yt:T2sogF_YacI",
    "yt:T8IReVFl-lM",
    "yt:TD0VZSWmUoQ",
+   "yt:Tdpf7fKePpo",
    "yt:TqsT28sRag8",
    "yt:UTubvRLX2j4",
    "yt:Up_Z9sVQdy0",
@@ -2859,6 +2831,7 @@
    "yt:h76wUNmRqxc",
    "yt:hW-DwhEY8FA",
    "yt:hc34VXRoX7s",
+   "yt:hdFfDdPXRVk",
    "yt:i2TQy33mYhE",
    "yt:iF5IWjOWcA4",
    "yt:idJQMJwHtyM",
@@ -2897,7 +2870,7 @@
    "yt:z7cNbsr3b5s",
    "yt:zTfpVoIT03s"
   ],
-  "last_run": "2026-12-03T18:23:59.265261+00:00"
+  "last_run": "2026-12-04T23:27:04.472113+00:00"
  },
- "generated": "2026-12-03T18:23:59.265261+00:00"
+ "generated": "2026-12-04T23:27:04.472113+00:00"
 }
