@@ -207,8 +207,8 @@
    "installs": 0,
    "maker": "Adspirer",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Run Google Ads and Microsoft Advertising (Bing Ads) search campaigns from Claude through Adspirer's hosted Search Ads MCP server. Research Google keywords with live CPC and search volume, review search terms and add negative keywords, find wasted spend, check impression share and Quality Score, and manage bids, budgets and responsive search ad copy across Search, Shopping and Performance Max. It can also read Google Analytics 4, Search Console and Tag Manager when you connect them, and audit"
+   "descriptionOriginal": "Run Google Ads and Microsoft Advertising (Bing Ads) search campaigns from Claude through Adspirer's hosted Search Ads MCP server. Research Google keywords with live CPC and search volume, review search terms and add negative keywords, find wasted spend, check impression share and Quality Score, and manage bids, budgets and responsive search ad copy across Search, Shopping and Performance Max. It can also read Google Analytics 4, Search Console and Tag Manager when you connect them, and audit",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:adspirer-social-ads",
@@ -224,6 +224,21 @@
    "about": [],
    "firstSeen": "2026-12-04",
    "descriptionOriginal": "Run Meta Ads (Facebook and Instagram) and TikTok Ads from Claude through Adspirer's hosted Social Ads MCP server. Report on spend, ROAS, CPA and CTR, catch creative fatigue, analyze audiences and placements, find wasted spend, research competitor ads, read lead-form submissions, and build image, video, carousel and Advantage+ catalog campaigns on Meta and video campaigns on TikTok. New campaigns are created paused, and every spend change needs your approval."
+  },
+  {
+   "id": "marketplace:adwhispr-ads-marketing-agent",
+   "name": "AdWhispr Ads & Marketing Agent",
+   "origin": "marketplace",
+   "description": "Lanceer, beheer en optimaliseer uw eigen advertentieaccounts vanuit de chat, en onderzoek de advertenties van elk merk. Gebruik dit wanneer de gebruiker wil zien hoe zijn campagnes presteren, verspilde uitgaven wil vinden, een campagne wil onderbreken of hervatten, een budget of targeting wil wijzigen, een nieuwe campagne wil lanceren of wil vragen wie zijn concurrenten zijn en welke advertenties werken. Verbindt de eigen Meta- (Facebook en Instagram), Google, TikTok, X, ChatGPT Ads en LinkedIn-accounts van de gebruiker: echte uitgaven, klikken en conversies, diagnostiek op trefwoordniveau op Google Search",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/adwhispr-ads-marketing-agent",
+   "source": "https://github.com/basilnas/adwhispr-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Launch, manage and optimize your own ad accounts from chat, and research any brand's ads. Use when the user wants to see how their campaigns are doing, find wasted spend, pause or resume a campaign, change a budget or targeting, launch a new campaign, or asks who their competitors are and what ads are working. Connects the user's own Meta (Facebook and Instagram), Google, TikTok, X, ChatGPT Ads and LinkedIn accounts: real spend, clicks and conversions, keyword-level diagnostics on Google Search"
   },
   {
    "id": "marketplace:agent-sdk-dev",
@@ -274,8 +289,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Give your agent its own email address, separate from your mailbox. Create inboxes, send and receive email, automate email workflows, and create accounts with AgentID."
+   "descriptionOriginal": "Give your agent its own email address, separate from your mailbox. Create inboxes, send and receive email, automate email workflows, and create accounts with AgentID.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:ai-adoption",
@@ -462,7 +477,7 @@
    "id": "marketplace:allium",
    "name": "Allium",
    "origin": "marketplace",
-   "description": "Vraag blockchain-gegevens op in meer dan 135 ketens met Allium. Zoek schema's, voer SQL uit, lees live prijzen en saldi en bouw Explorer-query's, grafieken en dashboards.",
+   "description": "Vraag blockchain-gegevens op in meer dan 135 ketens met Allium. Zoek schema's, voer SQL uit en bouw Explorer-query's, grafieken en dashboards.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/allium",
    "source": "https://github.com/allium-labs/allium-claude-plugin",
@@ -470,8 +485,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "descriptionOriginal": "Query blockchain data across 135+ chains with Allium. Search schemas, run SQL, read live prices and balances, and build Explorer queries, charts, and dashboards.",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Query blockchain data across 135+ chains with Allium. Search schemas, run SQL, and build Explorer queries, charts, and dashboards."
   },
   {
    "id": "marketplace:alloydb",
@@ -1948,6 +1963,21 @@
    "firstSeen": "2026-11-27"
   },
   {
+   "id": "marketplace:chatway-customer-support",
+   "name": "Chatway Customer Support",
+   "origin": "marketplace",
+   "description": "Beheer de omnichannel-klantenondersteuning van Claude met Chatway. Beantwoord klanten via livechat op de website, WhatsApp Business, Facebook Messenger, Instagram DM's en e-mail in één gedeelde inbox. Gebruik AI om vragen uit uw kennisbank te beantwoorden, gesprekken te beoordelen en toe te wijzen, door te geven aan menselijke agenten en ondersteuningstrends te analyseren. Chatway biedt ook een ingebouwde AI-chatbot, ticketing, automatiseringen en mobiele apps. Werkt met Shopify, WordPress, Wix en elke website.",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/chatway-customer-support",
+   "source": "https://github.com/chatway-app/chatway-mcp-server/tree/c446786408d733baf7d440974cdfa2433a1ab557/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "Chatway",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Manage omnichannel customer support from Claude with Chatway. Reply to customers across website live chat, WhatsApp Business, Facebook Messenger, Instagram DMs, and email in one shared inbox. Use AI to answer questions from your knowledge base, triage and assign conversations, hand off to human agents, and analyze support trends. Chatway also offers a built-in AI chatbot, ticketing, automations, and mobile apps. Works with Shopify, WordPress, Wix, and any website."
+  },
+  {
    "id": "marketplace:chdb",
    "name": "chDB",
    "origin": "marketplace",
@@ -2102,8 +2132,8 @@
    "installs": 0,
    "maker": "Superdocs",
    "about": [],
-   "firstSeen": "2026-12-01",
-   "descriptionOriginal": "Answers from your PDFs, cited to the exact passage and highlighted in an interactive viewer."
+   "descriptionOriginal": "Answers from your PDFs, cited to the exact passage and highlighted in an interactive viewer.",
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "marketplace:ckeditor",
@@ -2622,7 +2652,7 @@
    "description": "Stroomlijn je git-workflow met eenvoudige opdrachten voor het committen, pushen en maken van pull-aanvragen",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/commit-commands",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/1331242ea877583fc40794a535514bd9591cf20c/plugins/commit-commands",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/0222014ee4c005916dd3662a736fa3d0409b89ab/plugins/commit-commands",
    "verified": true,
    "installs": 171244,
    "maker": "",
@@ -4530,6 +4560,21 @@
    "descriptionOriginal": "Turn scanned PDFs and images into searchable PDFs with selectable, copyable text."
   },
   {
+   "id": "marketplace:gift-finder-by-supraise",
+   "name": "Gift Finder by Supraise",
+   "origin": "marketplace",
+   "description": "Vind het juiste cadeau voor iedereen: beschrijf de persoon en het budget en ontvang echte producten van grote retailers, verstuur het vervolgens eenmalig of zorg voor een terugkerende verrassing. Je beoordeelt en betaalt op Supraise.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/gift-finder-by-supraise",
+   "source": "https://github.com/ilaiadaya/supraise-plugins/tree/164d4627c3c745db25ea5c45da7670ef8532a92e/supraise-gift-finder",
+   "verified": true,
+   "installs": 0,
+   "maker": "Supraise",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Find the right gift for anyone: describe the person and budget and get real products from major retailers, then send it once or set up a recurring surprise. You review and pay on Supraise."
+  },
+  {
    "id": "community:git-pushing",
    "name": "git-pushing",
    "origin": "community",
@@ -5771,13 +5816,13 @@
    "id": "marketplace:learning-output-style",
    "name": "Learning Output Style",
    "origin": "marketplace",
-   "description": "Interactieve leermodus waarbij op belangrijke beslissingspunten om betekenisvolle codebijdragen wordt gevraagd",
+   "description": "Interactieve leermodus die op beslissingspunten om betekenisvolle codebijdragen vraagt (bootst de niet-verzonden leeruitvoerstijl na)",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/learning-output-style",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/learning-output-style",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/0222014ee4c005916dd3662a736fa3d0409b89ab/plugins/learning-output-style",
    "verified": true,
    "installs": 42241,
-   "maker": "Anthropic",
+   "maker": "",
    "about": [
     "Transform your Claude Code sessions into interactive learning experiences. This plugin activates a learning mode that pauses at meaningful decision points and requests 5-10 lines of code from you, rather than providing complete solutions. You'll develop hands-on skills by implementing business logic, error handling strategies, and architectural decisions yourself.",
     "The plugin intelligently distinguishes between code worth writing yourself (algorithm choices, design patterns, data structures) and boilerplate Claude should handle directly (configuration, CRUD operations, obvious implementations). When requesting your contribution, Claude sets up the file context with function signatures and explains the trade-offs involved.",
@@ -5785,7 +5830,7 @@
     "Once installed, the plugin activates automatically at session start. Simply work on your coding tasks as usual, and Claude will naturally pause at strategic points to request your input. No slash commands or special invocations required—just start coding and learn by doing."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Interactive learning mode requesting meaningful code contributions at key decision points"
+   "descriptionOriginal": "Interactive learning mode that requests meaningful code contributions at decision points (mimics the unshipped Learning output style)"
   },
   {
    "id": "marketplace:legal",
@@ -5903,8 +5948,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-03",
-   "descriptionOriginal": "Create branded short links, track click analytics, and keep the links in your docs healthy — powered by the official Linkly MCP connector."
+   "descriptionOriginal": "Create branded short links, track click analytics, and keep the links in your docs healthy — powered by the official Linkly MCP connector.",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "marketplace:liquid-lsp",
@@ -7429,8 +7474,8 @@
    "id": "marketplace:pandadoc",
    "name": "PandaDoc",
    "origin": "marketplace",
-   "description": "Plug-in die de PandaDoc MCP-server en skills voor algemene workflows bevat",
-   "category": "Ontwikkeling",
+   "description": "Maak voorstellen, offertes, contracten en geheimhoudingsverklaringen, stuur ze ter elektronische handtekening (eSign) en volg wie er heeft ondertekend, rechtstreeks vanuit uw AI-assistent. Officiële PandaDoc MCP-server plus kant-en-klare skills voor NDA's, offertes, goedkeuringen, follow-ups, verlengingen en contractregisters.",
+   "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/pandadoc",
    "source": "https://github.com/pandadoc/mcp-server-guide",
    "verified": true,
@@ -7438,7 +7483,7 @@
    "maker": "",
    "about": [],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Plugin that includes the PandaDoc MCP server and Skills for common workflows"
+   "descriptionOriginal": "Create proposals, quotes, contracts and NDAs, send them for e-signature (eSign) and track who has signed, right from your AI assistant. Official PandaDoc MCP server plus ready-made skills for NDAs, quotes, approvals, follow-ups, renewals and contract registers."
   },
   {
    "id": "marketplace:papers-with-code",
@@ -7544,6 +7589,21 @@
    "about": [],
    "descriptionOriginal": "Phished MCP plus reporting, simulation and risk-detection scripts for Claude Code",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:photo-album-builder",
+   "name": "Photo Album Builder",
+   "origin": "marketplace",
+   "description": "Photo Album Builder: helpt u 2 tot 14 foto's uit uw bibliotheek te kiezen en exporteert ze als één voltooid albumblad (raster of strook) dat is opgeslagen in uw MegaScenes-account.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/photo-album-builder",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/6230e6a4e9265a77dda5cf553f38795e494ca1d2/photo-album-builder",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account."
   },
   {
    "id": "marketplace:photo-restoration",
@@ -7784,6 +7844,21 @@
    "about": [],
    "firstSeen": "2026-12-03",
    "descriptionOriginal": "Add subscription plans, feature access and usage limits to an application with Pmitz, on your own server or in a sandbox."
+  },
+  {
+   "id": "marketplace:poptin",
+   "name": "Poptin",
+   "origin": "marketplace",
+   "description": "Beheer Poptin-pop-ups, formulieren, e-mailcampagnes, segmenten en analyses via AI-assistenten.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/poptin",
+   "source": "https://github.com/poptin-ltd/poptin-mcp/tree/c8353a49793513b5de5020a0862302c287650caf/plugins/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Manage Poptin popups, forms, email campaigns, segments, and analytics through AI assistants."
   },
   {
    "id": "community:postgres",
@@ -8361,8 +8436,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "68 functions: VaR, ES, stress, Greeks, P&L attribution, backtesting, GARCH, FRTB SA/IMA"
+   "descriptionOriginal": "68 functions: VaR, ES, stress, Greeks, P&L attribution, backtesting, GARCH, FRTB SA/IMA",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:pyvar-operational-risk",
@@ -8425,6 +8500,21 @@
    ],
    "descriptionOriginal": "Agent skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring, deploym...",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:qlane",
+   "name": "Qlane",
+   "origin": "marketplace",
+   "description": "AI QA waarmee uw app bij elke pull-request in een browser wordt uitgevoerd: stel een testdoel in, lees wat er is gevonden op een pull-request en plan tests voor een lokale diff.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/qlane",
+   "source": "https://github.com/qlaneai/agent-plugin/tree/9bd68fb3116616ccdfee16df67c266d5d2aa3da4/plugins/qlane",
+   "verified": true,
+   "installs": 0,
+   "maker": "Qlane",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "AI QA that runs your app in a browser on every pull request: set up a test target, read what it found on a pull request, and plan tests for a local diff."
   },
   {
    "id": "marketplace:qodo",
@@ -8716,6 +8806,21 @@
    "about": [],
    "descriptionOriginal": "Watches regulatory feeds, diffs new rules against your policy library, tracks comment deadlines and open gaps, and writes the digest your team reads Monday morning.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:relayorb",
+   "name": "RelayOrb",
+   "origin": "marketplace",
+   "description": "Genereer RelayOrb-gatewayconfiguraties, controleer reserveringsaanvragen met app-budgetten en stel lokale MCP-opnamen in.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/relayorb",
+   "source": "https://github.com/khalidsaidi/relayorb/tree/0165e4ebe72c6a68a30513ecf027f900f847b027/plugins/relayorb",
+   "verified": true,
+   "installs": 0,
+   "maker": "Khalid Saidi",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Generate RelayOrb gateway configurations, check request reservations against app budgets, and set up local MCP recording."
   },
   {
    "id": "marketplace:remember",
@@ -10136,7 +10241,7 @@
    "description": "Swift-taalserver (SourceKit-LSP) voor code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/swift-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/swift-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/0222014ee4c005916dd3662a736fa3d0409b89ab/plugins/swift-lsp",
    "verified": true,
    "installs": 23378,
    "maker": "",
@@ -10358,16 +10463,16 @@
    "id": "marketplace:theme-examples",
    "name": "Theme Examples",
    "origin": "marketplace",
-   "description": "Een voorbeeldplug-in om te lezen, kopiëren en wijzigen: twintig geanimeerde achtergronden achter de chat in de desktop-app, met matglazen panelen: één per project of per sessie. /custom-theme lijst geeft ze een naam. Er gaat vuurwerk af bij het thema als Claude zegt \"samengevoegd\"; /fireworks steekt ze met de hand af.",
+   "description": "Een voorbeeldplug-in om te lezen, kopiëren en wijzigen: achtendertig geanimeerde achtergronden achter de chat in de desktop-app, met matglazen panelen: één per project of per sessie. /custom-theme lijst geeft ze een naam. Er gaat vuurwerk af bij het thema als Claude zegt \"samengevoegd\"; /fireworks steekt ze met de hand af.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/theme-examples",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/c4a79ce6b7c21a4b2ea908767f4adeab32695ae4/plugins/theme-examples",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/theme-examples",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [],
    "firstSeen": "2026-11-14",
-   "descriptionOriginal": "An example plugin to read, copy and change: twenty animated backdrops behind the chat in the desktop app, with frosted-glass panels: one per project or per session. /custom-theme list names them. Fireworks go off over the theme when Claude says \"merged\"; /fireworks sets them off by hand."
+   "descriptionOriginal": "An example plugin to read, copy and change: thirty-eight animated backdrops behind the chat in the desktop app, with frosted-glass panels: one per project or per session. /custom-theme list names them. Fireworks go off over the theme when Claude says \"merged\"; /fireworks sets them off by hand."
   },
   {
    "id": "community:theme-factory",
@@ -10869,8 +10974,8 @@
    "installs": 0,
    "maker": "VeriActa",
    "about": [],
-   "firstSeen": "2026-12-03",
-   "descriptionOriginal": "Official EU and national law for AI assistants: cited provisions as in force on any date."
+   "descriptionOriginal": "Official EU and national law for AI assistants: cited provisions as in force on any date.",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "marketplace:verity-by-codacy",
@@ -10960,8 +11065,8 @@
    "installs": 0,
    "maker": "ContentaSoft AB",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "VideoRecompress Studio on your Windows PC from your AI agent: shrinking video files with H.265/AV1 and GPU encoding, one file or a whole folder. Runs locally on your files."
+   "descriptionOriginal": "VideoRecompress Studio on your Windows PC from your AI agent: shrinking video files with H.265/AV1 and GPU encoding, one file or a whole folder. Runs locally on your files.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:vidiq",
@@ -11047,6 +11152,21 @@
    "about": [],
    "descriptionOriginal": "**Stage. Verify. Promote.**",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:waybill-ge",
+   "name": "Waybill.ge",
+   "origin": "marketplace",
+   "description": "Verbind Claude met de financiële systemen van uw bedrijf in Georgië: geef RS.GE e-vrachtbrieven en e-facturen uit en volg deze, stel alleen-lezen vragen over uw Balance.ge- of 1C (OneSoft)-boekhouding, QuickShipper-leveringen en Bank of Georgia-rekeningen, en controleer bedrijven in het openbare register (NAPR) en officiële NBG-wisselkoersen, in duidelijke taal.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/waybill-ge",
+   "source": "https://github.com/sepivip/waybill-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Connect Claude to your company's financial systems in Georgia: issue and track RS.GE e-waybills and e-invoices, ask read-only questions about your Balance.ge or 1C (OneSoft) accounting, QuickShipper deliveries and Bank of Georgia accounts, and check companies in the public registry (NAPR) and official NBG exchange rates, in plain language."
   },
   {
    "id": "marketplace:wealthbox",
@@ -11517,6 +11637,21 @@
    "descriptionOriginal": "Manage Zscaler cloud security platform including ZPA (private access), ZIA (internet access), ZDX (digital experience..."
   },
   {
+   "id": "marketplace:zsky",
+   "name": "ZSky",
+   "origin": "marketplace",
+   "description": "Maak de afbeeldingen die je al hebt af in Claude: een YouTube-miniatuur of omslag met een correct gespelde kop, één afbeelding geëxporteerd als een overeenkomende advertentieset in elk plaatsingsformaat met jouw tekst en logo, jouw productuitsnede op een achtergrond, exacte formaten, bestandsconversie, contactbladen en een herbruikbare merkkit. Alles draait op uw machine, op de bestanden die u aanlevert. De plug-in genereert geen afbeeldingen, video of audio en schrijft geen aanwijzingen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/zsky",
+   "source": "https://github.com/zsky-ai/skills/tree/f5676f409d398269ba1cb76ed10a8526566f135b/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "ZSky AI",
+   "about": [],
+   "firstSeen": "2026-12-05",
+   "descriptionOriginal": "Finish the images you already have, in Claude: a YouTube thumbnail or cover with a correctly spelled headline, one image exported as a matched ad set in every placement size with your copy and logo, your product cutout on a backdrop, exact sizes, file conversion, contact sheets and a reusable brand kit. Everything runs on your machine, on files you provide. The plugin generates no images, video or audio and writes no prompts."
+  },
+  {
    "id": "marketplace:zyte-web-data",
    "name": "Zyte Web Data",
    "origin": "marketplace",
@@ -11572,23 +11707,14 @@
   "marketplace:idc-quanta",
   "marketplace:proxy-mail-qa",
   "marketplace:monday-crm",
-  "marketplace:microsoft-docs"
+  "marketplace:microsoft-docs",
+  "marketplace:supermetrics"
  ],
- "updated": "2026-12-04T23:27:28.221516+00:00",
+ "updated": "2026-12-05T22:46:05.287206+00:00",
  "tonight": {
-  "date": "2026-12-04",
-  "id": "marketplace:microsoft-docs",
-  "text": [
-   "Verbindt Claude rechtstreeks met officiële Microsoft-documentatie op learn.microsoft.com, waardoor u nauwkeurige, actuele technische informatie krijgt voor Azure, .NET, Windows, Microsoft 365, Power Platform en meer. De plug-in biedt drie kernhulpmiddelen: semantisch zoeken in de documentatiebibliotheek van Microsoft, het ophalen van volledige pagina's waarmee documenten worden omgezet in markdown, en een speciale zoekactie naar codevoorbeelden met taalfiltering. Dit helpt hallucinaties te voorkomen door reacties te baseren op first-party Microsoft-inhoud.",
-   "De plug-in bevat drie skills. De",
-   "documentatiezoekopdrachten voor vaardighedengidsen voor concepten, tutorials, configuratie en best practices. De",
-   "skill valideert SDK-code aan de hand van officiële API-referenties en werkvoorbeelden, waarbij de handtekeningen van de methoden, parametertypen en de afschrijvingsstatus worden bevestigd voordat u deze verzendt. De"
-  ],
-  "textOriginal": [
-   "Connects Claude directly to official Microsoft documentation on learn.microsoft.com, giving you accurate, up-to-date technical information for Azure, .NET, Windows, Microsoft 365, Power Platform, and more. The plugin provides three core tools: semantic search across Microsoft's documentation library, full-page fetching that converts docs to markdown, and a dedicated code sample search with language filtering. This helps prevent hallucinations by grounding responses in first-party Microsoft content.",
-   "The plugin includes three skills. The",
-   "skill guides documentation lookups for concepts, tutorials, configuration, and best practices. The",
-   "skill validates SDK code against official API references and working examples — confirming method signatures, parameter types, and deprecation status before you ship. The"
-  ]
+  "date": "2026-12-05",
+  "id": "marketplace:supermetrics",
+  "text": [],
+  "textOriginal": []
  }
 }
