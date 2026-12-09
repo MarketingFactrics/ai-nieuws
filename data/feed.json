@@ -1,6 +1,143 @@
 {
  "editions": [
   {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.340",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.340",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+     "published": "2026-12-08T22:05:51+00:00",
+     "summary": "`lockedEffortLevel` toegevoegd aan beheerde instellingen, zodat beheerders het inspanningsniveau voor hun organisatie kunnen vergrendelen · Google login toegevoegd aan `/login` voor organisaties die Vertex AI gebruiken en worden beheerd in de Enterprise Admin Console van Anthropic; het wordt gebruikt in plaats van je eigen... · Toegevoegd...",
+     "bullets": [
+      "`lockedEffortLevel` toegevoegd aan beheerde instellingen, zodat beheerders het inspanningsniveau voor hun organisatie kunnen vergrendelen",
+      "Google login toegevoegd in `/login` voor organisaties die Vertex AI gebruiken en worden beheerd in de Enterprise Admin Console van Anthropic; het wordt gebruikt in plaats van je eigen...",
+      "Waarschuwingen toegevoegd wanneer een plug-in die door uw organisatie is ingesteld niet kan worden geïnstalleerd en wanneer `claude -p` het transcript ervan niet kan opslaan",
+      "Gateway: `managed.require_loaded_settings` toegevoegd, waarmee verzoeken worden geweigerd van mensen van wie de Claude Code de instellingen van uw organisatie niet heeft geladen",
+      "Gateway: aanmeldingen en het IP-adres en de user-agent van elk verzoek toegevoegd aan de auditgebeurtenissen",
+      "Gateway: Opstartwaarschuwingen toegevoegd voor vier instellingen die Claude Desktop niet meer accepteert op 17 december 2026, zoals `chatTabEnabled`",
+      "Probleem opgelost dat Claude Code crashte in Intel (x64) Linux-containers op Macs met Apple-silicium",
+      "Probleem opgelost dat er soms berichten ontbraken in een hervat gesprek nadat Claude Code midden in een reactie werd vermoord"
+     ],
+     "titleOriginal": "claude-code v2.1.340",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Claude Tag is nu algemeen beschikbaar in Slack",
+     "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+     "published": "2026-12-08T00:00:00+00:00",
+     "summary": "Claude Tag is nu algemeen beschikbaar in Slack, zodat teams Claude-werk in een thread kunnen doorgeven terwijl beheerders de toegang, het toezicht en de uitgaven controleren.",
+     "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
+     "titleOriginal": "Claude Tag is now generally available in Slack",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:UFSDwEjU4k4",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Ik heb geprobeerd de nieuwe Sonnet & Opus Checkpoints te testen!",
+     "url": "https://www.youtube.com/watch?v=UFSDwEjU4k4",
+     "published": "2026-12-08T09:17:29+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video zal ik kijken waarom zoveel mensen denken dat ze stilletjes naar Opus 5.6 en Sonnet 5.6 zijn geleid, ook al zegt de modelkiezer nog steeds 5.5, waarom Anthropic's interne grafiek van...",
+     "image": "https://i.ytimg.com/vi/UFSDwEjU4k4/hqdefault.jpg",
+     "videoId": "UFSDwEjU4k4",
+     "titleOriginal": "I tried testing the new Sonnet & Opus Checkpoints!",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Het financiële platform van QuickBooks naar Claude brengen",
+     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+     "published": "2026-12-08T00:00:00+00:00",
+     "summary": "Maak kennis met uw AI-denkende partner. Pak complexe problemen aan, analyseer gegevens, schrijf code en werk samen aan uitdagende projecten.",
+     "image": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
+     "titleOriginal": "Bringing QuickBooks Financial Platform into Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/8/earshot/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "Earshot: spraak naar tekst die op uw apparaat blijft staan",
+     "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+     "published": "2026-12-08T22:38:00+00:00",
+     "summary": "Earshot: spraak naar tekst die op je apparaat blijft staan Ik schreef gisteren over Cohere Transcript 2 Nano en hoe ik het werkend kreeg voor realtime transcriptie op mijn Mac. Dat model is echter nog steeds 933 MB groot, dus te groot om comfortabel in WebAssembly in een browser te draaien... ... of...",
+     "titleOriginal": "Earshot: speech to text that stays on your device",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:7DuqiSJj5kA",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Nano Banana 3 heeft het webdesign van Claude voor altijd veranderd",
+     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
+     "published": "2026-12-09T00:28:30+00:00",
+     "summary": "GRATIS scrollcraft-ontwerpvaardigheid: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=857e9cc74b664f44a0751aaca905bcc3&el=nano3-websites&hcategory=youtube-videos&utm_campaign=free-group GRATIS Eerste Client SOP:…",
+     "image": "https://i.ytimg.com/vi/7DuqiSJj5kA/hqdefault.jpg",
+     "videoId": "7DuqiSJj5kA",
+     "titleOriginal": "Nano Banana 3 Just Changed Claude Web Design Forever",
+     "lang": "nl"
+    },
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "Ik citeer antropisch",
+     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "published": "2026-12-08T19:17:25+00:00",
+     "summary": "Vanaf vandaag verbiedt ons Gebruiksbeleid het gebruik van Claude om nieuwe of verbeterde methoden te ontwikkelen om veelgebruikte cryptografie te doorbreken, of om de wiskundige problemen op te lossen waarvan de beveiliging afhankelijk is. — Antropisch, updates van ons gebruiksbeleid en cyberbeveiligingen voor cryptanalyse...",
+     "titleOriginal": "Quoting Anthropic",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50809071",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Over de lezing van Donald Knuth “Claude and The Art of Computer Programming”",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+     "published": "2026-12-08T14:48:53+00:00",
+     "summary": "668 punten · 480 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50809071",
+     "score": 668,
+     "titleOriginal": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:BNBex2O6hG4",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "De 10 AI-skills die in 2027 miljonairs zullen creëren",
+     "url": "https://www.youtube.com/watch?v=BNBex2O6hG4",
+     "published": "2026-12-08T15:40:39+00:00",
+     "summary": "GRATIS AI OS-cursus: https://www.skool.com/ai-automation-society/about?el=ai-skills-2027&hcategory=youtube-videos&utm_campaign=free-group Hoe ik een AI-bureau opbouwde van 0 tot meer dan $ 1 miljoen per jaar:…",
+     "image": "https://i.ytimg.com/vi/BNBex2O6hG4/hqdefault.jpg",
+     "videoId": "BNBex2O6hG4",
+     "titleOriginal": "The 10 AI Skills That Will Create Millionaires in 2027",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50812001",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Senatoren bij de hoorzitting van Jensen Huang ontvingen $1,2 miljoen aan antropische donaties",
+     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+     "published": "2026-12-08T18:09:27+00:00",
+     "summary": "546 punten · 285 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50812001",
+     "score": 546,
+     "titleOriginal": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "items": [
     {
@@ -1439,108 +1576,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-17",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.326",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.326",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-     "published": "2026-11-16T22:11:05+00:00",
-     "summary": "Ondersteuning toegevoegd voor het inschakelen van de codemodus terwijl agentteams zijn ingeschakeld; als je het al hebt ingeschakeld, starten sessies met teams nu in de codemodus · Een opstartwaarschuwing toegevoegd wanneer een `--allowedTools`, `--disallowedTools` of `--tools` waarde een invoer bevat die er niet uitziet als een...",
-     "bullets": [
-      "Ondersteuning toegevoegd voor het inschakelen van de codemodus terwijl agentteams zijn ingeschakeld; Als je het al hebt ingeschakeld, starten sessies met teams nu in de codemodus",
-      "Er is een opstartwaarschuwing toegevoegd wanneer een `--allowedTools`, `--disallowedTools` of `--tools` waarde een invoer bevat die er niet uitziet als een volledige regel",
-      "Er is een bericht toegevoegd waarin wordt uitgelegd waarom MCP-servers stoppen met laden wanneer een beheerder `managed-mcp.json` toevoegt tijdens een sessie",
-      "Een rij toegevoegd aan `/status` die aangeeft wanneer uw provider of een omgevingsvariabele zoals `DISABLE_TELEMETRY` functies uitschakelt",
-      "Een opmerking toegevoegd in `/plugin` en `claude plugin list` wanneer een verkeerd opgemaakt `plugin.json` veld zoals `author` of `homepage` wordt genegeerd",
-      "Ctrl+O toegevoegd om verborgen opstartmeldingen weer te geven",
-      "Er is een hint toegevoegd in de lege prompt die zegt wat u moet doen nadat een verzoek is mislukt",
-      "Een voetteksthint 'esc to stop' toegevoegd in de weergave van een subagent, waar Esc deze zou stoppen"
-     ],
-     "titleOriginal": "claude-code v2.1.326",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xxptvv",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "Hoe vergaderen in 2027 zal zijn:",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xxptvv/how_meetings_will_be_in_2027/",
-     "published": "2026-11-16T13:50:26+00:00",
-     "summary": "Credits aan u/Next-Drink voor de foto Anthropic maakt Claude de alles-app imo, wat vinden jullie ervan? Vooral met de recente releases ingediend door /u/Poatri_US [link] [commentaar]",
-     "image": "https://preview.redd.it/y7ftiu2zbz1i1.jpeg?width=640&crop=smart&auto=webp&s=580959cc4594869acd22cc5fa0e557e0d719cff9",
-     "score": 100,
-     "titleOriginal": "How meetings will be in 2027:",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:Up_Z9sVQdy0",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Hoe Expedia Group bouwt met door Claude beheerde agenten",
-     "url": "https://www.youtube.com/watch?v=Up_Z9sVQdy0",
-     "published": "2026-11-16T15:28:33+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/Up_Z9sVQdy0/hqdefault.jpg",
-     "videoId": "Up_Z9sVQdy0",
-     "titleOriginal": "How Expedia Group builds with Claude managed agents",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xxk5ak",
-     "kind": "reddit",
-     "source": "r/ClaudeCode",
-     "title": "Wat is eigenlijk een AI-harnas en waarom huren bedrijven harnasontwikkelaars in in plaats van alleen Claude Code te gebruiken?",
-     "url": "https://www.reddit.com/r/ClaudeCode/comments/1xxk5ak/what_actually_is_an_ai_harness_and_why_are/",
-     "published": "2026-11-16T08:26:41+00:00",
-     "summary": "De laatste tijd heb ik een heleboel vacatures en discussies gezien voor 'Harness Engineers' of bedrijven die op maat gemaakte agentharnassen willen bouwen. In eerste instantie was ik super in de war. Als tools als Claude Code, Codex en andere agentomgevingen al bestaan, waarom zijn bedrijven dan in hemelsnaam...",
-     "score": 100,
-     "titleOriginal": "What actually is an AI \"harness\" and why are companies hiring harness developers instead of just using Claude Code?",
-     "lang": "nl"
-    },
-    {
-     "id": "reddit:t3_1xxdzcf",
-     "kind": "reddit",
-     "source": "r/ClaudeAI",
-     "title": "Anthropic heeft een gids gepubliceerd over het bouwen van permanente agenten (13 november). Het verdeelt ze in 5 delen: inbox, timers, geheugen, machtigingen, outbox",
-     "url": "https://www.reddit.com/r/ClaudeAI/comments/1xxdzcf/anthropic_published_a_guide_on_building_alwayson/",
-     "published": "2026-11-16T02:35:56+00:00",
-     "summary": "Anthropic publiceerde op 13 november \"Building Always-on Agents\" (door William Hu, ongeveer 14 minuten gelezen). Het is een ontwerpgids, geen lancering van functies. Het belangrijkste idee: een 'always-on'-agent slaapt het grootste deel van de tijd. Het wordt wakker voor \"runs\" die binnen sessies werken. De gids noemt 5…",
-     "score": 99,
-     "titleOriginal": "Anthropic published a guide on building always-on agents (Nov 13). It breaks them into 5 parts: inbox, timers, memory, permissions, outbox",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:pjYntsza2FA",
-     "kind": "video",
-     "source": "Wes Roth",
-     "title": "Claude heeft zojuist ALLES veranderd...",
-     "url": "https://www.youtube.com/watch?v=pjYntsza2FA",
-     "published": "2026-11-15T23:27:16+00:00",
-     "summary": "Anthropic transformeert snel in de aanloop naar de aanstaande beursintroductie. Begraven in het nieuws ligt een echt pad om Mythos 5.2 te ontgrendelen via het Cyber Verification Program (CVP). Claude heeft deze muziekvideo volledig gemaakt: snake.exe https://youtu.be/-xR6FesUhgw…",
-     "image": "https://i.ytimg.com/vi/pjYntsza2FA/hqdefault.jpg",
-     "videoId": "pjYntsza2FA",
-     "titleOriginal": "Claude just changed EVERYTHING...",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:XSehihyKFqw",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "De EENVOUDIGSTE manier om online geld te verdienen met Claude AI in 2026",
-     "url": "https://www.youtube.com/watch?v=XSehihyKFqw",
-     "published": "2026-11-16T13:25:09+00:00",
-     "summary": "Mijn GRATIS bronnen: https://www.skool.com/ai-automation-society/about?el=simplest-way-claude&hcategory=youtube-videos&utm_campaign=free-group GRATIS Scrollcraft Website-ontwerpvaardigheid:…",
-     "image": "https://i.ytimg.com/vi/XSehihyKFqw/hqdefault.jpg",
-     "videoId": "XSehihyKFqw",
-     "titleOriginal": "The SIMPLEST Way To Make Money Online With Claude AI in 2026",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -1934,6 +1969,7 @@
     "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
     "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
     "https://claude.com/resources/articles/claude-security-public-beta",
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
     "https://claude.com/resources/articles/claude-tag-guide-for-startups",
     "https://claude.com/resources/articles/claude-tag-now-reads-even-more-of-the-room",
     "https://claude.com/resources/articles/claude-tag-now-supports-personal-connectors-in-channels",
@@ -2043,6 +2079,7 @@
     "https://claude.com/resources/articles/introducing-routines-in-claude-code",
     "https://claude.com/resources/articles/introducing-the-claude-apps-gateway",
     "https://claude.com/resources/articles/introduction-to-agentic-coding",
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
     "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
     "https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
     "https://claude.com/resources/articles/key-benefits-transitioning-agentic-coding",
@@ -2129,6 +2166,7 @@
     "https://claude.com/resources/articles/working-at-the-frontier-rakuten",
     "https://claude.com/resources/articles/working-at-the-frontier-why-base44-trusts-claude-fable-5-with-their-most-challenging-engineering-work",
     "https://claude.com/resources/articles/working-with-claude-fable-5-in-claude-cowork",
+    "https://claude.com/resources/articles/workload-authorization-grant",
     "https://claude.com/resources/articles/workload-identity-federation",
     "https://claude.com/resources/articles/workspaces",
     "https://claude.com/resources/articles/your-thinking-partner",
@@ -2170,6 +2208,7 @@
    "gh:anthropics/claude-code:v2.1.336",
    "gh:anthropics/claude-code:v2.1.337",
    "gh:anthropics/claude-code:v2.1.339",
+   "gh:anthropics/claude-code:v2.1.340",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2262,6 +2301,9 @@
    "hn:50778976",
    "hn:50779417",
    "hn:50788769",
+   "hn:50809071",
+   "hn:50809692",
+   "hn:50812001",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2539,6 +2581,8 @@
    "simon:https://simonwillison.net/2026/Aug/5/raccoon-heist/",
    "simon:https://simonwillison.net/2026/Aug/9/claude-opus-5-system-prompt/",
    "simon:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
+   "simon:https://simonwillison.net/2026/Dec/8/earshot/",
    "simon:https://simonwillison.net/2026/Jul/18/claude-make-fable-5-permanent/",
    "simon:https://simonwillison.net/2026/Jul/24/introducing-claude-opus-5/",
    "simon:https://simonwillison.net/2026/Jul/25/boris-cherny/",
@@ -2579,6 +2623,7 @@
    "web:https://claude.com/resources/articles/claude-meetings",
    "web:https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
    "web:https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "web:https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
    "web:https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "web:https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
    "web:https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
@@ -2591,6 +2636,7 @@
    "web:https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
    "web:https://claude.com/resources/articles/introducing-claude-ship",
    "web:https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "web:https://claude.com/resources/articles/intuit-quickbooks-in-claude",
    "web:https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
    "web:https://claude.com/resources/articles/jpmorganchase-expands-claude-code",
    "web:https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data",
@@ -2646,6 +2692,7 @@
    "web:https://claude.com/resources/articles/upgraded-anthropic-console",
    "web:https://claude.com/resources/articles/using-claude-code-session-management-and-1m-context",
    "web:https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
+   "web:https://claude.com/resources/articles/workload-authorization-grant",
    "web:https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
    "web:https://www.anthropic.com/news/expanding-partnership-gsa",
    "web:https://www.anthropic.com/news/joint-statement-cryptography",
@@ -2688,6 +2735,7 @@
    "yt:5tnMvn6nvtM",
    "yt:6DT8Cy2rnd0",
    "yt:6a1QSJlsYpU",
+   "yt:7DuqiSJj5kA",
    "yt:80fV5H-Wc_4",
    "yt:8Aoq6mJeAXI",
    "yt:8FZPXup49MQ",
@@ -2699,6 +2747,7 @@
    "yt:ANcPabMDH14",
    "yt:AQl5Q-0l7FQ",
    "yt:A_bVS6B_Ll8",
+   "yt:BNBex2O6hG4",
    "yt:BQJRLZ2q_Ns",
    "yt:BlbxhsItZPg",
    "yt:BqFimJpU1g8",
@@ -2751,6 +2800,7 @@
    "yt:TD0VZSWmUoQ",
    "yt:Tdpf7fKePpo",
    "yt:TqsT28sRag8",
+   "yt:UFSDwEjU4k4",
    "yt:UTubvRLX2j4",
    "yt:Up_Z9sVQdy0",
    "yt:UxJZrCFzTHY",
@@ -2826,7 +2876,7 @@
    "yt:z7cNbsr3b5s",
    "yt:zTfpVoIT03s"
   ],
-  "last_run": "2026-12-08T05:19:20.712729+00:00"
+  "last_run": "2026-12-09T02:01:31.031084+00:00"
  },
- "generated": "2026-12-08T05:19:20.712729+00:00"
+ "generated": "2026-12-09T02:01:31.031084+00:00"
 }
