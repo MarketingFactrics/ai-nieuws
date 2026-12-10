@@ -16,21 +16,6 @@
    "descriptionOriginal": "Keep secrets, API keys, and tokens out of committed .env files by importing and mounting them as 1Password Developer Environments."
   },
   {
-   "id": "marketplace:3d-animation-by-megascenes",
-   "name": "3D Animation by MegaScenes",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/3d-animation-by-megascenes",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/ef410144f69317c4ef0583b0664c3e859f52a95d/3d-animation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:3d-cad-converter",
    "name": "3D CAD Converter",
    "origin": "marketplace",
@@ -42,8 +27,8 @@
    "installs": 0,
    "maker": "ContentaSoft AB",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "3D CAD Converter on your Windows PC from your AI agent: converting STEP, IGES, STL, OBJ, FBX, glTF, 3MF and other 3D/CAD files. Runs locally on your files."
+   "descriptionOriginal": "3D CAD Converter on your Windows PC from your AI agent: converting STEP, IGES, STL, OBJ, FBX, glTF, 3MF and other 3D/CAD files. Runs locally on your files.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:42crunch-api-security-testing",
@@ -488,21 +473,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:album-cover-maker",
-   "name": "Album Cover Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/album-cover-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/album-cover-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "official:algorithmic-art",
    "name": "algorithmic-art",
    "origin": "official",
@@ -606,7 +576,7 @@
    "description": "Begeleid ontwikkelaars bij het toevoegen van kaarten, zoeken naar plaatsen, geocodering, routering en andere georuimtelijke functies met Amazon Location Service, inclusief het instellen van authenticatie, SDK-integratie en best practices.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/amazon-location-service",
-   "source": "https://github.com/awslabs/agent-plugins/tree/097fe8ad56d8a1d5e2c81d7880adf145553cf244/plugins/amazon-location-service",
+   "source": "https://github.com/awslabs/agent-plugins/tree/6db7b31907965f375d78b5cda3011de0547ca7ac/plugins/amazon-location-service",
    "verified": true,
    "installs": 3328,
    "maker": "",
@@ -616,8 +586,8 @@
     "Ask Claude to help you add location features to your project. Example prompts:",
     "\"Add an interactive map to my web app using Amazon Location Service\""
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integration, and best practices."
+   "descriptionOriginal": "Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integration, and best practices.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:amazon-selling-partner",
@@ -714,51 +684,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:anniversary-card-maker-by-megascenes",
-   "name": "Anniversary Card Maker by MegaScenes",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/anniversary-card-maker-by-megascenes",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/ef410144f69317c4ef0583b0664c3e859f52a95d/anniversary-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:anniversary-party-invitations",
-   "name": "Anniversary Party Invitations",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/anniversary-party-invitations",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/anniversary-invitation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:anniversary-song-maker",
-   "name": "Anniversary Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/anniversary-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/anniversary-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "community:anydesign",
    "name": "anydesign",
    "origin": "community",
@@ -819,8 +744,8 @@
    "about": [
     "Apollo GraphQL agent skills for Claude Code — Apollo Client, Server, Federation, Connectors, Router, Rover CLI, iOS, Kotlin, and the Apollo MCP server. Covers schema design, query optimization, and GraphQL best practices."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Agent skills for AI coding agents working with Apollo GraphQL tools and technologies"
+   "descriptionOriginal": "Agent skills for AI coding agents working with Apollo GraphQL tools and technologies",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:appfollow-ai-toolkit",
@@ -1049,28 +974,13 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:audio-translator",
-   "name": "Audio Translator",
-   "origin": "marketplace",
-   "description": "Blader door de video's, audiobestanden en afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Geeft alleen een overzicht en organiseert bestaande media; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/audio-translator",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/audio-translator-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "descriptionOriginal": "Browse the videos, audio files and images already stored in your MegaScenes library and check your account and credits. Lists and organises existing media only; it cannot create, generate or edit files.",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "marketplace:auth0",
    "name": "Auth0",
    "origin": "marketplace",
    "description": "Essentiële Auth0-skills, waaronder quickstarts, migratie van andere providers en Multi-Factor Authentication (MFA).",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/auth0",
-   "source": "https://github.com/auth0/agent-skills/tree/ec201528bf24a84afeaa06f2aaa9829d29c47d85/plugins/auth0",
+   "source": "https://github.com/auth0/agent-skills/tree/f783aea84ba4ffd17cd2d0dc8c4d121d9130641c/plugins/auth0",
    "verified": true,
    "installs": 4680,
    "maker": "",
@@ -1096,21 +1006,6 @@
    ],
    "descriptionOriginal": "Code review agent detecting vulnerabilities, quality issues, secrets. 5,000+ analyzers for CVEs.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:avatar-maker",
-   "name": "Avatar Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/avatar-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/avatar-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:aws-agents",
@@ -1411,21 +1306,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:baby-shower-invitations",
-   "name": "Baby Shower Invitations",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/baby-shower-invitations",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/baby-shower-invitation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:background-remover",
    "name": "Background Remover",
    "origin": "marketplace",
@@ -1439,21 +1319,6 @@
    "about": [],
    "firstSeen": "2026-12-04",
    "descriptionOriginal": "Background remover: cut the subject out of a photo or image from your MegaScenes library and get it on a transparent PNG, for product shots, stickers, profile pictures and designs."
-  },
-  {
-   "id": "marketplace:banner-maker",
-   "name": "Banner Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/banner-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/banner-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:base44",
@@ -1471,21 +1336,6 @@
    ],
    "descriptionOriginal": "Build and deploy Base44 full-stack apps with CLI project management and JavaScript/TypeScript SDK development skills",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:beat",
-   "name": "Beat",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/beat",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/beat-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:beautiful-ai",
@@ -1632,81 +1482,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:birthday-card-maker",
-   "name": "Birthday Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/birthday-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/birthday-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:birthday-greeting-images",
-   "name": "Birthday Greeting Images",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/birthday-greeting-images",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/birthday-greeting-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:birthday-invitations",
-   "name": "Birthday Invitations",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/birthday-invitations",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/birthday-invitation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:birthday-song-maker",
-   "name": "Birthday Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/birthday-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/birthday-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:birthday-video-maker",
-   "name": "Birthday Video Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/birthday-video-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/birthday-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:bitmovin",
    "name": "Bitmovin",
    "origin": "marketplace",
@@ -1782,21 +1557,6 @@
    "about": [],
    "descriptionOriginal": "Bonusly recognition, rewards, and reporting tools for Claude Code.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:book-cover-maker",
-   "name": "Book Cover Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/book-cover-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/book-cover-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:botify",
@@ -2013,21 +1773,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:business-card-maker",
-   "name": "Business Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/business-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/business-card-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:csharp-lsp",
    "name": "C# LSP",
    "origin": "marketplace",
@@ -2185,7 +1930,7 @@
   },
   {
    "id": "marketplace:cds-mcp",
-   "name": "cds-mcp",
+   "name": "CDS MCP",
    "origin": "marketplace",
    "description": "Model Context Protocol (MCP)-server voor AI-ondersteunde ontwikkeling van CAP-applicaties.",
    "category": "Ontwikkeling",
@@ -2197,8 +1942,8 @@
    "about": [
     "AI-assisted development of SAP Cloud Application Programming Model (CAP) projects. Search CDS models and CAP documentation."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Model Context Protocol (MCP) server for AI-assisted development of CAP applications."
+   "descriptionOriginal": "Model Context Protocol (MCP) server for AI-assisted development of CAP applications.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:celigo",
@@ -2241,36 +1986,6 @@
    "raw": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/changelog-generator/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Automatically creates user-facing changelogs from git commits by analyzing history and transforming technical commits into customer-friendly release notes."
-  },
-  {
-   "id": "marketplace:channel-banners",
-   "name": "Channel Banners",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/channel-banners",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/channel-banners-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:character-creator",
-   "name": "Character Creator",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/character-creator",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/character-creator-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:chattermill",
@@ -2346,66 +2061,6 @@
    "about": [],
    "descriptionOriginal": "Access to the ChEMBL Database. The ChEMBL Connector gives Claude access to the ChEMBL Database, a manually curated resource of bioactive drug-like compounds with quantitative binding and functional data against biological targets.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:christmas-card-maker",
-   "name": "Christmas Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/christmas-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/christmas-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:christmas-greeting-images",
-   "name": "Christmas Greeting Images",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/christmas-greeting-images",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/christmas-greeting-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:christmas-song",
-   "name": "Christmas Song",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/christmas-song",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/christmas-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:christmas-video-from-santa",
-   "name": "Christmas Video from Santa",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/christmas-video-from-santa",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/santa-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:chrome-devtools-mcp",
@@ -2756,21 +2411,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:clip-builder",
-   "name": "Clip Builder",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/clip-builder",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/clip-builder-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:cloud-sql-mysql",
    "name": "Cloud SQL MySQL",
    "origin": "marketplace",
@@ -2947,7 +2587,7 @@
    "description": "Geautomatiseerde codebeoordeling voor pull-aanvragen met behulp van meerdere gespecialiseerde agenten met op vertrouwen gebaseerde scores",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/code-review",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0412be76f50ab4f4f8abff3753efa9269fbbca5b/plugins/code-review",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/4e594c24ccc40b701c7e2966896132f353cb8503/plugins/code-review",
    "verified": true,
    "installs": 438525,
    "maker": "",
@@ -3029,21 +2669,6 @@
    "about": [],
    "descriptionOriginal": "Cognee knowledge graph memory for Claude Code — session-aware storage, auto-routing recall, and persistent learning across sessions. Supports local mode and Cognee Cloud.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:coloring-page-maker",
-   "name": "Coloring Page Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/coloring-page-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/coloring-page-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:colorize-photos",
@@ -3235,8 +2860,8 @@
    "installs": 0,
    "maker": "ContentaSoft AB",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Contenta Converter on your Windows PC from your AI agent: batch image conversion, resizing, effects, metadata, PDF albums and slideshows for 100+ image formats. Runs locally on your files."
+   "descriptionOriginal": "Contenta Converter on your Windows PC from your AI agent: batch image conversion, resizing, effects, metadata, PDF albums and slideshows for 100+ image formats. Runs locally on your files.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:context7",
@@ -3911,6 +3536,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:diffchecker",
+   "name": "Diffchecker",
+   "origin": "marketplace",
+   "description": "Vergelijk tekst, afbeeldingen en spreadsheets, of redline Word- en PDF-documenten, op uw computer met Diffchecker Desktop.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/diffchecker",
+   "source": "https://github.com/checkersoftware/diffchecker-claude-plugin/tree/16d849ae245c16047c1088cdb5d9d7558d0cf5e1/plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Diffchecker",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Compare text, images, and spreadsheets, or redline Word and PDF documents, on your computer with Diffchecker Desktop."
+  },
+  {
    "id": "official:discernment-nudge",
    "name": "discernment-nudge",
    "origin": "official",
@@ -4146,34 +3786,19 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:easter-card-maker",
-   "name": "Easter Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/easter-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/easter-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:eksplane",
    "name": "Eksplane",
    "origin": "marketplace",
-   "description": "Eksplane voor AWS: skills om het platform op te zetten, omgevingen toe te voegen, applicaties aan boord te nemen, plannen te implementeren en te beoordelen, met de alleen-lezen Eksplane MCP-server voor documenten, configuratiecontroles en planbeoordeling.",
+   "description": "Eksplane voor AWS: skills om het hele platform uit te proberen zonder een AWS-account en erop te oefenen, het in te stellen, omgevingen toe te voegen, applicaties aan boord te nemen, plannen te implementeren en te beoordelen, met de alleen-lezen Eksplane MCP-server voor proefbegeleiding, wat is bewezen, documenten, voorbeeldconfiguratie, configuratiecontroles en planbeoordeling.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/eksplane",
-   "source": "https://github.com/khalidsaidi/eksplane/tree/dcd491af6c467b5a6fcd586b89659b24ef185a08/plugins/eksplane",
+   "source": "https://github.com/khalidsaidi/eksplane/tree/b1f4cd763a16ee4ebf0f5f87b19aaa55f039beb5/plugins/eksplane",
    "verified": true,
    "installs": 0,
    "maker": "Eksplane",
    "about": [],
    "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Eksplane for AWS: skills to set up the platform, add environments, onboard applications, deploy and review plans, with the read-only Eksplane MCP server for docs, config checks and plan review."
+   "descriptionOriginal": "Eksplane for AWS: skills to try the whole platform without an AWS account and practise on it, set it up, add environments, onboard applications, deploy and review plans, with the read-only Eksplane MCP server for trial guidance, what is proven, docs, example config, config checks and plan review."
   },
   {
    "id": "marketplace:elastic",
@@ -4224,21 +3849,6 @@
    "about": [],
    "firstSeen": "2026-12-05",
    "descriptionOriginal": "Run email marketing campaigns and manage popups and forms with Poptin in Claude. Draft newsletters or promotional emails, choose an email template, and preview exactly who can receive each campaign. Build audience segments based on subscriber activity, compare pop up conversion rates by device, and pause or resume existing popups and forms. See which campaigns get the most clicks, use those insights to plan your next offer, and approve each send or schedule."
-  },
-  {
-   "id": "marketplace:emoji-maker",
-   "name": "Emoji Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/emoji-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/emoji-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:employment-legal",
@@ -4297,7 +3907,7 @@
    "description": "Stroomlijn technische workflows: stand-ups, codebeoordeling, architectuurbeslissingen, incidentrespons en technische documentatie. Works with your existing tools or standalone.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/engineering",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/e050c2ec856373787143d7057663a6ebd1277df3/engineering",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/engineering",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -4487,21 +4097,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:family-crests",
-   "name": "Family Crests",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/family-crests",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/family-crests-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "community:family-history-research",
    "name": "family-history-research",
    "origin": "community",
@@ -4512,21 +4107,6 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Provides assistance with planning family history and genealogy research projects."
-  },
-  {
-   "id": "marketplace:fantasy-maps",
-   "name": "Fantasy Maps",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/fantasy-maps",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/fantasy-maps-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
-   "firstSeen": "2026-12-08"
   },
   {
    "id": "marketplace:fastly-agent-toolkit",
@@ -4547,51 +4127,6 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Fastly development tools and platform skills"
-  },
-  {
-   "id": "marketplace:father-s-day-card-maker",
-   "name": "Father's Day Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/father-s-day-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/fathers-day-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:father-s-day-greeting-images",
-   "name": "Father's Day Greeting Images",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/father-s-day-greeting-images",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/fathers-day-greeting-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:father-s-day-song-maker",
-   "name": "Father's Day Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/father-s-day-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/fathers-day-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:feature-dev",
@@ -4921,21 +4456,6 @@
    ],
    "descriptionOriginal": "Build and manage websites with Flint's AI website builder through natural conversation.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:flyer-maker",
-   "name": "Flyer Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/flyer-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/flyer-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:followrabbit",
@@ -5366,66 +4886,6 @@
    "descriptionOriginal": "Suite of Google Workspace integrations: Gmail, Calendar, Chat, Docs, Sheets, Slides, and Drive with cross-platform OAuth."
   },
   {
-   "id": "marketplace:graduation-announcements",
-   "name": "Graduation Announcements",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/graduation-announcements",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/graduation-announcement-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:graduation-card-maker",
-   "name": "Graduation Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/graduation-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/graduation-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:graduation-invitations",
-   "name": "Graduation Invitations",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/graduation-invitations",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/graduation-invitation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:graduation-song-maker",
-   "name": "Graduation Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/graduation-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/graduation-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:grafana-mcp",
    "name": "Grafana (self-hosted)",
    "origin": "marketplace",
@@ -5461,21 +4921,6 @@
    ],
    "descriptionOriginal": "Hosted MCP server for AI-assisted Grafana Cloud observability — no local installation required.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:graffiti-generator",
-   "name": "Graffiti Generator",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/graffiti-generator",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/graffiti-generator-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:grasp",
@@ -5602,21 +5047,6 @@
    "about": [],
    "descriptionOriginal": "Claude skills for Handsontable (JavaScript data grid component) and HyperFormula (headless spreadsheet calculation engine)",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:hanukkah-card-maker",
-   "name": "Hanukkah Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/hanukkah-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/hanukkah-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:helius",
@@ -5809,21 +5239,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:image",
-   "name": "Image",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/image",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/image-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:image-enhancer",
    "name": "Image Enhancer",
    "origin": "marketplace",
@@ -5849,21 +5264,6 @@
    "raw": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/image-enhancer/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation."
-  },
-  {
-   "id": "marketplace:image-to-video",
-   "name": "Image to Video",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/image-to-video",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/image-to-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:image-upscaler",
@@ -6079,21 +5479,6 @@
    "about": [],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Build deal materials, strip profiles, pitch decks, and merger models"
-  },
-  {
-   "id": "marketplace:invitation-maker",
-   "name": "Invitation Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/invitation-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/invitation-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "community:invoice-organizer",
@@ -6401,6 +5786,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:landbot",
+   "name": "Landbot",
+   "origin": "marketplace",
+   "description": "Bouw en publiceer AI-agents en chatbots in Landbot vanuit uw codeeragent – kwalificeer leads, boek vergaderingen en beantwoord vragen van klanten, op uw site en op WhatsApp.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/landbot",
+   "source": "https://github.com/landbot-org/landbot-ai-skills/tree/7116dd44154163f1dddc9b9a5468ca25b039d952/plugins/landbot",
+   "verified": true,
+   "installs": 0,
+   "maker": "Landbot",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Build and publish AI agents and chatbots in Landbot from your coding agent — qualify leads, book meetings and answer customer questions, on your site and on WhatsApp."
+  },
+  {
    "id": "marketplace:langfuse",
    "name": "Langfuse",
    "origin": "marketplace",
@@ -6693,21 +6093,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:line-art",
-   "name": "Line Art",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/line-art",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/line-art-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:linear",
    "name": "Linear",
    "origin": "marketplace",
@@ -6740,21 +6125,6 @@
    "about": [],
    "descriptionOriginal": "Create branded short links, track click analytics, and keep the links in your docs healthy — powered by the official Linkly MCP connector.",
    "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "marketplace:lip-sync",
-   "name": "Lip Sync",
-   "origin": "marketplace",
-   "description": "Blader door de video's, audiobestanden en afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Geeft alleen een overzicht en organiseert bestaande media; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/lip-sync",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/lip-sync-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the videos, audio files and images already stored in your MegaScenes library and check your account and credits. Lists and organises existing media only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:liquid-lsp",
@@ -6823,21 +6193,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:logo-maker",
-   "name": "Logo Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/logo-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/logo-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:logrocket",
    "name": "LogRocket",
    "origin": "marketplace",
@@ -6895,21 +6250,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:love-song-maker",
-   "name": "Love Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/love-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/love-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:lseg",
    "name": "LSEG",
    "origin": "marketplace",
@@ -6957,21 +6297,6 @@
    "about": [],
    "descriptionOriginal": "Create Lucidchart diagrams, find Lucid documents, and eliminate context switching.",
    "firstSeen": "2026-12-01"
-  },
-  {
-   "id": "marketplace:lullaby-maker",
-   "name": "Lullaby Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/lullaby-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/lullaby-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:lumen",
@@ -7151,6 +6476,23 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:mcp-apps",
+   "name": "MCP Apps",
+   "origin": "marketplace",
+   "description": "Claude Code-skill voor het bouwen van MCP-apps met interactieve gebruikersinterfaces",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/mcp-apps",
+   "source": "https://github.com/modelcontextprotocol/ext-apps/tree/87bcdc8cb626d214917f7485595169d1540db61d/plugins/mcp-apps",
+   "verified": true,
+   "installs": 2088,
+   "maker": "",
+   "about": [
+    "Skills for creating MCP Apps with the MCP Apps SDK"
+   ],
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Claude Code skill for building MCP Apps with interactive UIs"
+  },
+  {
    "id": "community:mcp-builder",
    "name": "MCP Builder",
    "origin": "community",
@@ -7198,23 +6540,6 @@
    ],
    "descriptionOriginal": "Connect Claude to a private MCP server through an Anthropic MCP tunnel. Drives the Docker Compose quickstart end to end: certificates, proxy config, cloudflared, and a verifiable sample server.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:mcp-apps",
-   "name": "mcp-apps",
-   "origin": "marketplace",
-   "description": "Skills voor het maken van MCP-apps met de MCP Apps SDK",
-   "category": "Ontwikkeling",
-   "url": "https://claude.com/marketplace/plugins/mcp-apps",
-   "source": "https://github.com/modelcontextprotocol/ext-apps",
-   "verified": false,
-   "installs": 2088,
-   "maker": "Anthropic / Model Context Protocol",
-   "about": [
-    "Skills for creating MCP Apps with the MCP Apps SDK"
-   ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Skills for creating MCP Apps with the MCP Apps SDK"
   },
   {
    "id": "official:mcp-builder",
@@ -7305,19 +6630,19 @@
    "firstSeen": "2026-12-03"
   },
   {
-   "id": "marketplace:meme",
-   "name": "Meme",
+   "id": "marketplace:melso",
+   "name": "Melso",
    "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/meme",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/22f33a2b370b688d0e4f64bd8000b44e638eb5aa/meme-ms",
+   "description": "Werk met de uitgaven, inkomsten, belastingen en gestiones van uw bedrijf in Melso.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/melso",
+   "source": "https://github.com/melso-ai/plugins/tree/28a55e1afac8d34cef451793218364fc9afb50a4/plugins/melso",
    "verified": true,
    "installs": 0,
-   "maker": "MegaScenes",
+   "maker": "Melso",
    "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Work with your company's expenses, income, taxes and Gestiones in Melso."
   },
   {
    "id": "marketplace:mercadopago",
@@ -7686,21 +7011,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:monogram-maker",
-   "name": "Monogram Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/monogram-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/monogram-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:monta",
    "name": "Monta",
    "origin": "marketplace",
@@ -7746,66 +7056,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:mother-s-day-card-maker",
-   "name": "Mother's Day Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/mother-s-day-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/mothers-day-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:mother-s-day-greeting-images",
-   "name": "Mother's Day Greeting Images",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/mother-s-day-greeting-images",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/mothers-day-greeting-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:mother-s-day-song-maker",
-   "name": "Mother's Day Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/mother-s-day-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/mothers-day-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:mother-s-day-video-maker",
-   "name": "Mother's Day Video Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/mother-s-day-video-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/mothers-day-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:motley",
    "name": "Motley",
    "origin": "marketplace",
@@ -7831,21 +7081,6 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Analyzes Move language packages against the official Move Book Code Quality Checklist for Move 2024 Edition compliance and best practices."
-  },
-  {
-   "id": "marketplace:music-maker",
-   "name": "Music Maker",
-   "origin": "marketplace",
-   "description": "Blader door de audio die al in uw MegaScenes-bibliotheek is opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande bestanden; het kan niets creëren, genereren of bewerken.",
-   "category": "Productiviteit",
-   "url": "https://claude.com/marketplace/plugins/music-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/music-audio-library-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the audio already stored in your MegaScenes library and check your account and credits. Lists and organises existing files only; it cannot create, generate or edit anything."
   },
   {
    "id": "community:n8n-skills",
@@ -7974,36 +7209,6 @@
    ],
    "descriptionOriginal": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry data.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:new-year-card-maker",
-   "name": "New Year Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/new-year-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/new-year-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:new-year-video-maker",
-   "name": "New Year Video Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/new-year-video-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/new-year-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:ngrok-agent-skills",
@@ -8591,6 +7796,21 @@
    "descriptionOriginal": "Organize your job search. Compare job roles, tailor resumes and cover letters, and prepare for interviews using your saved career profile and job details."
   },
   {
+   "id": "marketplace:patsnap-ip-plugin",
+   "name": "Patsnap IP Plugin",
+   "origin": "marketplace",
+   "description": "Zoeken naar patenten, analyses en IP-intelligentie in uw AI-assistent, voor prior art, FTO, landschappen en meer. Elke vondst is herleidbaar tot de bron.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/patsnap-ip-plugin",
+   "source": "https://github.com/patsnap/ip-plugin/tree/b2e3429dcaa318a55c312ebb55b4d969c4018c55/plugins/patsnap-ip",
+   "verified": true,
+   "installs": 0,
+   "maker": "Patsnap",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Patent search, analytics and IP intelligence in your AI assistant, for prior art, FTO, landscapes and more. Every finding traceable to its source."
+  },
+  {
    "id": "marketplace:paypal",
    "name": "PayPal",
    "origin": "marketplace",
@@ -8672,13 +7892,13 @@
    "description": "Photo Album Builder: helpt u 2 tot 14 foto's uit uw bibliotheek te kiezen en exporteert ze als één voltooid albumblad (raster of strook) dat is opgeslagen in uw MegaScenes-account.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/photo-album-builder",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/6230e6a4e9265a77dda5cf553f38795e494ca1d2/photo-album-builder",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/e90daacef72b6e7365a04f89948c881271b98ea4/photo-album-builder",
    "verified": true,
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-05",
-   "descriptionOriginal": "Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account."
+   "descriptionOriginal": "Photo Album Builder: helps you pick 2 to 14 photos from your library and exports them as one finished album sheet — grid or strip — saved in your MegaScenes account.",
+   "firstSeen": "2026-12-05"
   },
   {
    "id": "marketplace:photo-restoration",
@@ -8765,21 +7985,6 @@
    "about": [],
    "descriptionOriginal": "Comps, precedents, LBO to a branded pitch deck, end to end",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:pixel-art-maker",
-   "name": "Pixel Art Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/pixel-art-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/pixel-art-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "community:pixelbin-media-generation",
@@ -8891,7 +8096,7 @@
    "description": "Toolkit voor plug-inontwikkeling met skills voor het maken van agents, opdrachten, hooks, MCP-integraties en uitgebreide richtlijnen voor de plug-instructuur",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/plugin-dev",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/plugin-dev",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/4e594c24ccc40b701c7e2966896132f353cb8503/plugins/plugin-dev",
    "verified": true,
    "installs": 67663,
    "maker": "",
@@ -8934,21 +8139,6 @@
    "about": [],
    "descriptionOriginal": "Add subscription plans, feature access and usage limits to an application with Pmitz, on your own server or in a sandbox.",
    "firstSeen": "2026-12-03"
-  },
-  {
-   "id": "marketplace:poster",
-   "name": "Poster",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/poster",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/poster-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "community:postgres",
@@ -9451,8 +8641,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Arch: Prometheus, Grafana, Sentry, Bandit, input validation security"
+   "descriptionOriginal": "Arch: Prometheus, Grafana, Sentry, Bandit, input validation security",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:pyvar-arch-storage",
@@ -9481,8 +8671,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "55 functions: PD/LGD/EAD, IRB/SA, XVA full suite, IFRS 9 ECL, CDS, SA-CCR, scoring"
+   "descriptionOriginal": "55 functions: PD/LGD/EAD, IRB/SA, XVA full suite, IFRS 9 ECL, CDS, SA-CCR, scoring",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:pyvar-derivatives",
@@ -10012,21 +9202,6 @@
    "descriptionOriginal": "Send and receive emails, build with React Email, follow deliverability best practices"
   },
   {
-   "id": "marketplace:retirement-card-maker",
-   "name": "Retirement Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/retirement-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/retirement-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:revenuecat",
    "name": "RevenueCat",
    "origin": "marketplace",
@@ -10092,21 +9267,6 @@
    "about": [],
    "descriptionOriginal": "Work with your RingCentral phone and Team Chat (Glip) account from Claude: check calls, voicemail, SMS, and faxes, look up colleagues, read or post/edit Team Chat messages, and manage Team Chat tasks, notes, events, teams, webhooks, and Adaptive Cards.",
    "firstSeen": "2026-11-20"
-  },
-  {
-   "id": "marketplace:ringtone-maker",
-   "name": "Ringtone Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/ringtone-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/ringtone-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:riskified-beacon-integration",
@@ -10706,8 +9866,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Deploy static websites, landing pages, and prototypes instantly. Free, no account needed."
+   "descriptionOriginal": "Deploy static websites, landing pages, and prototypes instantly. Free, no account needed.",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "community:ship-learn-next",
@@ -10756,6 +9916,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:sigma",
+   "name": "Sigma",
+   "origin": "marketplace",
+   "description": "Bouw vanuit een gesprek kant-en-klare Sigma-dashboards en data-apps, gekoppeld aan uw Sigma-organisatie.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/sigma",
+   "source": "https://github.com/sigmacomputing/sigma-plugin/tree/0dfd34f1086060e7faea43adad562fb070aa04a8/plugins/claude/sigma-build",
+   "verified": true,
+   "installs": 0,
+   "maker": "Sigma Computing",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Build finished Sigma dashboards and data apps from a conversation, connected to your Sigma organization."
+  },
+  {
    "id": "marketplace:signalwire",
    "name": "SignalWire",
    "origin": "marketplace",
@@ -10769,6 +9944,21 @@
    "about": [],
    "descriptionOriginal": "Build SignalWire voice, messaging, video, and AI agent applications: SWML call flows, REST APIs, the Server and Browser SDKs, SWAIG functions, and debugging, with production patterns and the traps to avoid.",
    "firstSeen": "2026-10-29"
+  },
+  {
+   "id": "marketplace:sitelas",
+   "name": "Sitelas",
+   "origin": "marketplace",
+   "description": "Bouw, bewerk en publiceer echte websites vanuit het gesprek. Beschrijf een site en Sitelas ontwerpt, schrijft, host en publiceert deze na uw goedkeuring, helpt u vervolgens bij het bewerken, beantwoorden van de contactformulierberichten en het koppelen van uw eigen domein.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/sitelas",
+   "source": "https://github.com/sitelas-hq/sitelas-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Code Axiom LLC",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Build, edit and publish real websites from the conversation. Describe a site and Sitelas designs, writes, hosts and publishes it on your approval, then helps you edit it, answer its contact-form messages and connect your own domain."
   },
   {
    "id": "marketplace:skill-creator",
@@ -10955,21 +10145,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:social-media-posts",
-   "name": "Social Media Posts",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/social-media-posts",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/social-media-posts-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
-   "firstSeen": "2026-12-06"
-  },
-  {
    "id": "marketplace:socialinsider",
    "name": "Socialinsider",
    "origin": "marketplace",
@@ -11063,51 +10238,6 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Sonatype Guide MCP server for software supply chain intelligence and dependency security analysis. Scan dependencies for vulnerabilities, get version recommendations, and check component quality metrics."
-  },
-  {
-   "id": "marketplace:song",
-   "name": "Song",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/song",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:song-for-your-child",
-   "name": "Song for Your Child",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/song-for-your-child",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/song-for-child-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:sound-effects",
-   "name": "Sound Effects",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/sound-effects",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/sound-effects-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:sourcegraph",
@@ -11280,21 +10410,6 @@
    "firstSeen": "2026-11-28"
   },
   {
-   "id": "marketplace:sticker-maker",
-   "name": "Sticker Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/sticker-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/sticker-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:streaming-skills-plugin",
    "name": "Streaming Skills Plugin",
    "origin": "marketplace",
@@ -11308,6 +10423,21 @@
    "about": [],
    "descriptionOriginal": "Skills for streaming application developers, covering Kafka and Flink client libraries and Schema Registry",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:streamline-icons",
+   "name": "Streamline Icons",
+   "origin": "marketplace",
+   "description": "Voeg PNG- en SVG-pictogrammen, illustraties, elementen en emoji's van Streamline in, plus open-sourcesets zoals Lucide, Heroicons, Phosphor en Font Awesome.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/streamline-icons",
+   "source": "https://github.com/webalys-hq/agent-plugins/tree/f0557c57ef8aab497df86bd230806b385830ae07/plugins/streamline-icons",
+   "verified": true,
+   "installs": 0,
+   "maker": "Streamline",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Insert PNG and SVG icons, illustrations, elements and emojis from Streamline, plus open-source sets like Lucide, Heroicons, Phosphor and Font Awesome."
   },
   {
    "id": "marketplace:stripe",
@@ -11373,7 +10503,7 @@
   },
   {
    "id": "marketplace:sumologic-mcp",
-   "name": "Sumo Logic MCP",
+   "name": "Sumo Logic",
    "origin": "marketplace",
    "description": "Sumo Logic-waarneembaarheid voor Claude Code. Onderzoek logboeken, analyseer incidenten, controleer waarschuwingen, bekijk beveiligingsinzichten en beheer dashboards met behulp van de Sumo Logic MCP-server.",
    "category": "Security",
@@ -11593,21 +10723,6 @@
    "descriptionOriginal": "Analyzes job descriptions and generates tailored resumes that highlight relevant experience, skills, and achievements to maximize interview chances."
   },
   {
-   "id": "marketplace:talking-pet-videos",
-   "name": "Talking Pet Videos",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/talking-pet-videos",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/talking-pet-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "community:tapestry",
    "name": "tapestry",
    "origin": "community",
@@ -11633,21 +10748,6 @@
    "about": [],
    "firstSeen": "2026-12-03",
    "descriptionOriginal": "Task management between you and your agents. Keep work, context and next steps connected across conversations and assistants."
-  },
-  {
-   "id": "marketplace:tattoo-generator",
-   "name": "Tattoo Generator",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/tattoo-generator",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/tattoo-generator-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:tavily",
@@ -11725,7 +10825,7 @@
    "description": "De Terraform MCP Server biedt naadloze integratie met het Terraform-ecosysteem, waardoor geavanceerde automatiserings- en interactiemogelijkheden voor de ontwikkeling van Infrastructure as Code (IaC) mogelijk zijn.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/terraform",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/6985b2d88dc08b4a0d202f5f0301f02e360b9cb1/external_plugins/terraform",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/external_plugins/terraform",
    "verified": true,
    "installs": 10280,
    "maker": "",
@@ -11773,36 +10873,6 @@
    "about": [],
    "descriptionOriginal": "Connect to Kobiton mobile testing platform - manage devices, run automation suites, and view test results",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:text-to-speech",
-   "name": "Text to Speech",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/text-to-speech",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/text-to-speech-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:thanksgiving-card-maker",
-   "name": "Thanksgiving Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/thanksgiving-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/thanksgiving-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:theme-examples",
@@ -11875,21 +10945,6 @@
    "descriptionOriginal": "Use Sigma detection rules to hunt for threats and analyze security events."
   },
   {
-   "id": "marketplace:thumbnail-maker",
-   "name": "Thumbnail Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/thumbnail-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/51c213f8b79a21a21657cc407ceeab24893dbee1/thumbnail-maker-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:tinyfish",
    "name": "TinyFish",
    "origin": "marketplace",
@@ -11937,19 +10992,19 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:trading-cards",
-   "name": "Trading Cards",
+   "id": "marketplace:tray-ipaas",
+   "name": "Tray iPaaS",
    "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/trading-cards",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/trading-cards-ms",
+   "description": "Bouw, voer en valideer Tray-workflows in natuurlijke taal. Onderzoek connectoren, configureer authenticatie en test integraties zonder uw AI IDE te verlaten. Voor Tray-werkruimten in de Amerikaanse regio.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/tray-ipaas",
+   "source": "https://github.com/trayio/tray-plugins/tree/b683d04402abf3edcb80cf12d7ce6726d3a13771/plugins/tray-workflows",
    "verified": true,
    "installs": 0,
-   "maker": "MegaScenes",
+   "maker": "Tray.ai",
    "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Build, run, and validate Tray workflows in natural language. Research connectors, configure authentication, and test integrations without leaving your AI IDE. For Tray workspaces in the US region."
   },
   {
    "id": "marketplace:treblle",
@@ -12285,51 +11340,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:valentine-card-maker",
-   "name": "Valentine Card Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/valentine-card-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/valentine-card-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:valentine-song-maker",
-   "name": "Valentine Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/valentine-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/valentine-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:valentine-video-maker",
-   "name": "Valentine Video Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/valentine-video-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/valentine-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:vals",
    "name": "Vals",
    "origin": "marketplace",
@@ -12462,21 +11472,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:video",
-   "name": "Video",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/video",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/video-gen-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "community:video-downloader",
    "name": "Video Downloader",
    "origin": "community",
@@ -12487,21 +11482,6 @@
    "raw": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/video-downloader/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options."
-  },
-  {
-   "id": "marketplace:video-editor",
-   "name": "Video Editor",
-   "origin": "marketplace",
-   "description": "Blader door de video's, audiobestanden en afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Geeft alleen een overzicht en organiseert bestaande media; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/video-editor",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/video-editor-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the videos, audio files and images already stored in your MegaScenes library and check your account and credits. Lists and organises existing media only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:video-merger",
@@ -12597,21 +11577,6 @@
    "about": [],
    "firstSeen": "2026-12-04",
    "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems."
-  },
-  {
-   "id": "marketplace:voice-changer",
-   "name": "Voice Changer",
-   "origin": "marketplace",
-   "description": "Blader door de video's, audiobestanden en afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Geeft alleen een overzicht en organiseert bestaande media; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/voice-changer",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/2dd0a899997f4d42ab19ac5458e3399f04be7e5c/voice-changer-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Browse the videos, audio files and images already stored in your MegaScenes library and check your account and credits. Lists and organises existing media only; it cannot create, generate or edit files."
   },
   {
    "id": "marketplace:voila-api",
@@ -12723,51 +11688,6 @@
    "descriptionOriginal": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs."
   },
   {
-   "id": "marketplace:wedding-invitations",
-   "name": "Wedding Invitations",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/wedding-invitations",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/wedding-invitation-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:wedding-song-maker",
-   "name": "Wedding Song Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/wedding-song-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/wedding-song-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
-   "id": "marketplace:wedding-video-maker",
-   "name": "Wedding Video Maker",
-   "origin": "marketplace",
-   "description": "Blader door de afbeeldingen die al in uw MegaScenes-bibliotheek zijn opgeslagen en controleer uw account en tegoeden. Toont en organiseert alleen bestaande afbeeldingen; het kan geen bestanden maken, genereren of bewerken.",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/wedding-video-maker",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/39e12bd92fbcd48d154ddc4dba0e6a87f4a817c7/wedding-video-ms",
-   "verified": true,
-   "installs": 0,
-   "maker": "MegaScenes",
-   "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files."
-  },
-  {
    "id": "marketplace:weinc",
    "name": "WeInc",
    "origin": "marketplace",
@@ -12841,8 +11761,8 @@
    "installs": 0,
    "maker": "Windsor.ai",
    "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Publish and manage organic social from Claude through Windsor.ai. Publish Reels, image, carousel and story posts to Instagram, text and photo posts to Facebook Pages and LinkedIn company pages, text and image posts to Threads, and local posts to Google Business Profile. Reply to, hide or delete Instagram comments, answer Threads replies, reply to Google reviews, and update Google Business Profile hours and listing details. Report on reach, views, engagement, follower growth, Reels watch time and"
+   "descriptionOriginal": "Publish and manage organic social from Claude through Windsor.ai. Publish Reels, image, carousel and story posts to Instagram, text and photo posts to Facebook Pages and LinkedIn company pages, text and image posts to Threads, and local posts to Google Business Profile. Reply to, hide or delete Instagram comments, answer Threads replies, reply to Google reviews, and update Google Business Profile hours and listing details. Report on reach, views, engagement, follower growth, Reels watch time and",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "marketplace:wingspan",
@@ -13015,6 +11935,21 @@
    "descriptionOriginal": "Spreadsheet manipulation: formulas, charts, data transformations."
   },
   {
+   "id": "marketplace:xmemo",
+   "name": "XMemo",
+   "origin": "marketplace",
+   "description": "XMemo is het geheugenbesturingssysteem voor AI-agents. Geef Claude een gebruikersgeheugen dat hij deelt met je andere AI-tools, zodat je van AI kunt wisselen en alles kunt behouden: projecten, beslissingen, voorkeuren en voortgang.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/xmemo",
+   "source": "https://github.com/yonro/xmemo-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "XMemo is the Memory OS for AI agents. Give Claude a user-owned memory it shares with your other AI tools, so you can switch AIs and keep everything: projects, decisions, preferences, and progress."
+  },
+  {
    "id": "marketplace:xweather-api-maps",
    "name": "Xweather API & Maps",
    "origin": "marketplace",
@@ -13104,6 +12039,21 @@
    "about": [],
    "descriptionOriginal": "Work leads and deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM and LeadConnector: text new leads within minutes, log Plaud, Fathom and Fireflies call notes to the CRM, create deals when a Calendly meeting is booked, and track PandaDoc and Docusign proposals. Works through Zapier with Quo, Twilio, RingCentral and Aircall for calls and texts. Do it once from a chat or as an automation for every new lead or booked meeting.",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "marketplace:zeeg",
+   "name": "Zeeg",
+   "origin": "marketplace",
+   "description": "Werk samen met uw Zeeg-plannings-, CRM- en AI-telefoonagenten van Claude: boek en verplaats vergaderingen, houd CRM-records schoon en beoordeel stemagenten en stem ze af. Maakt verbinding met de Zeeg MCP-server, gehost in Duitsland.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/zeeg",
+   "source": "https://github.com/zeeg/claude-plugins/tree/a2c939ae46f5074027e30f640b21b069b837a3bb/plugins/zeeg",
+   "verified": true,
+   "installs": 0,
+   "maker": "Zeeg GmbH",
+   "about": [],
+   "firstSeen": "2026-12-10",
+   "descriptionOriginal": "Work with your Zeeg scheduling, CRM and AI phone agents from Claude: book and move meetings, keep CRM records clean, and review and tune voice agents. Connects to the Zeeg MCP server, hosted in Germany."
   },
   {
    "id": "marketplace:zilliz",
@@ -13266,12 +12216,13 @@
   "marketplace:supermetrics",
   "marketplace:emoji-maker",
   "marketplace:father-s-day-song-maker",
-  "marketplace:wedding-song-maker"
+  "marketplace:wedding-song-maker",
+  "marketplace:morningstar"
  ],
- "updated": "2026-12-09T02:02:33.599084+00:00",
+ "updated": "2026-12-10T06:22:09.101515+00:00",
  "tonight": {
-  "date": "2026-12-09",
-  "id": "marketplace:wedding-song-maker",
+  "date": "2026-12-10",
+  "id": "marketplace:morningstar",
   "text": [],
   "textOriginal": []
  }
