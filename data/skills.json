@@ -707,8 +707,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Run ready-made Actors from Apify, the largest marketplace of tools for AI, or build and publish your own."
+   "descriptionOriginal": "Run ready-made Actors from Apify, the largest marketplace of tools for AI, or build and publish your own.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:apollo",
@@ -808,6 +808,36 @@
    "about": [],
    "descriptionOriginal": "Arcjet is the runtime security platform that ships in your AI code. Detect prompt injection, authorize agent tool calls, redact sensitive data, and block bots and abuse. Real-time security building blocks you call inside your app, before an action happens.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:arfiti",
+   "name": "Arfiti",
+   "origin": "marketplace",
+   "description": "Het financiële systeem van Arfiti binnen Claude: de Arfiti-connector, de handleiding voor de tools, de procedures die Arfiti's eigen agenten volgen, financiële rapporten, budgetten, kostentoewijzing, migratie vanuit een ander systeem en landenconfiguratie.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/arfiti",
+   "source": "https://github.com/arfiti-technologies/arfiti-plugins/tree/51a7a37829e3fc3e7bf21975a19e9a386deb8f1f/arfiti",
+   "verified": true,
+   "installs": 0,
+   "maker": "Arfiti",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "The Arfiti finance system inside Claude: the Arfiti connector, the operating guide to its tools, the procedures Arfiti's own agents follow, financial reports, budgets, cost allocation, migration from another system and country setup."
+  },
+  {
+   "id": "marketplace:arfiti-estonia",
+   "name": "Arfiti Estonia",
+   "origin": "marketplace",
+   "description": "Landenpakket Estland voor Arfiti ERP: de maandelijkse BTW-aangifte (KMD2 CSV en XSD-gevalideerde XML met de KMD INF-bijlage, pre-close validatiepoort, EC Sales List), bruto-naar-netto salarisadministratie met de TSD-aangifte, het jaarverslag met XBRL voor het e-Business Register en een begeleide opbouw van een volledig jaarboek.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/arfiti-estonia",
+   "source": "https://github.com/arfiti-technologies/arfiti-plugins/tree/51a7a37829e3fc3e7bf21975a19e9a386deb8f1f/arfiti-ee",
+   "verified": true,
+   "installs": 0,
+   "maker": "Arfiti",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Estonia country pack for the Arfiti ERP: the monthly VAT return (KMD2 CSV and XSD-validated XML with the KMD INF annex, pre-close validation gate, EC Sales List), gross-to-net payroll with the TSD declaration, the annual report with XBRL for the e-Business Register, and a guided build of a full year's books."
   },
   {
    "id": "community:article-extractor",
@@ -1083,13 +1113,13 @@
    "description": "Ontdek, prioriteer, valideer en herstel beveiligingsrisico's gedurende de hele levenscyclus van softwareontwikkeling met AWS Continuum, rechtstreeks vanuit uw codeeragent. Ontdek welke risico's reëel zijn en breng elk risico tot een beproefde oplossing.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/aws-continuum",
-   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/12d7f7868707fbb10a9616ff5e1ba6b19af7dba1/plugins/aws-continuum",
+   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/6f361b9300a068411d5a3f04a557d42eadbc8f6b/plugins/aws-continuum",
    "verified": true,
    "installs": 0,
    "maker": "Amazon Web Services",
    "about": [],
-   "firstSeen": "2026-11-20",
-   "descriptionOriginal": "Discover, prioritize, validate, and remediate security risks across the software development lifecycle with AWS Continuum, right from your coding agent. See which risks are real and drive each one to a tested fix."
+   "descriptionOriginal": "Discover, prioritize, validate, and remediate security risks across the software development lifecycle with AWS Continuum, right from your coding agent. See which risks are real and drive each one to a tested fix.",
+   "firstSeen": "2026-11-20"
   },
   {
    "id": "marketplace:aws-core",
@@ -1312,13 +1342,13 @@
    "description": "Achtergrondverwijderaar: knip het onderwerp uit een foto of afbeelding uit uw MegaScenes-bibliotheek en zet het op een transparante PNG, voor productfoto's, stickers, profielfoto's en ontwerpen.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/background-remover",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/806c2be3c3775ad4cebd9b05ff853b78fffce5fa/background-remover",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/e90daacef72b6e7365a04f89948c881271b98ea4/background-remover",
    "verified": true,
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Background remover: cut the subject out of a photo or image from your MegaScenes library and get it on a transparent PNG, for product shots, stickers, profile pictures and designs."
+   "descriptionOriginal": "Background remover: cut the subject out of a photo or image from your MegaScenes library and get it on a transparent PNG, for product shots, stickers, profile pictures and designs.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:base44",
@@ -2348,7 +2378,7 @@
    "description": "Hulpmiddelen voor het onderhouden en verbeteren van CLAUDE.md-bestanden: controleer de kwaliteit, leg sessie-ervaringen vast en houd het projectgeheugen actueel.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/claude-md-management",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/claude-md-management",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/claude-md-management",
    "verified": true,
    "installs": 287247,
    "maker": "",
@@ -2567,10 +2597,10 @@
    "id": "marketplace:code-modernization",
    "name": "Code Modernization",
    "origin": "marketplace",
-   "description": "Moderniseer verouderde codebases (COBOL, verouderde Java/C++/.NET, monolith-webapps) met een gestructureerde preflight/beoordeling/kaart/extract-rules/briefing/(reimagine | transformeren | uplift)/verharden/status workflow. Cross-stack herschrijvingen, greenfield reimagining en upgrades van versies van dezelfde stack (bijv. .NET Framework → .NET 8); een interactieve topologieviewer; gespecialiseerde agenten; en optionele dynamische workflow-orkestratie met vijandige verificatie.",
-   "category": "Schrijven & communicatie",
+   "description": "Begeleide modernisering voor elke bestaande codebase: begin met /modernize, ontvang een beoordeling, een interactieve kaart, de bedrijfsregels die uit de code zijn gehaald en een plan dat u goedkeurt, en vervolgens een upgrade, een herschrijving of een herbouw met onafhankelijk bewijs dat de nieuwe code zich gedraagt als de oude. Inclusief verbeterde beveiliging, een rapport van één pagina, gespecialiseerde agenten en een optioneel deelvenster met live voortgang (vroege toegang).",
+   "category": "Security",
    "url": "https://claude.com/marketplace/plugins/code-modernization",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ca08d5e47d6402db586d37780c559a0c4c7ded9a/plugins/code-modernization",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/code-modernization",
    "verified": true,
    "installs": 5860,
    "maker": "",
@@ -2578,7 +2608,7 @@
     "Modernize legacy codebases (COBOL, legacy Java/C++, monolith web apps) with a structured assess / map / extract-rules / reimagine / transform / harden workflow and specialist review agents"
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Modernize legacy codebases (COBOL, legacy Java/C++/.NET, monolith web apps) with a structured preflight / assess / map / extract-rules / brief / (reimagine | transform | uplift) / harden / status workflow. Cross-stack rewrites, greenfield reimagining, and same-stack version uplifts (e.g. .NET Framework → .NET 8); an interactive topology viewer; specialist agents; and optional dynamic-workflow orchestration with adversarial verification."
+   "descriptionOriginal": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access)."
   },
   {
    "id": "marketplace:code-review",
@@ -2587,7 +2617,7 @@
    "description": "Geautomatiseerde codebeoordeling voor pull-aanvragen met behulp van meerdere gespecialiseerde agenten met op vertrouwen gebaseerde scores",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/code-review",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/4e594c24ccc40b701c7e2966896132f353cb8503/plugins/code-review",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/code-review",
    "verified": true,
    "installs": 438525,
    "maker": "",
@@ -2606,7 +2636,7 @@
    "description": "Agent die code vereenvoudigt en verfijnt voor duidelijkheid, consistentie en onderhoudbaarheid, terwijl de functionaliteit behouden blijft",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/code-simplifier",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/code-simplifier",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/code-simplifier",
    "verified": true,
    "installs": 346763,
    "maker": "",
@@ -3227,7 +3257,7 @@
    "description": "Schrijf SQL, verken datasets en genereer sneller inzichten. Bouw visualisaties en dashboards en zet ruwe data om in duidelijke verhalen voor belanghebbenden.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/data",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/5e504ae11498f2b8daa30d86b7dab97b2ecd8092/data",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/data",
    "verified": true,
    "installs": 7655,
    "maker": "",
@@ -3325,8 +3355,8 @@
    "about": [
     "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview."
+   "descriptionOriginal": "Use Datadog directly in Claude Code through a preconfigured Datadog MCP server. Query logs, metrics, traces, dashboards, and more through natural conversation. This plugin is in preview.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:datahub-cloud",
@@ -3851,6 +3881,21 @@
    "descriptionOriginal": "Run email marketing campaigns and manage popups and forms with Poptin in Claude. Draft newsletters or promotional emails, choose an email template, and preview exactly who can receive each campaign. Build audience segments based on subscriber activity, compare pop up conversion rates by device, and pause or resume existing popups and forms. See which campaigns get the most clicks, use those insights to plan your next offer, and approve each send or schedule."
   },
   {
+   "id": "marketplace:email-marketing-skills-automations-app",
+   "name": "Email Marketing Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Plan campagnes, automatiseringen, segmenten en aanmeldingsstromen met 21 skills. Resultaten kunnen een gratis aanmelding voor de eigen service van Poptin aanbevelen of de betaalde abonnementen vermelden.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/email-marketing-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/email-marketing-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Plan campaigns, automations, segments, and signup flows with 21 skills. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
+  },
+  {
    "id": "marketplace:employment-legal",
    "name": "Employment Legal",
    "origin": "marketplace",
@@ -4086,7 +4131,7 @@
    "description": "Localhost iMessage-stijl webchat voor Claude Code - testoppervlak met bestandsupload en -bewerkingen. Geen tokens, geen toegangscontrole.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/fakechat",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/669039194fe272fe458c3c112cb6441b6dcc25a2/external_plugins/fakechat",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/external_plugins/fakechat",
    "verified": true,
    "installs": 7896,
    "maker": "",
@@ -4276,7 +4321,7 @@
    "description": "Stroomlijn financiële en boekhoudkundige workflows, van journaalboekingen en afstemming tot financiële overzichten en variantieanalyse. Versnel de voorbereiding van audits, de maandafsluiting en het overzichtelijk houden van uw boeken.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/finance",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/finance",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/finance",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -4286,8 +4331,8 @@
     "to compare GL balances to subledger, bank, or third-party balances and identify reconciling items.",
     "Generate income statements with period-over-period comparison via"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean."
+   "descriptionOriginal": "Streamline finance and accounting workflows, from journal entries and reconciliation to financial statements and variance analysis. Speed up audit prep, month-end close, and keeping your books clean.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:financial-advisors",
@@ -4777,7 +4822,7 @@
    "description": "GitLab DevOps-platformintegratie. Beheer opslagplaatsen, samenvoegverzoeken, CI/CD-pijplijnen, problemen en wiki's. Volledige toegang tot de uitgebreide DevOps-levenscyclustools van GitLab.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/gitlab",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/9555ab2ea7f859f614e6302923fc9a4b559c3f99/external_plugins/gitlab",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/098c6f4793a367cb7b41f77de6f4fb5113488352/external_plugins/gitlab",
    "verified": true,
    "installs": 40805,
    "maker": "",
@@ -4980,8 +5025,8 @@
     "The plugin provides tools for managing pull requests (list, filter by repository/branch/author/status), accessing detailed code reviews, and searching across all Greptile-generated feedback. You can also define and manage custom coding standards and patterns for your organization.",
     "After setting up your Greptile API key, try prompts like \"list my open pull requests\", \"show me the Greptile review for PR #42\", \"search for comments about error handling\", or \"trigger a new code review on my current branch\"."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "AI code review agent for GitHub and GitLab. View and resolve Greptile's PR review comments, run reviews on your working branch, and search your organization's knowledge base and coding patterns, directly from Claude Code."
+   "descriptionOriginal": "AI code review agent for GitHub and GitLab. View and resolve Greptile's PR review comments, run reviews on your working branch, and search your organization's knowledge base and coding patterns, directly from Claude Code.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:groundcover",
@@ -5237,6 +5282,21 @@
    ],
    "descriptionOriginal": "TDengine IDMP plugin with packaged skills for discovery, schema inspection, and safe operational workflows.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:ihateposting",
+   "name": "iHatePosting",
+   "origin": "marketplace",
+   "description": "Automatisering van sociale media voor de iHatePosting CLI, voor het plannen van berichten, het beheren van integraties, het uploaden van media en het bijhouden van analyses op 15 platforms, waaronder X, LinkedIn (profielen en pagina's), Instagram, Facebook, Threads, YouTube, TikTok, Pinterest, Bluesky, Mastodon, Google Business, Discord, Slack, Telegram en Tumblr",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/ihateposting",
+   "source": "https://github.com/ihatepostingorg/ihateposting-agent/tree/37d160ff50a78b8a6190673ba1253d020c420124/plugins/claude-ihateposting",
+   "verified": true,
+   "installs": 0,
+   "maker": "Parag Hasmukhbhai Gajera",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Social media automation skill for the iHatePosting CLI, for scheduling posts, managing integrations, uploading media, and tracking analytics across 15 platforms including X, LinkedIn (profiles and pages), Instagram, Facebook, Threads, YouTube, TikTok, Pinterest, Bluesky, Mastodon, Google Business, Discord, Slack, Telegram, and Tumblr"
   },
   {
    "id": "marketplace:image-enhancer",
@@ -5538,7 +5598,7 @@
    "id": "marketplace:itinovo-crm",
    "name": "itinovo CRM",
    "origin": "marketplace",
-   "description": "Werk aan itinovo, het CRM voor reisbureaus, touroperators en DMC's, door met Claude te praten: zet de aanvraag van een klant om in een conceptofferte, laad de prijslijsten en klantenbestanden van leveranciers in, bekijk de vertrekken van de week, herzie een offerte na een wijzigingsverzoek.",
+   "description": "Werk aan itinovo, het CRM voor reisbureaus, touroperators en DMC's, door met Claude te praten: zet de aanvraag van een klant om in een conceptofferte, volg de offertes op in afwachting van een antwoord, laad de prijslijsten en bevestigingen van leveranciers, stel groepen en evenementen in, zet oude aanbiedingen om in sjablonen, bekijk de vertrekken van de week en bereid hun documenten voor, bekijk de cijfers van het reisbureau, registreer de e-mails van een klant over de boeking en voer de facturen en betalingen van een periode in de boekhoudsoftware in.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/itinovo-crm",
    "source": "https://github.com/itinovo-crm/claude-plugin",
@@ -5547,7 +5607,7 @@
    "maker": "Itinovo S.r.l.",
    "about": [],
    "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Work on itinovo, the CRM for travel agencies, tour operators and DMCs, by talking to Claude: turn a client's request into a draft quote, load suppliers' price lists and client files, review the week's departures, revise a quote after a change request."
+   "descriptionOriginal": "Work on itinovo, the CRM for travel agencies, tour operators and DMCs, by talking to Claude: turn a client's request into a draft quote, follow up the quotes waiting for an answer, load suppliers' price lists and confirmations, set up groups and events, turn old offers into templates, review the week's departures and prepare their documents, review the agency's numbers, record a client's emails on the booking and enter a period's invoices and payments into the accounting software."
   },
   {
    "id": "marketplace:jdtls-lsp",
@@ -5644,6 +5704,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:klue",
+   "name": "Klue",
+   "origin": "marketplace",
+   "description": "Concurrentieonderzoek voor Klue: gefundeerde verkopersbegeleiding over concurrenten, positionering, bezwaren, winst/verlies, feedback van kopers en deals, met een verbinding met Klue's MCP.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/klue",
+   "source": "https://github.com/kluein/klue-mcp-public",
+   "verified": true,
+   "installs": 0,
+   "maker": "Klue",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Competitive research for Klue: grounded seller guidance on competitors, positioning, objections, win/loss, buyer feedback, and deals, with a connection to Klue's MCP."
+  },
+  {
    "id": "marketplace:knock",
    "name": "Knock",
    "origin": "marketplace",
@@ -5727,7 +5802,7 @@
    "description": "Kotlin-taalserver voor code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/kotlin-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/23c304a6387ed2fa207ceff27646d8514ee75235/plugins/kotlin-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/kotlin-lsp",
    "verified": true,
    "installs": 24127,
    "maker": "",
@@ -5737,8 +5812,8 @@
     "Install the Kotlin LSP CLI with",
     "brew install JetBrains/utils/kotlin-lsp"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Kotlin language server for code intelligence"
+   "descriptionOriginal": "Kotlin language server for code intelligence",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:kowalah",
@@ -5797,8 +5872,8 @@
    "installs": 0,
    "maker": "Landbot",
    "about": [],
-   "firstSeen": "2026-12-10",
-   "descriptionOriginal": "Build and publish AI agents and chatbots in Landbot from your coding agent — qualify leads, book meetings and answer customer questions, on your site and on WhatsApp."
+   "descriptionOriginal": "Build and publish AI agents and chatbots in Landbot from your coding agent — qualify leads, book meetings and answer customer questions, on your site and on WhatsApp.",
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "marketplace:langfuse",
@@ -6127,6 +6202,23 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "id": "marketplace:liquid-skills",
+   "name": "Liquid Skills",
+   "origin": "marketplace",
+   "description": "Basisprincipes van vloeiende taal, CSS/JS/HTML-coderingsstandaarden en WCAG-toegankelijkheidspatronen voor Shopify-thema's",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/liquid-skills",
+   "source": "https://github.com/shopify/liquid-skills/tree/ae3e4cc3f454923e388bbd841fd931f0c7bf5be4/plugins/liquid-skills",
+   "verified": true,
+   "installs": 4475,
+   "maker": "",
+   "about": [
+    "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes"
+   ],
+   "descriptionOriginal": "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes",
+   "firstSeen": "2000-01-01"
+  },
+  {
    "id": "marketplace:liquid-lsp",
    "name": "liquid-lsp",
    "origin": "marketplace",
@@ -6142,23 +6234,6 @@
    ],
    "descriptionOriginal": "LSP integration for Shopify Liquid templates via the Shopify CLI theme language server.",
    "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:liquid-skills",
-   "name": "liquid-skills",
-   "origin": "marketplace",
-   "description": "Basisprincipes van vloeiende taal, CSS/JS/HTML-coderingsstandaarden en WCAG-toegankelijkheidspatronen voor Shopify-thema's",
-   "category": "Design & media",
-   "url": "https://claude.com/marketplace/plugins/liquid-skills",
-   "source": "https://github.com/Shopify/liquid-skills",
-   "verified": false,
-   "installs": 4475,
-   "maker": "Shopify",
-   "about": [
-    "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes"
-   ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes"
   },
   {
    "id": "marketplace:litigation-legal",
@@ -7630,6 +7705,21 @@
    "descriptionOriginal": "Finance recipes as skills. Each works on a file you attach; with the Orla plugin connected, on live books. No skill moves money or sends anything without your yes."
   },
   {
+   "id": "marketplace:orshot",
+   "name": "Orshot",
+   "origin": "marketplace",
+   "description": "Maak video's, sociale berichten, carrousels, advertenties en pdf's van Orshot-sjablonen, plaats ze vervolgens en plan ze. Werkt met de Orshot-connector (https://mcp.orshot.com/mcp): voeg deze toe en log in zodat de skills kunnen ontwerpen, renderen en posten.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/orshot",
+   "source": "https://github.com/orshot-hq/orshot-agent-skills/tree/25d08abaebf01dc5e8151de736522a0d8e1cea33/plugins/orshot",
+   "verified": true,
+   "installs": 0,
+   "maker": "Orshot",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Make videos, social posts, carousels, ads and PDFs from Orshot templates, then post and schedule them. Works with the Orshot connector (https://mcp.orshot.com/mcp): add it and sign in so the skills can design, render and post."
+  },
+  {
    "id": "marketplace:ory-agent-plugin",
    "name": "Ory Agent Plugin",
    "origin": "marketplace",
@@ -7762,8 +7852,8 @@
    "installs": 0,
    "maker": "Hugging Face",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Search and read AI/ML papers, find related work and paper lineage, browse tasks, methods, conferences, and organizations, and inspect benchmark leaderboards through the public Papers with Code catalog."
+   "descriptionOriginal": "Search and read AI/ML papers, find related work and paper lineage, browse tasks, methods, conferences, and organizations, and inspect benchmark leaderboards through the public Papers with Code catalog.",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:parallel",
@@ -8115,15 +8205,15 @@
    "description": "Creëer, pas aan en beheer plug-ins die zijn afgestemd op de tools en workflows van uw organisatie. Configureer MCP-servers, pas het gedrag van plug-ins aan en pas sjablonen aan zodat ze passen bij de manier waarop uw team werkt.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/cowork-plugin-management",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/2574e29377c7173d0cecffef29a6ecbd7f8ccb5d/cowork-plugin-management",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/cowork-plugin-management",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [
     "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works."
+   "descriptionOriginal": "Create, customize, and manage plugins tailored to your organization's tools and workflows. Configure MCP servers, adjust plugin behavior, and adapt templates to match how your team works.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:pmitz",
@@ -8421,7 +8511,7 @@
    "description": "Genereer en publiceer een projectstatusartefact - een eigenzinnige statuspagina met tabbladen (overzicht en succescriteria, de volgorde van de werkstroom, volgende stappen, plus achtergrond / plan / risico's en open vragen / beslissingen-FAQ wanneer ze een tabblad verdienen) gepubliceerd via de ingebouwde Artefact-tool op een standaard privé-claude.ai-pagina die de gebruiker kan delen met teamgenoten. Elk artefact wordt ondersteund door een configuratie per project, dus 'vernieuw het artefact' verzamelt de livestatus opnieuw, implementeert dezelfde URL opnieuw en rapporteert alleen de delta.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/project-artifact",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/73c8cf3ea7e296057b467990f2f5d61b4c922260/plugins/project-artifact",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/project-artifact",
    "verified": true,
    "installs": 1034,
    "maker": "",
@@ -8552,12 +8642,12 @@
   },
   {
    "id": "marketplace:pyright-lsp",
-   "name": "pyright-lsp",
+   "name": "Pyright LSP",
    "origin": "marketplace",
-   "description": "Python-taalserver (Pyright) voor Claude Code, die statische typecontrole en code-intelligentie biedt.",
+   "description": "Python-taalserver (Pyright) voor typecontrole en code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/pyright-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ea0a38e1d671aa18a30431c9160e31193dc9860b/plugins/pyright-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/plugins/pyright-lsp",
    "verified": true,
    "installs": 109778,
    "maker": "",
@@ -8567,7 +8657,7 @@
     "Once installed, the language server activates automatically when you open Python files. Claude will use Pyright diagnostics to identify type errors and provide more accurate code suggestions. You can ask Claude things like \"check this file for type errors\" or \"what type issues are in my Python code\" to leverage the type checking capabilities."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Python language server (Pyright) for Claude Code, providing static type checking and code intelligence."
+   "descriptionOriginal": "Python language server (Pyright) for type checking and code intelligence"
   },
   {
    "id": "marketplace:pyvar-alm",
@@ -9855,21 +9945,6 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "marketplace:ship",
-   "name": "Ship",
-   "origin": "marketplace",
-   "description": "Implementeer direct statische websites, landingspagina's en prototypes. Gratis, geen account nodig.",
-   "category": "Ontwikkeling",
-   "url": "https://claude.com/marketplace/plugins/ship",
-   "source": "https://github.com/shipstatic/plugin",
-   "verified": true,
-   "installs": 0,
-   "maker": "",
-   "about": [],
-   "descriptionOriginal": "Deploy static websites, landing pages, and prototypes instantly. Free, no account needed.",
-   "firstSeen": "2026-12-09"
-  },
-  {
    "id": "community:ship-learn-next",
    "name": "ship-learn-next",
    "origin": "community",
@@ -9897,6 +9972,21 @@
    ],
    "descriptionOriginal": "Ship packages with Shippo. Multi-carrier rate shopping, label generation, package tracking, address validation, customs declarations, and batch processing from CSV files.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:shipstatic",
+   "name": "ShipStatic",
+   "origin": "marketplace",
+   "description": "Upload uw HTML en ontvang een link om te delen.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/shipstatic",
+   "source": "https://github.com/shipstatic/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "ShipStatic",
+   "about": [],
+   "firstSeen": "2026-12-11",
+   "descriptionOriginal": "Upload your HTML and get a link to share."
   },
   {
    "id": "marketplace:shopify-ai-toolkit",
@@ -10808,7 +10898,7 @@
    "description": "Telegramkanaal voor Claude Code - berichtenbrug met ingebouwde toegangscontrole. Beheer koppelingen, toelatingslijsten en beleid via /telegram:access.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/telegram",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ea0a38e1d671aa18a30431c9160e31193dc9860b/external_plugins/telegram",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/2129cb698e2d84db817eeb381d24d0c770a4d7fd/external_plugins/telegram",
    "verified": true,
    "installs": 100332,
    "maker": "",
@@ -11570,13 +11660,13 @@
    "description": "Vocal remover: splits een nummer uit je MegaScenes-bibliotheek op in instrumentale nummers en zang, twee bestanden voor karaoke, covers, oefenen en remixen, of in zes stems.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/vocal-remover",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/806c2be3c3775ad4cebd9b05ff853b78fffce5fa/vocal-remover",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/e90daacef72b6e7365a04f89948c881271b98ea4/vocal-remover",
    "verified": true,
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems."
+   "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:voila-api",
@@ -12044,16 +12134,16 @@
    "id": "marketplace:zeeg",
    "name": "Zeeg",
    "origin": "marketplace",
-   "description": "Werk samen met uw Zeeg-plannings-, CRM- en AI-telefoonagenten van Claude: boek en verplaats vergaderingen, houd CRM-records schoon en beoordeel stemagenten en stem ze af. Maakt verbinding met de Zeeg MCP-server, gehost in Duitsland.",
+   "description": "Werk samen met uw Zeeg-plannings-, CRM- en AI-telefoonagenten van Claude: boek en verplaats vergaderingen, houd CRM-records schoon en beoordeel stemagenten en stem ze af. Elke oproep van een stemagent wordt geopend door de persoon te vertellen dat een AI belt en dat de oproep wordt opgenomen en getranscribeerd. Maakt verbinding met de Zeeg MCP-server, gehost in Duitsland.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/zeeg",
-   "source": "https://github.com/zeeg/claude-plugins/tree/a2c939ae46f5074027e30f640b21b069b837a3bb/plugins/zeeg",
+   "source": "https://github.com/zeeg/claude-plugins/tree/001b9b6db107944c375dbc7c50769c7f4d7da3ed/plugins/zeeg",
    "verified": true,
    "installs": 0,
    "maker": "Zeeg GmbH",
    "about": [],
    "firstSeen": "2026-12-10",
-   "descriptionOriginal": "Work with your Zeeg scheduling, CRM and AI phone agents from Claude: book and move meetings, keep CRM records clean, and review and tune voice agents. Connects to the Zeeg MCP server, hosted in Germany."
+   "descriptionOriginal": "Work with your Zeeg scheduling, CRM and AI phone agents from Claude: book and move meetings, keep CRM records clean, and review and tune voice agents. Every voice agent call opens by telling the person that an AI is calling and that the call is recorded and transcribed. Connects to the Zeeg MCP server, hosted in Germany."
   },
   {
    "id": "marketplace:zilliz",
@@ -12217,12 +12307,13 @@
   "marketplace:emoji-maker",
   "marketplace:father-s-day-song-maker",
   "marketplace:wedding-song-maker",
-  "marketplace:morningstar"
+  "marketplace:morningstar",
+  "marketplace:citellm"
  ],
- "updated": "2026-12-10T06:22:09.101515+00:00",
+ "updated": "2026-12-11T08:10:32.328543+00:00",
  "tonight": {
-  "date": "2026-12-10",
-  "id": "marketplace:morningstar",
+  "date": "2026-12-11",
+  "id": "marketplace:citellm",
   "text": [],
   "textOriginal": []
  }
