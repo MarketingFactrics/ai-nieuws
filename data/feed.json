@@ -1,6 +1,123 @@
 {
  "editions": [
   {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.346",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.346",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+     "published": "2026-12-11T19:54:56+00:00",
+     "summary": "`sandbox.allowNewRepositories` toegevoegd voor macOS: als dit is ingeschakeld, kunnen opdrachten in de sandbox git-repository's binnen uw project klonen of creëren · Een waarschuwing toegevoegd aan `claude plugin verwijder` en `/plugin` wanneer de opgeslagen opties of geheimen van een plug-in mogelijk niet zijn verwijderd, met wat te doen...",
+     "bullets": [
+      "`sandbox.allowNewRepositories` toegevoegd voor macOS: als dit is ingeschakeld, kunnen in de sandbox geplaatste opdrachten git-repository's binnen uw project klonen of creëren",
+      "Een waarschuwing toegevoegd aan `claude plugin uninstall` en `/plugin` wanneer de opgeslagen opties of geheimen van een plug-in mogelijk niet zijn verwijderd, met wat er vervolgens moet gebeuren",
+      "`OTEL_LOG_SYSTEM_PROMPTS` toegevoegd, waarmee aangepaste en toegevoegde systeemprompts op OpenTelemetry-traceerreeksen in terminal- en SDK-sessies worden geplaatst; standaard uitgeschakeld",
+      "`error.type`, verzoekinstellingen en toolnamen toegevoegd aan OpenTelemetry-reeksen. Mislukte beurten hebben nu de statusfout, dus controleer dashboards en waarschuwingen die dit tellen",
+      "`cc_entrypoint`, de naam van de gebruikte Claude Code-app, toegevoegd aan `metadata.user_id` in verzoeken via een LLM-gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0`…",
+      "Probleem opgelost dat Claude vaak je volgende bericht negeerde nadat je op Esc drukte op `/compact` of een `!` commando, of `/rewind` naar een commando",
+      "Probleem opgelost waarbij 'Vanaf hier samenvatten' voorkomt dat `/rewind' een deel van het gesprek verliest als je een bericht kiest dat vóór een eerdere samenvatting komt",
+      "Probleem opgelost dat lange gesprekken mislukten met \"Prompt is te lang\" na een grote `CLAUDE.md`-wijziging, en dat samenvattingen aan het einde werden afgebroken wanneer het model zijn ..."
+     ],
+     "titleOriginal": "claude-code v2.1.346",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50855390",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Claude vermoedde dat ik DRM verwijderde uit Kindle-boeken die ik bezit, en sloot zichzelf af",
+     "url": "https://twitter.com/jcenters/status/2131159012800626885",
+     "published": "2026-12-11T16:36:22+00:00",
+     "summary": "442 punten · 306 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50855390",
+     "score": 442,
+     "titleOriginal": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:eog15BLdmh4",
+     "kind": "video-official",
+     "source": "Anthropic",
+     "title": "Wat kan AI ons helpen ontdekken?",
+     "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+     "published": "2026-12-11T14:44:44+00:00",
+     "summary": "Kan AI een eeuw wetenschappelijke vooruitgang in een decennium comprimeren? Maak kennis met de wetenschappers die dat proberen te realiseren, en luister naar het verhaal achter een van hun eerste bevindingen. Wat wil je weten over AI? Stuur uw vragen naar podcast@anthropic.com.…",
+     "image": "https://i.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg",
+     "videoId": "eog15BLdmh4",
+     "titleOriginal": "What could AI help us discover?",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50859326",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "GPT-6.3 Astra loopt 1 punt achter op Claude Fable 5.2 en heeft ~4x lagere kosten per taak",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "published": "2026-12-11T21:12:51+00:00",
+     "summary": "387 punten · 170 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50859326",
+     "score": 387,
+     "titleOriginal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:TNUPV_hMCo0",
+     "kind": "video",
+     "source": "Cole Medin",
+     "title": "Mijn Claude Code Second Brain bespaart me meer dan 25 uur per week (steel het)",
+     "url": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
+     "published": "2026-12-11T19:00:07+00:00",
+     "summary": "Ga aan de slag met Claude Code met het Max-abonnement: https://clau.de/ColeMedin Ik heb in februari mijn tweede brein gebouwd op Claude Code en het bespaart me elke week 25 tot 30 uur (serieus). Ik heb veel ideeën gedeeld om er een te bouwen, maar ik heb je nooit precies laten zien hoe de mijne...",
+     "image": "https://i.ytimg.com/vi/TNUPV_hMCo0/hqdefault.jpg",
+     "videoId": "TNUPV_hMCo0",
+     "titleOriginal": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:32QLqjSITqo",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Anthropic heeft zojuist /UNHOBBLE HABITS uitgebracht voor Claude Code & IT'S CRAZY!",
+     "url": "https://www.youtube.com/watch?v=32QLqjSITqo",
+     "published": "2026-12-11T09:15:03+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot extraatjes: https://www.youtube.com/channel/@aicodeking/join In deze video doorloop ik de nieuwe Claude-blogpost van Anthropic, Unhobbling agent harnassen, waarin negen anti-harnaspatronen in drie groepen worden opgesomd: gaten opvullen die Claude niet langer heeft,...",
+     "image": "https://i.ytimg.com/vi/32QLqjSITqo/hqdefault.jpg",
+     "videoId": "32QLqjSITqo",
+     "titleOriginal": "Anthropic just released /UNHOBBLE HABITS for Claude Code & IT'S CRAZY!",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:2JkwwF5GUXo",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Waar gaan uw Claude-prompts eigenlijk naartoe?",
+     "url": "https://www.youtube.com/watch?v=2JkwwF5GUXo",
+     "published": "2026-12-11T18:32:32+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/2JkwwF5GUXo/hqdefault.jpg",
+     "videoId": "2JkwwF5GUXo",
+     "titleOriginal": "Where Do Your Claude Prompts Actually Go?",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:sFh7FKzYMlQ",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Installeer een volledig, authentiek marketingteam",
+     "url": "https://www.youtube.com/watch?v=sFh7FKzYMlQ",
+     "published": "2026-12-11T18:12:00+00:00",
+     "summary": "Verander Claude in een heel marketingteam. Probeer het hier 30 dagen gratis: https://www.gohighlevel.com/nate-herk?fp_ref=ai-automation-society-4b48ff Gesponsord door HighLevel. Ik verdien een commissie als jij je aanmeldt via mijn link. #advertentie",
+     "image": "https://i.ytimg.com/vi/sFh7FKzYMlQ/hqdefault.jpg",
+     "videoId": "sFh7FKzYMlQ",
+     "titleOriginal": "Install A Full, Agentic Marketing Team",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "items": [
     {
@@ -1469,185 +1586,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-20",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.329",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code: 2 nieuwe versies (v2.1.328 → v2.1.329)",
-     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-     "published": "2026-11-19T22:14:41+00:00",
-     "summary": "Een waarschuwing in een vertrouwensdialoog toegevoegd die zegt waar de hooks van een map worden gedeclareerd · Een waarschuwing toegevoegd in het gesprek, in Claude Desktop en andere niet-interactieve hosts, wanneer hooks in beheerde instellingen niet kunnen worden geladen · De geplande taken van deze sessie, `/loop` wakeups, het doel en de vorken van dit gesprek toegevoegd aan `/tasks`; x stopt er een na het vragen",
-     "bullets": [
-      "Een vertrouwensdialoogwaarschuwing toegevoegd die aangeeft waar de hooks van een map worden gedeclareerd",
-      "Een waarschuwing toegevoegd aan het gesprek, in Claude Desktop en andere niet-interactieve hosts, wanneer hooks in beheerde instellingen niet kunnen worden geladen",
-      "De geplande taken van deze sessie, `/loop` wakeups, het doel en de vorken van dit gesprek zijn toegevoegd aan `/tasks`; x stopt er een na het vragen",
-      "Een rij \"Serverbericht\" toegevoegd aan de pagina van een server in `/mcp` die de JSON-RPC-foutmelding toont van een externe HTTP MCP-server die de verbinding weigert",
-      "Een rij 'Marketplace auto-update' toegevoegd aan '/status' waarin beheerde marktplaatsen worden genoemd die geen automatische updates ontvangen, en waarom",
-      "Ondersteuning toegevoegd voor het inschakelen van de codemodus terwijl OpenTelemetry-gebeurtenissen en -statistieken zijn ingeschakeld; elke toolaanroep die de code maakt, verzendt zijn gebeurtenissen; traceren blijft nog steeds...",
-      "Probleem opgelost dat `~/.claude.json` soms werd gereset naar de standaardwaarden wanneer een netwerkblokkering of bestandsvergrendeling het onleesbaar maakte en werd gewist tijdens het opslaan",
-      "Een probleem opgelost waarbij herhaaldelijk werd afgemeld op macOS wanneer Claude Code de sleutelhanger kon lezen maar er niet in kon opslaan. Die sessie stopt nu bij het verstrijken en zegt waarom, en andere ...",
-      "Automatische modus toegevoegd voor Claude Opus 4.6 en Sonnet 4.6 op Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry en Claude apps gateway; interactieve…",
-      "`\"onFailure\": \"block\"` toegevoegd voor `mcp_tool` hooks, net als voor commando- en HTTP-hooks: een hook waarvan de aanroep mislukt, blokkeert de actie",
-      "Er is een waarschuwing toegevoegd wanneer een bericht van een sessie waarin toestemmingsprompts worden overgeslagen, kan worden vastgehouden en verwijderd door een cloudsessie",
-      "Een melding toegevoegd in `/status` en `claude doctor` wanneer een OpenTelemetry-exporteur geen eindpunt heeft en zijn gegevens waarschijnlijk verloren zouden gaan"
-     ],
-     "titleOriginal": "claude-code: 2 nieuwe versies (v2.1.328 → v2.1.329)",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50562754",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic bereikt $2 miljard bij Nasdaq-debuut",
-     "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
-     "published": "2026-11-19T17:02:40+00:00",
-     "summary": "780 punten · 1459 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50562754",
-     "score": 780,
-     "titleOriginal": "Anthropic hits $2T in Nasdaq debut",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:sof3vW4mHTs",
-     "kind": "video-official",
-     "source": "Anthropic",
-     "title": "Waarom we Anthropic hebben gebouwd",
-     "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-     "published": "2026-11-19T21:03:23+00:00",
-     "summary": "De medeoprichters van Anthropic vertellen waarom ze het bedrijf zijn gestart, wat ze hebben geleerd en het werk dat nog voor ons ligt. Verteld door Dario Amodei, Daniela Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish en Chris Olah.",
-     "image": "https://i.ytimg.com/vi/sof3vW4mHTs/hqdefault.jpg",
-     "videoId": "sof3vW4mHTs",
-     "titleOriginal": "Why we built Anthropic",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50553843",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Antropische prijzen beursintroductie",
-     "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-     "published": "2026-11-18T23:30:09+00:00",
-     "summary": "410 punten · 771 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50553843",
-     "score": 410,
-     "titleOriginal": "Anthropic prices initial public offering",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:a90pZ1DSyls",
-     "kind": "video",
-     "source": "Cole Medin",
-     "title": "Deze skill verandert Claude Code in een deskundige video-editor (ik geef het weg)",
-     "url": "https://www.youtube.com/watch?v=a90pZ1DSyls",
-     "published": "2026-11-19T01:00:01+00:00",
-     "summary": "Mijn AI-tweede brein heeft deze hele video met één enkele skill bewerkt, en ik geef hem gratis en open source! Hier leest u hoe u een map met onbewerkt beeldmateriaal omzet in een gepolijste video met Claude Code of een andere codeeragent, hoe u deze kunt aanpassen aan uw eigen inhoud, en echte voorbeelden van...",
-     "image": "https://i.ytimg.com/vi/a90pZ1DSyls/hqdefault.jpg",
-     "videoId": "a90pZ1DSyls",
-     "titleOriginal": "This Skill Turns Claude Code Into an Expert Video Editor (I'm Giving It Away)",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:eXeJNYojT3A",
-     "kind": "video",
-     "source": "AICodeKing",
-     "title": "Bedankt Google! Ik zeg mijn Claude-abonnement op...",
-     "url": "https://www.youtube.com/watch?v=eXeJNYojT3A",
-     "published": "2026-11-19T07:43:36+00:00",
-     "summary": "Word lid van dit kanaal om toegang te krijgen tot voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video bespreek ik Gemini 4 Neon, het nieuwe mid-tier codeermodel van Google dat op 18 november werd uitgebracht tussen Gemini 4 Hydrogen en Gemini 4 Carbon, te beginnen met de stille uitrol, $ 3 en...",
-     "image": "https://i.ytimg.com/vi/eXeJNYojT3A/hqdefault.jpg",
-     "videoId": "eXeJNYojT3A",
-     "titleOriginal": "Thanks Google! I am cancelling my Claude subscription...",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:FUj0a5B6bVk",
-     "kind": "video",
-     "source": "Matthew Berman",
-     "title": "POV: Het verschil nadat ik Claude had gevraagd mijn app te repareren",
-     "url": "https://www.youtube.com/watch?v=FUj0a5B6bVk",
-     "published": "2026-11-19T19:47:46+00:00",
-     "summary": "Word lid van mijn nieuwsbrief voor regelmatige AI-updates 👇🏼 https://forwardfuture.com Mijn links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify:…",
-     "image": "https://i.ytimg.com/vi/FUj0a5B6bVk/hqdefault.jpg",
-     "videoId": "FUj0a5B6bVk",
-     "titleOriginal": "POV: The diff after I asked Claude to fix my app",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:DMdqpLr2DlQ",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Hoe je Claude Code in 10 minuten op een VPS zet",
-     "url": "https://www.youtube.com/watch?v=DMdqpLr2DlQ",
-     "published": "2026-11-19T13:39:42+00:00",
-     "summary": "Codeer NATEHERK voor 10% korting op VPS (jaarabonnement): https://hostinger.com/nateherk10 Het GRATIS installatiedocument: https://www.skool.com/ai-automation-society/about?el=claude-code-vps&hcategory=youtube-videos&utm_campaign=free-group Hoe ik een AI-bureau opbouwde van 0 naar meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/DMdqpLr2DlQ/hqdefault.jpg",
-     "videoId": "DMdqpLr2DlQ",
-     "titleOriginal": "How to Put Claude Code on a VPS in 10 Minutes",
-     "lang": "nl"
-    },
-    {
-     "id": "gh:anthropics/claude-code:v2.1.330",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.330",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-     "published": "2026-11-20T22:32:56+00:00",
-     "summary": "Inloggen toegevoegd aan organisaties die worden beheerd in de Enterprise Admin Console van Anthropic: na `claude auth login` past Claude Code de instellingen van de organisatie toe en... · Ezel toegevoegd, een ingebouwde mod die grafieken tekent wanneer daarom wordt gevraagd en onder MCP-statistiekenresultaten, op Pro, Max en, waar...",
-     "bullets": [
-      "Inloggen toegevoegd aan organisaties die worden beheerd in de Enterprise Admin Console van Anthropic: na `claude auth login` past Claude Code de instellingen van de organisatie toe en...",
-      "Ezel toegevoegd, een ingebouwde mod die grafieken tekent wanneer daarom wordt gevraagd en onder MCP-statistiekenresultaten, op Pro, Max en, indien beschikbaar, Team en Enterprise op macOS en...",
-      "`CLAUDE_CODE_FULL_SIGN_IN_LINK=1` toegevoegd om de volledige aanmeldingslink af te drukken, als de korte link een fout vertoont of als een script er waarden uit leest",
-      "Zelf-gehoste runner: `--start-dir` / `SELF_HOSTED_RUNNER_START_DIR` toegevoegd om Claude zijn werk te laten starten in een map van een repository, terwijl instellingen en hooks...",
-      "Er is een melding toegevoegd in cloudsessies en zelfgehoste runner-sessies wanneer een plug-inmarktplaats niet kan worden opgehaald omdat de repository niet een van de sessies is",
-      "Zelf-gehoste runner: Een melding toegevoegd wanneer door Anthropic beheerde git de eigen repository van een plug-in weigert, met een naam voor de plug-in en wat te doen",
-      "`commandPrinted` toegevoegd aan `claude plugin install --json` resultaten, true wanneer het installatiecommando van de plug-in naar stderr schreef, en `commandFailed` wanneer het werd afgesloten...",
-      "`claude_code_self_hosted_runner_order_to_registered_seconds` toegevoegd aan de `/metrics` van de zelf-gehoste hardloper: seconden vanaf uitgegeven werkorder tot registratie…"
-     ],
-     "titleOriginal": "claude-code v2.1.330",
-     "lang": "nl"
-    },
-    {
-     "id": "simon:https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-     "kind": "simon",
-     "source": "Simon Willison",
-     "title": "Ik citeer Levent Alpöge",
-     "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-     "published": "2026-11-20T16:30:48+00:00",
-     "summary": "Ik geloof dat ik, in samenwerking met Claude, een bewijs van de Riemann-hypothese heb ontdekt. In feite reikt de methode gemakkelijk veel verder, waardoor de zogenaamde gegeneraliseerde Riemann-hypothese wordt opgelost, en ik verwacht, met meer tijd, ook de uitgebreide Riemann-hypothese. Claude en ik hebben ook...",
-     "titleOriginal": "Quoting Levent Alpöge",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50574383",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "De mondiale aandelenmarkten kelderen nu de recordintroductie van Anthropic er niet in slaagt de uitverkoop van AI tegen te gaan",
-     "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
-     "published": "2026-11-20T13:29:59+00:00",
-     "summary": "187 punten · 223 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50574383",
-     "score": 187,
-     "titleOriginal": "Global stock markets slump as Anthropic's record IPO fails to stem AI sell-off",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50578794",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic-aandelen kelderen na de beursintroductie, terwijl de Nasdaq de winsten van 2026 uitwist",
-     "url": "https://www.nbcnews.com/business/markets/anthropic-shares-markets-selloff-nasdaq-rcna610394",
-     "published": "2026-11-20T17:44:01+00:00",
-     "summary": "170 punten · 168 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50578794",
-     "score": 170,
-     "titleOriginal": "Anthropic shares tank after IPO as the Nasdaq erases 2026 gains",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2093,6 +2031,7 @@
     "https://claude.com/resources/articles/getting-started-with-loops",
     "https://claude.com/resources/articles/giving-admins-more-visibility-and-control-over-claude-usage-and-spend",
     "https://claude.com/resources/articles/giving-companies-more-control-over-their-ai-agents-with-nvidia",
+    "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
     "https://claude.com/resources/articles/harnessing-claudes-intelligence",
     "https://claude.com/resources/articles/hcltech-joins-claude-partner-network",
     "https://claude.com/resources/articles/how-a-non-technical-project-manager-built-and-shipped-a-stress-management-app-with-claude-code-in-six-weeks",
@@ -2288,6 +2227,7 @@
    "gh:anthropics/claude-code:v2.1.340",
    "gh:anthropics/claude-code:v2.1.341",
    "gh:anthropics/claude-code:v2.1.345",
+   "gh:anthropics/claude-code:v2.1.346",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2390,6 +2330,8 @@
    "hn:50840859",
    "hn:50842439",
    "hn:50847550",
+   "hn:50855390",
+   "hn:50859326",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2715,6 +2657,7 @@
    "web:https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "web:https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
    "web:https://claude.com/resources/articles/explore-artifacts",
+   "web:https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
    "web:https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "web:https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
    "web:https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
@@ -2813,9 +2756,11 @@
    "yt:0Ft9GM1_Ao8",
    "yt:0RF9ml43ups",
    "yt:0XQele28q0w",
+   "yt:2JkwwF5GUXo",
    "yt:2TM8W66NI_8",
    "yt:2_z9c-6AOSc",
    "yt:2lt4P_xGFL8",
+   "yt:32QLqjSITqo",
    "yt:3Zq4cceOTa4",
    "yt:3b0U4_02bAE",
    "yt:3iylmS2k3Is",
@@ -2852,6 +2797,7 @@
    "yt:EGV79NQS7O0",
    "yt:Esh-w8QVCpE",
    "yt:EuOg5f_Egns",
+   "yt:FGnR--LaNJM",
    "yt:FMbXUxn_nBw",
    "yt:FUj0a5B6bVk",
    "yt:Fb-68zqcSVs",
@@ -2885,6 +2831,7 @@
    "yt:QvQciQvf9Zo",
    "yt:ROF2Nv_KjOM",
    "yt:RRj07Hc3ikU",
+   "yt:RgXOg5SzkWM",
    "yt:S_QdQ1G4GlU",
    "yt:Sjdvu4nHfDk",
    "yt:SkFmiMHDN38",
@@ -2893,6 +2840,7 @@
    "yt:T2sogF_YacI",
    "yt:T8IReVFl-lM",
    "yt:TD0VZSWmUoQ",
+   "yt:TNUPV_hMCo0",
    "yt:Tdpf7fKePpo",
    "yt:TqsT28sRag8",
    "yt:UFSDwEjU4k4",
@@ -2923,6 +2871,7 @@
    "yt:eBszYxzE2dk",
    "yt:eXeJNYojT3A",
    "yt:en0GuyhieQk",
+   "yt:eog15BLdmh4",
    "yt:ep4psgAFOqc",
    "yt:epWzsTTrEBQ",
    "yt:ez4UG_tOltM",
@@ -2950,15 +2899,18 @@
    "yt:nJMwXtD56mA",
    "yt:o4A03TVuadg",
    "yt:oPAe-qZZqlA",
+   "yt:oYTDHC3gqug",
    "yt:oiGL80JVD80",
    "yt:omihvjf0A2k",
    "yt:p2xvJAbF-i4",
    "yt:pjYntsza2FA",
    "yt:pswPMk4qqr4",
+   "yt:qLA1x2ytak8",
    "yt:qQ6M5neU2ew",
    "yt:qh4vLlit97I",
    "yt:rKV5JcALQoQ",
    "yt:reRtVTuXbNc",
+   "yt:sFh7FKzYMlQ",
    "yt:sUsfO3dm8m4",
    "yt:sljH_6ptzrI",
    "yt:sof3vW4mHTs",
@@ -2975,9 +2927,10 @@
    "yt:xOiPjXvj49Y",
    "yt:xjX3jESpZqs",
    "yt:z7cNbsr3b5s",
-   "yt:zTfpVoIT03s"
+   "yt:zTfpVoIT03s",
+   "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-11T08:10:08.396055+00:00"
+  "last_run": "2026-12-12T08:21:47.792019+00:00"
  },
- "generated": "2026-12-11T08:10:08.396055+00:00"
+ "generated": "2026-12-12T08:21:47.792019+00:00"
 }
