@@ -1529,63 +1529,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "items": [
-    {
-     "id": "yt:aFmu4rLgH8U",
-     "kind": "video",
-     "source": "AICodeKing",
-     "title": "Deze Opensource Repo bespaart feitelijk tot 98% GEBRUIK in Codex, Claude en meer!?",
-     "url": "https://www.youtube.com/watch?v=aFmu4rLgH8U",
-     "published": "2026-11-21T09:15:31+00:00",
-     "summary": "Sluit je aan bij dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video ga ik kijken naar pxpipe, een open-source lokale proxy die invoertokens van codeeragenten knipt door omvangrijke tekstcontext weer te geven in dichte pagina-afbeeldingen van 5x8 pixels. Ik zal uitleggen waarom…",
-     "image": "https://i.ytimg.com/vi/aFmu4rLgH8U/hqdefault.jpg",
-     "videoId": "aFmu4rLgH8U",
-     "titleOriginal": "This Opensource Repo Actually saves upto 98% USAGE across Codex,Claude & More!?",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:I0Fasi1-teQ",
-     "kind": "video",
-     "source": "Matthew Berman",
-     "title": "Anthropic waarschuwde ons voor AI. Toen werd het openbaar.",
-     "url": "https://www.youtube.com/watch?v=I0Fasi1-teQ",
-     "published": "2026-11-21T21:23:31+00:00",
-     "summary": "Probeer Grok Bot van SpaceXSI, de sponsor van deze video: https://tinyurl.com/yc4b4ymz Anthropic is nu een beursgenoteerd bedrijf. Ik kijk hoe de waarschuwingen over AI in verband staan met de richting van Wall Street, waarom de toegang tot Claude-abonnementen werd beperkt via tools als OpenClaw, en...",
-     "image": "https://i.ytimg.com/vi/I0Fasi1-teQ/hqdefault.jpg",
-     "videoId": "I0Fasi1-teQ",
-     "titleOriginal": "Anthropic Warned Us About AI. Then It Went Public.",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:xjX3jESpZqs",
-     "kind": "video",
-     "source": "Wes Roth",
-     "title": "Claude heeft net de Riemann-hypothese opgelost...",
-     "url": "https://www.youtube.com/watch?v=xjX3jESpZqs",
-     "published": "2026-11-21T02:24:48+00:00",
-     "summary": "Antropisch onderzoeker Levent Alpöge beweerde zojuist dat hij en Claude een bewijs hadden ontdekt voor de 167 jaar oude Riemann-hypothese, de 'Heilige Graal' van de wiskunde. GERELATEERDE VIDEO'S: Claude's 67,2% Riemann-gebonden (12 augustus 2026): https://www.youtube.com/watch?v=kKjmv2CuVUI OpenAI vs. Buckmaster…",
-     "image": "https://i.ytimg.com/vi/xjX3jESpZqs/hqdefault.jpg",
-     "videoId": "xjX3jESpZqs",
-     "titleOriginal": "Claude JUST solved the Riemann Hypothesis...",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:Xt_pAY0Mg4Q",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Wat de weddenschap van $900 miljard van Anthropic voor u betekent",
-     "url": "https://www.youtube.com/watch?v=Xt_pAY0Mg4Q",
-     "published": "2026-11-21T14:08:25+00:00",
-     "summary": "Hoe ik een AI-bureau opbouwde van 0 naar meer dan $1 miljoen per jaar: https://www.skool.com/ai-automation-society-plus/about?el=anthropic-ipo-explained&hcategory=youtube-videos&utm_campaign=plus-group Mijn GRATIS bronnen:…",
-     "image": "https://i.ytimg.com/vi/Xt_pAY0Mg4Q/hqdefault.jpg",
-     "videoId": "Xt_pAY0Mg4Q",
-     "titleOriginal": "What Anthropic's $900 Billion Bet Means for You",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2332,6 +2275,7 @@
    "hn:50847550",
    "hn:50855390",
    "hn:50859326",
+   "hn:50859956",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2930,7 +2874,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-12T08:21:47.792019+00:00"
+  "last_run": "2026-12-13T06:33:51.484173+00:00"
  },
- "generated": "2026-12-12T08:21:47.792019+00:00"
+ "generated": "2026-12-13T06:33:51.484173+00:00"
 }

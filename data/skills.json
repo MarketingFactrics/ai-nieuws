@@ -344,13 +344,13 @@
    "description": "Maak een bewerkbare video met pratende hoofden in de chat. Upload beeldmateriaal, directe fragmenten, ondertitels, herkadering en bewegende beelden en open vervolgens het AI Producer-voorbeeld om te verfijnen of te exporteren.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/ai-producer-by-opusclip",
-   "source": "https://github.com/opus-pro/ai-producer-plugin/tree/b83d207d79c5678a4b0330318852b9ec18bd3579/plugins/aip",
+   "source": "https://github.com/opus-pro/ai-producer-plugin/tree/0a5bfdf268597e836dde03b647ae80bf7f48237f/plugins/aip",
    "verified": true,
    "installs": 0,
    "maker": "OpusClip",
    "about": [],
-   "firstSeen": "2026-11-25",
-   "descriptionOriginal": "Create an editable talking-head video in chat. Upload footage, direct cuts, captions, reframing, and motion graphics, then open the AI Producer preview to refine or export."
+   "descriptionOriginal": "Create an editable talking-head video in chat. Upload footage, direct cuts, captions, reframing, and motion graphics, then open the AI Producer preview to refine or export.",
+   "firstSeen": "2026-11-25"
   },
   {
    "id": "marketplace:ai-video-enhancer-studio",
@@ -769,7 +769,7 @@
    "description": "Verken de AppTweak API-documentatie en voer API-verzoeken uit vanuit uw codeeragent.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/apptweak-api-apptweak",
-   "source": "https://github.com/apptweak/ai-plugins/tree/0793ad8a164c4e7d5054ceae0352d3468f09c49a/plugins/apptweak-api",
+   "source": "https://github.com/apptweak/ai-plugins/tree/724e57495ea377a79298d5bb62ec0289c70b9205/plugins/apptweak-api",
    "verified": true,
    "installs": 0,
    "maker": "AppTweak",
@@ -816,13 +816,13 @@
    "description": "Het financiële systeem van Arfiti binnen Claude: de Arfiti-connector, de handleiding voor de tools, de procedures die Arfiti's eigen agenten volgen, financiële rapporten, budgetten, kostentoewijzing, migratie vanuit een ander systeem en landenconfiguratie.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/arfiti",
-   "source": "https://github.com/arfiti-technologies/arfiti-plugins/tree/51a7a37829e3fc3e7bf21975a19e9a386deb8f1f/arfiti",
+   "source": "https://github.com/arfiti-technologies/arfiti-plugins/tree/9fd4a57384a7f6a2c5b305310cb820604b1face4/arfiti",
    "verified": true,
    "installs": 0,
    "maker": "Arfiti",
    "about": [],
-   "firstSeen": "2026-12-11",
-   "descriptionOriginal": "The Arfiti finance system inside Claude: the Arfiti connector, the operating guide to its tools, the procedures Arfiti's own agents follow, financial reports, budgets, cost allocation, migration from another system and country setup."
+   "descriptionOriginal": "The Arfiti finance system inside Claude: the Arfiti connector, the operating guide to its tools, the procedures Arfiti's own agents follow, financial reports, budgets, cost allocation, migration from another system and country setup.",
+   "firstSeen": "2026-12-11"
   },
   {
    "id": "marketplace:arfiti-estonia",
@@ -893,6 +893,21 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "New collection, first skill [pda-reframing](https://github.com/emory/ASD-AuDHD-PAI-Skills/blob/main/Skills/pda-reframing/SKILL.md) can reframe requests or decisions to defeat Persistent Demand Avoidance flavors of autism spectrum disorders, or people with ADHD that struggle to Start tasks and need…"
+  },
+  {
+   "id": "marketplace:asospy",
+   "name": "ASOSpy",
+   "origin": "marketplace",
+   "description": "App Store en Google Play marktinformatie voor Claude: vind apps, lees installaties en omzetschattingen, toplijsten, trefwoordonderzoek, gebruikersrecensies en advertentiegegevens via de ASOSpy MCP-server, met zes onderzoeksvaardigheden.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/asospy",
+   "source": "https://github.com/asospy/asospy-agent-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "ASOSpy LLC",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "App Store and Google Play market intelligence for Claude: find apps, read installs and revenue estimates, top charts, keyword research, user reviews and ad data through the ASOSpy MCP server, with six research skills."
   },
   {
    "id": "marketplace:astronomer-data-agents",
@@ -968,8 +983,8 @@
     "After connecting your Atlassian Cloud account, try prompts like \"Create Jira tasks from these meeting notes\", \"Generate a weekly status report for the Engineering project and publish to Confluence\", \"Search our Confluence for documentation about the authentication system\", or \"Convert this spec document into a backlog with an Epic and child tickets\".",
     "/capture-tasks-from-meeting-notes"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Connect to Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage sprints, and integrate your development workflow with Atlassian's collaboration tools."
+   "descriptionOriginal": "Connect to Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage sprints, and integrate your development workflow with Atlassian's collaboration tools.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:atlassian-twg-cli",
@@ -1254,7 +1269,7 @@
   },
   {
    "id": "marketplace:azure",
-   "name": "azure",
+   "name": "Azure",
    "origin": "marketplace",
    "description": "Transformeer Claude in een Azure-expert. Deze plug-in integreert de Azure MCP-server en gespecialiseerde Azure-skills om...",
    "category": "Ontwikkeling",
@@ -1411,6 +1426,21 @@
    "about": [],
    "descriptionOriginal": "Incidents, logs, metrics, errors and RUM",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:bigcommerce-sales-cro-automations-app",
+   "name": "BigCommerce Sales & CRO - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer een BigCommerce-winkel-URL om erachter te komen wat u omzet kost. Tien skills omvatten conversie-optimalisatie (CRO), productpagina's, drop-off bij het afrekenen, Multi-Storefront, winstgevendheid van coupons, gamified en exit-intent pop-ups, ingebedde aanmeldingsformulieren en e-mailmarketing. Plan welkomst-, verlaten winkelwagen- en win-back-automatiseringen, en meet incrementele bestellingen en winst. Resultaten kunnen Poptin’s eigen BigCommerce-app of gratis aanmelding aanbevelen, of betaalde abonnementen vermelden.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/bigcommerce-sales-cro-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/bigcommerce-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Audit a BigCommerce store URL to find what’s costing you sales. Ten skills cover conversion rate optimization (CRO), product pages, checkout drop-off, Multi-Storefront, coupon profitability, gamified and exit-intent popups, embedded signup forms, and email marketing. Plan welcome, abandoned cart, and win-back automations, and measure incremental orders and profit. Results may recommend Poptin’s own BigCommerce app or free signup, or mention paid plans."
   },
   {
    "id": "marketplace:bigdata-com",
@@ -2357,7 +2387,7 @@
    "description": "Vind en repareer kwetsbaarheden voordat aanvallers deze misbruiken. Een team van agenten brengt uw code in kaart, gaat op zoek naar exploiteerbare fouten en daagt elke vondst uit, zodat u uw tijd kunt besteden aan echte bugs. Laat patches analyseren door een panel van agenten en pas ze toe wanneer u maar wilt. Beoordeel de resultaten van andere scanners, bouw een bedreigingsmodel, bekijk pull-aanvragen met een GitHub-actie en bekijk uw gehoste Claude Security-bevindingen.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/claude-security",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/e599fbcef8b361848e833ec5e3f5de10f450dac7/plugins/claude-security",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/c976f697a0dd0ea98e9836908c6954f490674239/plugins/claude-security",
    "verified": true,
    "installs": 8580,
    "maker": "",
@@ -4706,7 +4736,7 @@
   },
   {
    "id": "marketplace:functionize-mcp",
-   "name": "functionize-mcp",
+   "name": "Functionize MCP",
    "origin": "marketplace",
    "description": "Verbindt Claude met de gehoste Functionize MCP-server en bundelt skills om deze goed aan te sturen: testauteurschap, sessiebeheer en workflows voor agentorkestratie.",
    "category": "Code review & testen",
@@ -4716,8 +4746,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Connects Claude to the hosted Functionize MCP server and bundles skills for driving it well: test authoring, session management, and agent-orchestration workflows."
+   "descriptionOriginal": "Connects Claude to the hosted Functionize MCP server and bundles skills for driving it well: test authoring, session management, and agent-orchestration workflows.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:fund-admin",
@@ -6562,6 +6592,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:marketing-brain-saas-ecommerce-sales",
+   "name": "Marketing Brain - SaaS, eCommerce & Sales",
+   "origin": "marketplace",
+   "description": "Marketingexpertise binnen handbereik. Krijg twee AI-gesimuleerde oprichtersperspectieven, geïnspireerd door het openbare werk van Tomer Aharon en Gal Dubinski. Ontdek SEO, contentstrategie, sociale media, groeihacks, positionering, leadgeneratie, e-mailautomatisering, e-commerce CRO, SaaS-onboarding, retentie, livechat en verkoopvoorstellen. Vertrek met één prioriteit, wat u moet overslaan en een test die u kunt meten. Uitgegeven door Poptin. De oprichters doen niet mee. Kan aangesloten tools voorstellen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/marketing-brain-saas-ecommerce-sales",
+   "source": "https://github.com/email-marketing-skills-hub/marketing-brain",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Marketing expertise at your fingertips. Get two AI-simulated founder perspectives inspired by the public work of Tomer Aharon and Gal Dubinski. Explore SEO, content strategy, social media, growth hacks, positioning, lead generation, email automation, ecommerce CRO, SaaS onboarding, retention, live chat, and sales proposals. Leave with one priority, what to skip, and a test you can measure. Published by Poptin. The founders don’t participate. May suggest affiliated tools."
+  },
+  {
    "id": "community:master-claude-for-legal",
    "name": "Master Claude for Legal",
    "origin": "community",
@@ -7987,8 +8032,8 @@
    "installs": 0,
    "maker": "Patsnap",
    "about": [],
-   "firstSeen": "2026-12-10",
-   "descriptionOriginal": "Patent search, analytics and IP intelligence in your AI assistant, for prior art, FTO, landscapes and more. Every finding traceable to its source."
+   "descriptionOriginal": "Patent search, analytics and IP intelligence in your AI assistant, for prior art, FTO, landscapes and more. Every finding traceable to its source.",
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "marketplace:paypal",
@@ -8042,7 +8087,7 @@
    "description": "Bekijk, annoteer en onderteken PDF's in een live interactieve viewer. Markeer contracten, vul formulieren in met visuele feedback, stempel goedkeuringen en plaats handtekeningen - download vervolgens de geannoteerde kopie.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/pdf-viewer",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/0f9465302d18cc503f46846404d270678dc2e971/pdf-viewer",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/pdf-viewer",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -9134,8 +9179,8 @@
    "installs": 0,
    "maker": "RailCore",
    "about": [],
-   "firstSeen": "2026-12-06",
-   "descriptionOriginal": "Live Indian Railways answers in Claude: train running status, station boards, trains between stations, seats, fares, coach position and PNR status, with saved trips and alerts. Connects to the RailCore server and adds skills for planning a journey, the travel day and tracking a trip."
+   "descriptionOriginal": "Live Indian Railways answers in Claude: train running status, station boards, trains between stations, seats, fares, coach position and PNR status, with saved trips and alerts. Connects to the RailCore server and adds skills for planning a journey, the travel day and tracking a trip.",
+   "firstSeen": "2026-12-06"
   },
   {
    "id": "marketplace:rails-query",
@@ -9378,8 +9423,8 @@
    "about": [
     "Agent skills for working with Resend to send and receive emails — email API integration, agent inbox, CLI, React Email components, and deliverability best practices. Includes the Resend MCP server."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Send and receive emails, build with React Email, follow deliverability best practices"
+   "descriptionOriginal": "Send and receive emails, build with React Email, follow deliverability best practices",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:revenuecat",
@@ -9544,7 +9589,7 @@
    "description": "Ruby-taalserver voor code-intelligentie en -analyse",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/ruby-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/c089d18a459b7dbe7f9bef0b72051eff412c5f80/plugins/ruby-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/c976f697a0dd0ea98e9836908c6954f490674239/plugins/ruby-lsp",
    "verified": true,
    "installs": 8903,
    "maker": "",
@@ -10094,6 +10139,21 @@
    ],
    "descriptionOriginal": "Install in",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:shopify-sales-cro-skills-automations-app",
+   "name": "Shopify Sales & CRO Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer een Shopify-winkel-URL om te zien waar klanten afhaken en wat ze eerst moeten oplossen. Tien skills omvatten Shopify Markets, conversie-optimalisatie (CRO), productpagina's, winkelwagen- en afrekentrechters, couponwinstgevendheid, gamified pop-ups en pop-ups met exit-intentie, aanmeldingsformulieren en e-mailmarketing. Stel verlaten-kar- en win-back-automatiseringen op en plan A/B-tests die de omzet en winst meten. Resultaten kunnen een gratis aanmelding voor de eigen service van Poptin aanbevelen of de betaalde abonnementen vermelden.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/shopify-sales-cro-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/shopify-ecommerce-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Audit a Shopify store URL to find where shoppers drop off and what to fix first. Ten skills cover Shopify Markets, conversion rate optimization (CRO), product pages, cart and checkout funnels, coupon profitability, gamified and exit-intent popups, signup forms, and email marketing. Draft abandoned-cart and win-back automations, and plan A/B tests that measure sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
   },
   {
    "id": "marketplace:sigma",
@@ -10663,8 +10723,8 @@
    "installs": 0,
    "maker": "Subbly",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Connect your AI assistant to Subbly, the ecommerce platform. Manage products, bundles, subscriptions, customers, orders, coupons and webhooks in your store, and build custom storefronts with the Subbly SDK and cart widget."
+   "descriptionOriginal": "Connect your AI assistant to Subbly, the ecommerce platform. Manage products, bundles, subscriptions, customers, orders, coupons and webhooks in your store, and build custom storefronts with the Subbly SDK and cart widget.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:subtext",
@@ -10867,13 +10927,13 @@
    "description": "Verbindt Claude Code met het Synthflow AI-stemagentplatform via de gehoste MCP-server, met skills voor het beoordelen van oproepen en het controleren van agentprompts, plus een connector voor het zoeken naar documenten.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/synthflow",
-   "source": "https://github.com/synthflowai/anthropicplugin/tree/205871ee83508502d2c982ee1bb7e65a2a29190b/plugins/synthflow",
+   "source": "https://github.com/synthflowai/anthropicplugin/tree/e2b375d91cac13dc740e8c965c2f84ced3320516/plugins/synthflow",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs-search connector."
+   "descriptionOriginal": "Connects Claude Code to the Synthflow AI voice-agent platform through its hosted MCP server, with skills for reviewing calls and auditing agent prompts, plus a docs-search connector.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:tableau",
@@ -11146,13 +11206,13 @@
    "description": "De complete webtoolkit voor uw agent. Zoek op internet en krijg antwoorden in milliseconden. Haal elke URL op en krijg schone prijsverlagingsinhoud terug. Stuur een browseragent om door sites te navigeren, formulieren in te vullen en gestructureerde gegevens te extraheren. Start een headless browser voor volledige programmatische controle wanneer u die nodig heeft.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/tinyfish",
-   "source": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/be2824f48c0bdd960c525a5da92be2a39725f7ba/claude",
+   "source": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/9cadd78e8fcd4bd052831395d108b20e7b0192ea/claude",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "The complete web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean markdown content back. Send a browser agent to navigate sites, fill forms, and extract structured data. Spin up a headless browser for full programmatic control when you need it."
+   "descriptionOriginal": "The complete web toolkit for your agent. Search the web and get answers in milliseconds. Fetch any URL and get clean markdown content back. Send a browser agent to navigate sites, fill forms, and extract structured data. Spin up a headless browser for full programmatic control when you need it.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:togetherai-skills",
@@ -11988,6 +12048,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:wix-stores-sales-cro-automations-app",
+   "name": "WiX Stores Sales & CRO - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer een Wix Store-URL om te zien wat uw winkelverkopen kost. Tien skills omvatten optimalisatie van het mobiele conversiepercentage (CRO), productpagina's, afrekenmomenten, couponwinstgevendheid, spin-to-win- en exit-intent-pop-ups, ingebedde aanmeldingsformulieren en e-mailmarketing. Ontwerp stromen voor verlaten winkelwagentjes en post-aankopen voor Wix Automations, meet de pop-up-impact en plan cross-sells voor Wix Bookings. Resultaten kunnen een gratis aanmelding voor de eigen service van Poptin aanbevelen of de betaalde abonnementen vermelden.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/wix-stores-sales-cro-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/wix-stores-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Audit a Wix Stores URL to find what’s costing your store sales. Ten skills cover mobile conversion rate optimization (CRO), product pages, checkout drop-off, coupon profitability, spin-to-win and exit-intent popups, embedded signup forms, and email marketing. Draft abandoned-cart and post-purchase flows for Wix Automations, measure popup lift, and plan Wix Bookings cross-sells. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
+  },
+  {
    "id": "marketplace:wix",
    "name": "Wix: AI website builder & custom domains",
    "origin": "marketplace",
@@ -12006,6 +12081,36 @@
    ],
    "descriptionOriginal": "Build your entire site and buy a domain right from the chat. Just ask Wix for the website you want, including all the functionality you need, and get a complete, business-ready site generated for you in minutes. You can also connect the perfect custom domain to your site and manage everything seamlessly in one place. If you like, you can edit your site with your AI agent or inside the Wix Harmony editor using tons more AI tools and smooth drag and drop. For developers: build and deploy Wix apps",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:woocommerce-sales-cro-automations-app",
+   "name": "WooCommerce Sales & CRO - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer een Woo (WooCommerce) winkel-URL om te zien waar klanten afhaken. Tien WordPress e-commercevaardigheden omvatten conversie-optimalisatie (CRO), productvariaties, couponwinstgevendheid en probleemoplossing voor verzending en betaling voor Checkout Blocks en klassiek afrekenen. Plan pop-ups, aanmeldingsformulieren, e-mailcampagnes en winkelwagenherstel en test vervolgens welke veranderingen meer omzet en winst opleveren. Resultaten kunnen een gratis aanmelding voor de eigen service van Poptin aanbevelen of de betaalde abonnementen vermelden.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/woocommerce-sales-cro-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/woocommerce-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
+  },
+  {
+   "id": "marketplace:wordpress-lead-generation-cro-automations-app",
+   "name": "WordPress Lead Generation & CRO - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer de URL van een WordPress-site om meer bezoeken om te zetten in gekwalificeerde leads, offerteaanvragen, demoboekingen en abonnees. Zes skills omvatten conversie-optimalisatie (CRO), Gutenberg- en Elementor-formulieren, blog-leadmagneten, pop-ups met exit-intentie, ontbrekende formuliermeldingen, follow-up van e-mail en UTM-attributie. Vergelijk de resultaten van gekwalificeerde leads per 1.000 bezoekers, niet alleen van klikken of aanmeldingen. Resultaten kunnen een gratis aanmelding voor de eigen service van Poptin aanbevelen of de betaalde abonnementen vermelden.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/wordpress-lead-generation-cro-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/wordpress-lead-generation-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-13",
+   "descriptionOriginal": "Audit a WordPress site URL to turn more visits into qualified leads, quote requests, demo bookings, and subscribers. Six skills cover conversion rate optimization (CRO), Gutenberg and Elementor forms, blog lead magnets, exit-intent popups, missing form notifications, email follow-up, and UTM attribution. Compare results on qualified leads per 1,000 visitors, not just clicks or signups. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
   },
   {
    "id": "marketplace:workday-developer-agent-for-claude",
@@ -12225,13 +12330,13 @@
    "description": "Beheer de kantoorkant van een thuisservicebedrijf met Jobber, Housecall Pro en ServiceTitan: beantwoord nieuwe leads, volg openstaande schattingen, sms afspraakherinneringen en ontvang meer Google-recensies. Werkt via Zapier met JobNimbus, ServiceM8, Workiz, CompanyCam en QuickBooks Online, plus leads van Yelp, Angi, Thumbtack, CallRail en Facebook Lead Ads. Gebouwd voor loodgieters-, HVAC-, dakdekkers-, elektriciteits-, schoonmaak- en landschapsbedrijven. Doe het eenmalig vanuit een chat of laat het draaien als een automatisering.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/zapier-for-home-services",
-   "source": "https://github.com/zapier/mcp/tree/ebc2accdfc2854f58fd3f1143bda8c1849ee0778/plugins/zapier-home-services",
+   "source": "https://github.com/zapier/mcp/tree/f45cd5cbe7ee14f7ead1746f8daa5e7fe9d383a6/plugins/zapier-home-services",
    "verified": true,
    "installs": 0,
    "maker": "Zapier",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Run the office side of a home service business with Jobber, Housecall Pro and ServiceTitan: answer new leads, chase open estimates, text appointment reminders and get more Google reviews. Works through Zapier with JobNimbus, ServiceM8, Workiz, CompanyCam and QuickBooks Online, plus leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads. Built for plumbing, HVAC, roofing, electrical, cleaning and landscaping companies. Do it once from a chat or keep it running as an automation."
+   "descriptionOriginal": "Run the office side of a home service business with Jobber, Housecall Pro and ServiceTitan: answer new leads, chase open estimates, text appointment reminders and get more Google reviews. Works through Zapier with JobNimbus, ServiceM8, Workiz, CompanyCam and QuickBooks Online, plus leads from Yelp, Angi, Thumbtack, CallRail and Facebook Lead Ads. Built for plumbing, HVAC, roofing, electrical, cleaning and landscaping companies. Do it once from a chat or keep it running as an automation.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:zapier-for-sales",
@@ -12427,12 +12532,13 @@
   "marketplace:wedding-song-maker",
   "marketplace:morningstar",
   "marketplace:citellm",
-  "marketplace:ai-operations-consultant"
+  "marketplace:ai-operations-consultant",
+  "marketplace:reco"
  ],
- "updated": "2026-12-12T08:22:13.828715+00:00",
+ "updated": "2026-12-13T06:34:06.936016+00:00",
  "tonight": {
-  "date": "2026-12-12",
-  "id": "marketplace:ai-operations-consultant",
+  "date": "2026-12-13",
+  "id": "marketplace:reco",
   "text": [],
   "textOriginal": []
  }
