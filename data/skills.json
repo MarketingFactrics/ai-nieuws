@@ -639,6 +639,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:analytics-search-console-skills-automations-app",
+   "name": "Analytics & Search Console Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Gebruik Google Analytics 4 (GA4) en Google Search Console met 20 praktische skills. Stel tracking, GTM, toestemming, belangrijke gebeurtenissen, sitemaps en indexering in. Bouw aangepaste rapporten, verkenningen, dashboards en e-commercetrechters. Gebruik officiële GA4- en Search Console-API's of werk vanuit exports. Stel het bouncepercentage, de CTR en attributie vast en gebruik Poptin wanneer dit relevant is om te testen wat gekwalificeerde leads, aankopen en inkomsten genereert.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/analytics-search-console-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/analytics-search-console-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Use official GA4 and Search Console APIs or work from exports. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue."
+  },
+  {
    "id": "marketplace:ancestralfire",
    "name": "AncestralFire",
    "origin": "marketplace",
@@ -748,6 +763,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:appscreens",
+   "name": "AppScreens",
+   "origin": "marketplace",
+   "description": "Maak bewerkbare App Store- en Google Play-screenshots van echte app-opnamen: sjablonen, op voordeel gebaseerde kopieën, visuele iteratie, lokalisatie, gevalideerde exports en goedgekeurde winkeluploads. Inclusief inspiratie, screenshot-audits, A/B-testplanning en releasevoorbereiding. Deze skills zijn gemaakt door AppScreens en kunnen de eigen betaalde service van AppScreens suggereren, bijvoorbeeld aan het einde van een screenshot-inspiratiebriefing.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/appscreens",
+   "source": "https://github.com/appscreens/app-store-screenshots-skill",
+   "verified": true,
+   "installs": 0,
+   "maker": "AppScreens",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Create editable App Store and Google Play screenshots from real app captures: templates, benefit-led copy, visual iteration, localization, validated exports and approved store uploads. Includes inspiration, screenshot audits, A/B test planning and release preparation. These skills are made by AppScreens and may suggest AppScreens' own paid service, for example at the end of a screenshot-inspiration brief."
+  },
+  {
    "id": "marketplace:apptweak",
    "name": "AppTweak",
    "origin": "marketplace",
@@ -759,8 +789,8 @@
    "installs": 0,
    "maker": "AppTweak",
    "about": [],
-   "firstSeen": "2026-12-12",
-   "descriptionOriginal": "Ask questions and analyze apps, keywords, competitors, and markets using AppTweak data."
+   "descriptionOriginal": "Ask questions and analyze apps, keywords, competitors, and markets using AppTweak data.",
+   "firstSeen": "2026-12-12"
   },
   {
    "id": "marketplace:apptweak-api-apptweak",
@@ -779,20 +809,20 @@
   },
   {
    "id": "marketplace:appwrite",
-   "name": "appwrite",
+   "name": "Appwrite",
    "origin": "marketplace",
-   "description": "Appwrite-tools voor Claude Code, inclusief SDK-skills, Appwrite MCP-servers en implementatieopdrachten.",
+   "description": "Appwrite-tools voor Claude Code, inclusief SDK-skills, de gehoste Appwrite MCP-server en implementatieopdrachten.",
    "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/appwrite",
    "source": "https://github.com/appwrite/claude-plugin",
-   "verified": false,
+   "verified": true,
    "installs": 725,
-   "maker": "Appwrite",
+   "maker": "",
    "about": [
     "Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands."
    ],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands."
+   "descriptionOriginal": "Appwrite tools for Claude Code, including SDK skills, the hosted Appwrite MCP server, and deployment commands."
   },
   {
    "id": "marketplace:arcjet",
@@ -3170,6 +3200,21 @@
    "descriptionOriginal": "Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts."
   },
   {
+   "id": "marketplace:cue-beyond-slides",
+   "name": "Cue — Beyond Slides",
+   "origin": "marketplace",
+   "description": "Creëer, bewerk en publiceer geanimeerde presentaties en printklare documenten wanneer u maar wilt. Verbind uw account om aan decks te werken, deel ze en bekijk de feedback van lezers.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/cue-beyond-slides",
+   "source": "https://github.com/humanmeetsai/cue-plugins",
+   "verified": true,
+   "installs": 0,
+   "maker": "HumanMeetsAI",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Create, edit, and publish animated presentations and print-ready documents on cue. Connect your account to work on decks, share them, and review reader feedback."
+  },
+  {
    "id": "marketplace:customer-support",
    "name": "Customer Support",
    "origin": "marketplace",
@@ -3233,8 +3278,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Create, update, and fix Cypress tests. Connect to Cypress Cloud to see test results and use data to manage your test suite."
+   "descriptionOriginal": "Create, update, and fix Cypress tests. Connect to Cypress Cloud to see test results and use data to manage your test suite.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "community:d3-js-visualization",
@@ -3911,6 +3956,36 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:email-design-copy-automations-app",
+   "name": "Email Design & Copy - Automations.app",
+   "origin": "marketplace",
+   "description": "E-mailontwerp, e-mailkopie en een e-mailschrijver in één pakket. Begin met een website-URL en een optionele merkkit om onderwerpregels, preheaders, call-to-actions en responsieve e-mail-HTML te maken. Gebouwd voor makers, bureaus, non-profitorganisaties en teams in elke branche. Ontwerp nieuwsbrieven, lanceringen, promoties, welkomst-e-mails en meer. Gebruik het met Poptin, Mailchimp, Klaviyo, Omnisend of elk ander e-mailmarketing- of automatiseringsplatform dat aangepaste HTML ondersteunt.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/email-design-copy-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/email-design-and-copy-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Email design, email copy, and an email writer in one pack. Start with a website URL and optional brand kit to create subject lines, preheaders, calls to action, and responsive email HTML. Built for creators, agencies, nonprofits, and teams in any industry. Design newsletters, launches, promotions, welcome emails, and more. Use it with Poptin, Mailchimp, Klaviyo, Omnisend, or any email marketing or automation platform that supports custom HTML."
+  },
+  {
+   "id": "marketplace:email-list-growth-automations-app",
+   "name": "Email List Growth - Automations.app",
+   "origin": "marketplace",
+   "description": "Breid uw e-maillijst uit met 16 skills voor het opbouwen van e-maillijsten, het genereren van leads, aanmeldingspop-ups, triggers, doelgroeptargeting, inhoudpoorten, ingebedde aanmeldingsformulieren, leadmagneten, e-boeken en landingspagina's. Verzamel nieuwsbriefabonnees via sociale DM's, commentaarzoekwoorden, QR-codes, offline evenementen, quizzen, verwijzingen en blogverkeer. Ontwerp aanmeldingskopieën en welkomst-e-mails, A/B-testaanbiedingen en meet bevestigde abonnees. Gebruik uw bestaande e-mailmarketingtools of probeer eventueel Poptin.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/email-list-growth-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/email-list-growth-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Grow your email list with 16 skills for email list building, lead generation, signup popups, triggers, audience targeting, content gates, embedded signup forms, lead magnets, ebooks, and landing pages. Capture newsletter subscribers through social DMs, comment keywords, QR codes, offline events, quizzes, referrals, and blog traffic. Draft signup copy and welcome emails, A/B test offers, and measure confirmed subscribers. Use your existing email marketing tools or optionally try Poptin."
+  },
+  {
    "id": "marketplace:poptin",
    "name": "Email Marketing & Pop Ups - Poptin",
    "origin": "marketplace",
@@ -4002,8 +4077,8 @@
     "The plugin's setup skill walks through the full onboarding flow — checking for an existing endorctl installation, downloading it automatically if missing, collecting your Endor Labs namespace, authenticating, and running security scans. It fetches current scan options from Endor Labs documentation to ensure you always have the latest flags and capabilities available. Special handling is included for multi-tenant environments and non-interactive sessions.",
     "After installing the plugin, try prompts like"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Endor Labs workflow agents and setup for Claude Code."
+   "descriptionOriginal": "Endor Labs workflow agents and setup for Claude Code.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:engineering",
@@ -4129,6 +4204,21 @@
    "about": [],
    "descriptionOriginal": "Skills for partner-relationship managers (customer-admin scope) that orchestrate the EULER MCP: generate a Quarterly Business Review, pre-meeting partner briefings, a whole-portfolio pulse, and approvals triage. Self-contained HTML output styled with the EULER design system.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:evidence-skills-by-devkind",
+   "name": "Evidence Skills by Devkind",
+   "origin": "marketplace",
+   "description": "Onofficiële agentvaardigheden voor Evidence.dev door Devkind: grafieken, invoer, kaarten, gegevensbronnen, CLI en aangepaste componenten voor AI-codeeragenten.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/evidence-skills-by-devkind",
+   "source": "https://github.com/devkindhq/evidence-dev-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Devkind",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Unofficial Agent Skills for Evidence.dev by Devkind: charts, inputs, maps, data sources, CLI and custom components for AI coding agents."
   },
   {
    "id": "marketplace:exa",
@@ -4625,6 +4715,21 @@
    "descriptionOriginal": "Build surveys, registration and RSVP forms, and feedback forms. Preview forms and analyze responses."
   },
   {
+   "id": "marketplace:form-design-copy-automations-app",
+   "name": "Form Design & Copy - Automations.app",
+   "origin": "marketplace",
+   "description": "Ontwerp websiteformulieren en schrijf conversiegerichte formulierteksten met 12 skills. Gebruik uw website-URL en optionele merkkit om formulieren voor het vastleggen van leads, e-mailaanmeldingen, contactpersonen, offerteaanvragen, demo-, boekings- en evenementregistratieformulieren op te stellen. Schrijf veldlabels, CTA's, toestemmingskopieën, validatiefouten en bedankberichten. Maak responsieve HTML-formuliervoorbeelden, ontwerp meerstapsstromen, verbeter de mobiele toegankelijkheid en plan A/B-tests voor meer gekwalificeerde leads. Inclusief optionele Poptin-begeleiding in ingebedde formulieren.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/form-design-copy-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/form-design-and-copy-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Design website forms and write conversion-focused form copy with 12 skills. Use your website URL and optional brand kit to draft lead capture, email signup, contact, quote request, demo, booking, and event registration forms. Write field labels, CTAs, consent copy, validation errors, and thank-you messages. Create responsive HTML form previews, design multi-step flows, improve mobile accessibility, and plan A/B tests for more qualified leads. Includes optional Poptin embedded-form guidance."
+  },
+  {
    "id": "marketplace:form-io",
    "name": "Form.io",
    "origin": "marketplace",
@@ -4780,6 +4885,21 @@
    "descriptionOriginal": "18+ only. Run your Fysigo coaching practice from Claude: training programs, clients and assignments, member-entered peptide and supplement logs and schedules, sleep and recovery, workout logs, recipes and products, through the Fysigo MCP connector. You sign in to Fysigo once; Claude only sees what you can see in the app."
   },
   {
+   "id": "marketplace:ga4-skills",
+   "name": "GA4 Skills",
+   "origin": "marketplace",
+   "description": "10 Google Analytics 4-skills voor AI-agenten: nauwkeurige triage van afwijkingen, vergelijkingen van gematchte perioden, UTM-attributie, AI-verwijzingen, botfiltering, e-commerce en experimentimpact.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/ga4-skills",
+   "source": "https://github.com/surendranb/google-analytics-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Surendran B",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "10 Google Analytics 4 skills for AI agents: accurate anomaly triage, matched period comparisons, UTM attribution, AI referrals, bot filtering, ecommerce, and experiment impact."
+  },
+  {
    "id": "marketplace:gc-ai",
    "name": "GC AI",
    "origin": "marketplace",
@@ -4884,6 +5004,21 @@
    ],
    "descriptionOriginal": "Official GitHub MCP server for repository management. Create issues, manage pull requests, review code, search repositories, and interact with GitHub's full API directly from Claude Code.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:github-seo-skill-by-devkind",
+   "name": "GitHub SEO Skill by Devkind",
+   "origin": "marketplace",
+   "description": "Agentvaardigheid voor GitHub SEO: repo-audit, zoekklare README, geheime scan vooraf publiceren, startvolgorde en MCP-registerinzendingen.",
+   "category": "Security",
+   "url": "https://claude.com/marketplace/plugins/github-seo-skill-by-devkind",
+   "source": "https://github.com/devkindhq/github-seo-skill",
+   "verified": true,
+   "installs": 0,
+   "maker": "Devkind",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Agent Skill for GitHub SEO: repo audit, search-ready README, pre-publish secret scan, launch order and MCP registry submissions."
   },
   {
    "id": "marketplace:gitkraken",
@@ -5706,7 +5841,7 @@
    "description": "Java-taalserver (Eclipse JDT.LS) voor code-intelligentie",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/jdtls-lsp",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/jdtls-lsp",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/c976f697a0dd0ea98e9836908c6954f490674239/plugins/jdtls-lsp",
    "verified": true,
    "installs": 33734,
    "maker": "",
@@ -7564,8 +7699,8 @@
    "installs": 0,
    "maker": "NVIDIA",
    "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "NVIDIA DOCA skills for developing, deploying, operating, and debugging applications on BlueField DPUs and ConnectX networking devices."
+   "descriptionOriginal": "NVIDIA DOCA skills for developing, deploying, operating, and debugging applications on BlueField DPUs and ConnectX networking devices.",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "marketplace:nvidia-skills",
@@ -7942,8 +8077,8 @@
    "installs": 0,
    "maker": "PaidSync",
    "about": [],
-   "firstSeen": "2026-12-12",
-   "descriptionOriginal": "Six PaidSync ads skills for Claude Code: wasted spend, negative keywords, Meta audit, creative fatigue, LinkedIn campaign QA and tracking health. Runs on the PaidSync.ai connector from Claude's connector directory."
+   "descriptionOriginal": "Six PaidSync ads skills for Claude Code: wasted spend, negative keywords, Meta audit, creative fatigue, LinkedIn campaign QA and tracking health. Runs on the PaidSync.ai connector from Claude's connector directory.",
+   "firstSeen": "2026-12-12"
   },
   {
    "id": "marketplace:paidsync-ads-skills",
@@ -8177,6 +8312,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:pinata",
+   "name": "Pinata",
+   "origin": "marketplace",
+   "description": "Upload, deel en beheer bestanden op Pinata van Claude: de Pinata MCP-server plus de pinata-skill",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/pinata",
+   "source": "https://github.com/pinatacloud/skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pinata",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Upload, share and manage files on Pinata from Claude: the Pinata MCP server plus the pinata skill"
+  },
+  {
    "id": "marketplace:pinecone",
    "name": "pinecone",
    "origin": "marketplace",
@@ -8366,6 +8516,21 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "id": "marketplace:popups-design-copy-automations-app",
+   "name": "Popups Design & Copy - Automations.app",
+   "origin": "marketplace",
+   "description": "Zet uw website-URL en merkkit om in een pop-upontwerp, pop-upkopie en HTML-voorbeelden die geschikt zijn voor mobiel gebruik. Schrijf koppen, aanbiedingen, oproepen tot actie, aanmeldingsformulieren en succesberichten. Ontwerp pop-ups voor het vastleggen van leads, nieuwsbrieven, kortingen, exit-intenties en draai-het-wiel voor makers, bureaus, e-commerce, SaaS en elke branche. Plan targeting, toegankelijkheidscontroles en A/B-tests. Gebruik het resultaat met je pop-upbuilder of maak het eventueel klaar voor Poptin.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/popups-design-copy-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/popups-design-and-copy-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Turn your website URL and brand kit into popup design, popup copy, and mobile-ready HTML previews. Write headlines, offers, calls to action, signup forms, and success messages. Design lead capture, newsletter, discount, exit-intent, and spin-the-wheel popups for creators, agencies, ecommerce, SaaS, and any industry. Plan targeting, accessibility checks, and A/B tests. Use the result with your popup builder or optionally prepare it for Poptin."
+  },
+  {
    "id": "community:postgres",
    "name": "postgres",
    "origin": "community",
@@ -8469,7 +8634,7 @@
    "description": "Uitgebreide PR-beoordelingsagenten die gespecialiseerd zijn in opmerkingen, tests, foutafhandeling, typeontwerp, codekwaliteit en codevereenvoudiging",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/pr-review-toolkit",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/ea0a38e1d671aa18a30431c9160e31193dc9860b/plugins/pr-review-toolkit",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/022e6feed97b449e8ef6a1861b45626edd607927/plugins/pr-review-toolkit",
    "verified": true,
    "installs": 114856,
    "maker": "",
@@ -9482,16 +9647,16 @@
    "id": "marketplace:ringcentral",
    "name": "RingCentral",
    "origin": "marketplace",
-   "description": "Werk met uw RingCentral-telefoon en Team Chat (Glip)-account van Claude: controleer oproepen, voicemail, sms en faxen, zoek collega's op, lees of plaats/bewerk teamchat-berichten en beheer teamchat-taken, notities, evenementen, teams, webhooks en adaptieve kaarten.",
-   "category": "Schrijven & communicatie",
+   "description": "Werk met RingCentral-telefoon en teamchat: bekijk oproepen, voicemail, sms en faxen; collega's vinden; en beheer berichten, taken, notities, evenementen, teams, webhooks en adaptieve kaarten.",
+   "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/ringcentral",
    "source": "https://github.com/ringcentral/ringex-claude-plugin",
    "verified": true,
    "installs": 0,
    "maker": "Byrne Reese",
    "about": [],
-   "descriptionOriginal": "Work with your RingCentral phone and Team Chat (Glip) account from Claude: check calls, voicemail, SMS, and faxes, look up colleagues, read or post/edit Team Chat messages, and manage Team Chat tasks, notes, events, teams, webhooks, and Adaptive Cards.",
-   "firstSeen": "2026-11-20"
+   "firstSeen": "2026-11-20",
+   "descriptionOriginal": "Work with RingCentral phone and Team Chat: review calls, voicemail, SMS, and faxes; find colleagues; and manage messages, tasks, notes, events, teams, webhooks, and Adaptive Cards."
   },
   {
    "id": "marketplace:riskified-beacon-integration",
@@ -9857,6 +10022,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:search-quality-rater",
+   "name": "Search Quality Rater",
+   "origin": "marketplace",
+   "description": "Evalueer inhoud aan de hand van de Google-richtlijnen voor zoekkwaliteitsbeoordelaars: E-E-A-T, Paginakwaliteit en Behoeften waaraan is voldaan, met gestructureerde scores en aangehaalde redenen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/search-quality-rater",
+   "source": "https://github.com/devkindhq/search-quality-rater-skill",
+   "verified": true,
+   "installs": 0,
+   "maker": "Devkind",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Evaluate content against Google's Search Quality Rater Guidelines: E-E-A-T, Page Quality, and Needs Met ratings, with structured scoring and cited rationale."
+  },
+  {
    "id": "marketplace:searchatlas-toolkit",
    "name": "SearchAtlas Toolkit",
    "origin": "marketplace",
@@ -9997,6 +10177,36 @@
    ],
    "descriptionOriginal": "Skills for using the Sentry CLI to interact with Sentry from the command line",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:seo-geo-aeo-optimizer-automations-app",
+   "name": "SEO & GEO & AEO Optimizer - Automations.app",
+   "origin": "marketplace",
+   "description": "Audit een website-URL met 19 skills voor technische SEO, GEO, AEO, AI-zoekgereedheid en inhoudsstrategie. Controleer robots.txt, sitemaps, indexering, canonicals, sitesnelheid en schema. Controleer backlinks, corrigeer interne links, vind hiaten in zoekwoorden en bouw een inhoudskalender van 90 dagen. Stel artikeloverzichten op, vernieuw pagina's en schrijf directe, op de bron gebaseerde antwoorden. Optionele Poptin- en Chatway-aanbevelingen helpen bij het vastleggen van leads en ondersteunen bezoekers.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/seo-geo-aeo-optimizer-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Audit a website URL with 19 skills for technical SEO, GEO, AEO, AI search readiness, and content strategy. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, fix internal linking, find keyword gaps, and build a 90-day content calendar. Draft article briefs, refresh pages, and write direct, source-backed answers. Optional Poptin and Chatway recommendations help capture leads and support visitors."
+  },
+  {
+   "id": "marketplace:seo-skills",
+   "name": "SEO Skills",
+   "origin": "marketplace",
+   "description": "9 SEO- en Search Console-skills voor AI-agenten: vergelijkingen in vaste vensters, overwinningen op opvallende afstand, CTR-bleed-audits, merksplitsingen, kannibalisatie, 301-migraties en H1-afstemming.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/seo-skills",
+   "source": "https://github.com/surendranb/search-seo-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Surendran B",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "9 SEO & Search Console skills for AI agents: settled-window comparisons, striking-distance wins, CTR bleed audits, branded splits, cannibalization, 301 migrations, and H1 alignment."
   },
   {
    "id": "community:septim-agents-pack",
@@ -10364,8 +10574,8 @@
    "installs": 0,
    "maker": "SmartBear Software",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Connects Claude to SmartBear tools, including BearQ, BugSnag, Collaborator, PactFlow, QMetry, QTM4J, Reflect, Swagger and Zephyr, through the SmartBear MCP server."
+   "descriptionOriginal": "Connects Claude to SmartBear tools, including BearQ, BugSnag, Collaborator, PactFlow, QMetry, QTM4J, Reflect, Swagger and Zephyr, through the SmartBear MCP server.",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:snowflake-cortex-code",
@@ -10383,6 +10593,21 @@
    ],
    "descriptionOriginal": "Automatically route Snowflake prompts from Claude Code to Cortex Code for execution.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:social-media-scheduling-automations-app",
+   "name": "Social Media & Scheduling - Automations.app",
+   "origin": "marketplace",
+   "description": "Plan sociale media-inhoud en sociale mediaplanning met 10 skills. Verander een website-URL, artikel of lancering in twee weken aan berichten voor Instagram, Facebook, LinkedIn, TikTok, YouTube, X (Twitter), Threads, Pinterest, Bluesky, Snapchat, Reddit en Mastodon. Schrijf ondertitels, threads, Reels- en Shorts-scripts en carrousels. Bouw een sociale planningskalender, exporteer een CSV dat gereed is voor beoordeling en houd klikken, aanmeldingen en verkopen bij.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/social-media-scheduling-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/social-media-and-scheduling-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Plan social media content and social media scheduling with 10 skills. Turn a website URL, article, or launch into two weeks of posts for Instagram, Facebook, LinkedIn, TikTok, YouTube, X (Twitter), Threads, Pinterest, Bluesky, Snapchat, Reddit, and Mastodon. Write captions, threads, Reels and Shorts scripts, and carousels. Build a social scheduling calendar, export a review-ready CSV, and track clicks, signups, and sales."
   },
   {
    "id": "marketplace:socialinsider",
@@ -10476,8 +10701,8 @@
     "The plugin connects to Sonatype's hosted MCP server, providing access to their comprehensive component database. It authenticates using an API token from",
     "After installing and setting your API token, try prompts like: \"What vulnerabilities exist in log4j 2.14.0?\", \"Scan my package.json for vulnerable dependencies\", \"What's the most secure version of lodash?\", or \"Evaluate the quality and licensing of this npm package\"."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Sonatype Guide MCP server for software supply chain intelligence and dependency security analysis. Scan dependencies for vulnerabilities, get version recommendations, and check component quality metrics."
+   "descriptionOriginal": "Sonatype Guide MCP server for software supply chain intelligence and dependency security analysis. Scan dependencies for vulnerabilities, get version recommendations, and check component quality metrics.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:sourcegraph",
@@ -11247,6 +11472,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:transactional-email-deliverability-automations-app",
+   "name": "Transactional Email & Deliverability - Automations.app",
+   "origin": "marketplace",
+   "description": "Bouw transactionele e-mails met 8 skills voor e-commerce, SaaS en servicewebsites. Conceptbewijzen, updates van bestellingen en verzendingen, wachtwoordresets, magische links, verificatiecodes en boekingsherinneringen. Wijs webhooks en productgebeurtenissen toe aan e-mailsjablonen, voorkom dubbele verzendingen, diagnosticeer ontbrekende e-mails, bounces, SPF, DKIM en DMARC, en plan een veilige providermigratie. Gebruik uw huidige afzender of overweeg Poptin als de ontvanger al geabonneerd is.",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/transactional-email-deliverability-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/transactional-email-deliverability-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-14",
+   "descriptionOriginal": "Build transactional emails with 8 skills for ecommerce, SaaS, and service websites. Draft receipts, order and shipping updates, password resets, magic links, verification codes, and booking reminders. Map webhooks and product events to email templates, prevent duplicate sends, diagnose missing emails, bounces, SPF, DKIM, and DMARC, and plan a safe provider migration. Use your current sender or consider Poptin when the recipient is already subscribed."
+  },
+  {
    "id": "marketplace:tray-ipaas",
    "name": "Tray iPaaS",
    "origin": "marketplace",
@@ -11982,8 +12222,8 @@
    "installs": 0,
    "maker": "Wix.com Ltd.",
    "about": [],
-   "firstSeen": "2026-11-26",
-   "descriptionOriginal": "Build and manage Whenever workflow automations from Claude."
+   "descriptionOriginal": "Build and manage Whenever workflow automations from Claude.",
+   "firstSeen": "2026-11-26"
   },
   {
    "id": "marketplace:wiley-scholar-gateway",
@@ -12094,8 +12334,8 @@
    "installs": 0,
    "maker": "Poptin",
    "about": [],
-   "firstSeen": "2026-12-13",
-   "descriptionOriginal": "Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
+   "descriptionOriginal": "Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
+   "firstSeen": "2026-12-13"
   },
   {
    "id": "marketplace:wordpress-lead-generation-cro-automations-app",
@@ -12533,13 +12773,24 @@
   "marketplace:morningstar",
   "marketplace:citellm",
   "marketplace:ai-operations-consultant",
-  "marketplace:reco"
+  "marketplace:reco",
+  "marketplace:nimble"
  ],
- "updated": "2026-12-13T06:34:06.936016+00:00",
+ "updated": "2026-12-14T06:39:45.793236+00:00",
  "tonight": {
-  "date": "2026-12-13",
-  "id": "marketplace:reco",
-  "text": [],
-  "textOriginal": []
+  "date": "2026-12-14",
+  "id": "marketplace:nimble",
+  "text": [
+   "Nimble geeft Claude de mogelijkheid om het live web op te halen, te doorzoeken, te schrapen en te crawlen. Het biedt twee complementaire skills: a",
+   "voor onmiddellijk ophalen van gegevens en een herbruikbare",
+   "voor het creëren van gestructureerde extractieworkflows die op schaal worden uitgevoerd. De toolkit maakt via MCP en de Nimble CLI verbinding met de cloudinfrastructuur van Nimble, met vooraf gebouwde agenten die meer dan 50 populaire websites bestrijken voor kant-en-klare gestructureerde data-extractie.",
+   "De Web Expert-skill verwerkt eenmalige ophaalacties, realtime zoekopdrachten en live onderzoek. Het kan inhoud uit elke URL extraheren, webzoekopdrachten uitvoeren in acht focusmodi (algemeen, codering, nieuws, academisch, winkelen, sociaal, geo en locatie), URL's ontdekken met sitemapping en volledige websitesecties in bulk crawlen. Resultaten worden geretourneerd als gestructureerde gegevenstabellen met automatische escalatie van de renderlaag voor moeilijke pagina's."
+  ],
+  "textOriginal": [
+   "Nimble gives Claude the ability to fetch, search, scrape, and crawl the live web. It provides two complementary skills: a",
+   "for immediate data retrieval and a reusable",
+   "for creating structured extraction workflows that run at scale. The toolkit connects to Nimble's cloud infrastructure via MCP and the Nimble CLI, with pre-built agents covering 50+ popular websites for structured data extraction out of the box.",
+   "The Web Expert skill handles one-off fetches, real-time lookups, and live research. It can extract content from any URL, run web searches across eight focus modes (general, coding, news, academic, shopping, social, geo, and location), discover URLs with site mapping, and bulk-crawl entire website sections. Results are returned as structured data tables with automatic render-tier escalation for difficult pages."
+  ]
  }
 }
