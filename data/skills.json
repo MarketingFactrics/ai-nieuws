@@ -48,6 +48,36 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:intuit-quickbooks",
+   "name": "[Retiring] Intuit QuickBooks",
+   "origin": "marketplace",
+   "description": "Deze connector gaat met pensioen. Het verlaat de directory op 22 december 2026 en stopt met werken in januari 2027. Als u QuickBooks in Claude wilt blijven gebruiken, sluit u Intuit QuickBooks aan, of Intuit Accountant Suite [Beta] als u een accountant bent. Verplaats vervolgens uw automatiseringen en skills en koppel deze connector los. Tot het einde van de looptijd kunt u nog steeds facturen, schattingen en betalingslinks verzenden en rapporten, rekeningen, klanten-, loon- en leninggegevens opvragen.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/intuit-quickbooks",
+   "source": "https://github.com/intuit/quickbooks-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "This connector is retiring. It leaves the directory on Dec 22, 2026 and stops working in January 2027. To keep using QuickBooks in Claude, connect Intuit QuickBooks, or Intuit Accountant Suite [Beta] if you're an accountant. Then move your automations and skills over and disconnect this connector. Until it retires, you can still send invoices, estimates and payment links, and get reports, bills, customers, payroll and loan details."
+  },
+  {
+   "id": "marketplace:a1-lane",
+   "name": "A1 Lane",
+   "origin": "marketplace",
+   "description": "Ontwerp, plan en publiceer sociale berichten en video's, met een ontvangstbewijs voor elke bestemming. Bundelt de gehoste A1 Lane MCP-server met workflowvaardigheden en slash-opdrachten. Werkt vandaag met YouTube, X, Pinterest, Threads, Bluesky, Mastodon, Discord en Telegram, plus professionele Instagram-accounts, Facebook-pagina's die u beheert en persoonlijke LinkedIn-profielen (beperkt). TikTok wordt beoordeeld. Verbindt ook DEV (niet-officieel), Slack (beperkt), Tumblr en Pixelfed (beperkt) voor posten vanuit AI",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/a1-lane",
+   "source": "https://github.com/a1lane/a1lane-mcp",
+   "verified": true,
+   "installs": 0,
+   "maker": "A1Lane LLC",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Draft, schedule and publish social posts and videos, with a delivery receipt for every destination. Bundles the hosted A1 Lane MCP server with workflow skills and slash commands. Works today with YouTube, X, Pinterest, Threads, Bluesky, Mastodon, Discord and Telegram, plus Instagram professional accounts, Facebook Pages you manage and LinkedIn personal profiles (limited). TikTok is in review. Also connects DEV (unofficial), Slack (limited), Tumblr and Pixelfed (limited) for posting from AI"
+  },
+  {
    "id": "official:academy-guide",
    "name": "academy-guide",
    "origin": "official",
@@ -77,6 +107,21 @@
    "about": [],
    "descriptionOriginal": "Marketing automation, CRM, and email marketing powered by ActiveCampaign. Manage contacts, campaigns, automations, deals, and get AI-powered marketing insights — all from Claude.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:ad-library-by-markifact",
+   "name": "Ad Library by Markifact",
+   "origin": "marketplace",
+   "description": "Doorzoek de Meta-advertentiebibliotheek en andere advertentiebibliotheken in Claude. De Advertentiebibliotheek MCP van Markifact vindt advertenties van concurrenten op Facebook, Instagram, Google, TikTok en LinkedIn, haalt hun teksten, advertenties en datums op en vergelijkt hun berichten en aanbiedingen. Geen advertentieaccountverbinding nodig.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/ad-library-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fa0bd6f2760adcb90d323470096e35076f9522ec/plugins/claude/ad-library",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Search the Meta Ad Library and other ad libraries in Claude. Markifact's Ad Library MCP finds competitors' ads on Facebook, Instagram, Google, TikTok and LinkedIn, pulls their copy, creatives and dates, and compares their messaging and offers. No ad account connection needed."
   },
   {
    "id": "marketplace:adisinsight",
@@ -129,6 +174,36 @@
    ],
    "descriptionOriginal": "Brings together Adobe Creative Cloud tools for images, vectors, design, and video. Edit multiple assets at once, adapt for different platforms, and complete multi-step creative workflows for polished results.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:ads-by-markifact",
+   "name": "Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads en 50+ platforms in Claude. Eén advertentie-MCP in plaats van een afzonderlijke Google Ads MCP, Meta Ads MCP en TikTok Ads MCP: Markifact bouwt campagnes en advertenties, beheert budgetten, biedingen, trefwoorden en doelgroepen, en voert PPC- en betaalde sociale rapporten en audits uit voor al deze campagnes. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and 50+ platforms in Claude. One ads MCP in place of a separate Google Ads MCP, Meta Ads MCP and TikTok Ads MCP: Markifact builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs PPC and paid social reports and audits across all of them. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:ads-creation-copy-automations-app",
+   "name": "Ads Creation & Copy - Automations.app",
+   "origin": "marketplace",
+   "description": "Maak betaalde advertenties en schrijf advertentieteksten vanaf een website-URL, aanbieding of merkkit met twaalf skills voor het maken van advertenties. Ontwerp meta-advertenties voor Facebook en Instagram, responsieve zoekadvertenties voor Google Ads, TikTok-advertenties, LinkedIn-advertenties en YouTube-advertenties. Schrijf koppen, hooks en CTA’s; ontwerp statische en carrouseladvertentieconcepten; en script UGC-videoadvertenties. Stel retargetingteksten op, plan creatieve A/B-tests en controleer de overeenkomsten tussen berichten op de bestemmingspagina en het bijhouden van conversies. Optionele Poptin-leadregistratie. Geen advertentieaccount vereist.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/ads-creation-copy-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/ads-creation-and-copy-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create paid ads and write ad copy from a website URL, offer, or brand kit with 12 ad creation skills. Draft Meta Ads for Facebook and Instagram, Google Ads responsive search ads, TikTok Ads, LinkedIn Ads, and YouTube Ads. Write headlines, hooks, and CTAs; design static and carousel ad concepts; and script UGC video ads. Draft retargeting copy, plan creative A/B tests, and audit landing-page message match and conversion tracking. Optional Poptin lead capture. No ad account required."
   },
   {
    "id": "marketplace:adspirer-ads-agent",
@@ -353,6 +428,21 @@
    "firstSeen": "2026-11-25"
   },
   {
+   "id": "marketplace:ai-search-visibility-by-markifact",
+   "name": "AI Search Visibility by Markifact",
+   "origin": "marketplace",
+   "description": "Meet en verbeter de zichtbaarheid van AI-zoekopdrachten in Claude. Markifact's AI Search Visibility MCP controleert hoe ChatGPT, Gemini, Perplexity, Claude en Google AI Mode antwoorden over uw merk, houdt AI-citaties en AI-crawlers bij met Microsoft Clarity, en rapporteert AI-overzichten en AI Mode-klikken vanuit Search Console.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/ai-search-visibility-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fa0bd6f2760adcb90d323470096e35076f9522ec/plugins/claude/ai-search-visibility",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Measure and improve AI search visibility in Claude. Markifact's AI Search Visibility MCP checks how ChatGPT, Gemini, Perplexity, Claude and Google AI Mode answer about your brand, tracks AI citations and AI crawlers with Microsoft Clarity, and reports AI Overviews and AI Mode clicks from Search Console."
+  },
+  {
    "id": "marketplace:ai-video-enhancer-studio",
    "name": "AI Video Enhancer Studio",
    "origin": "marketplace",
@@ -568,6 +658,21 @@
    "about": [],
    "descriptionOriginal": "Build applications including travel-related capabilities on live Amadeus data with Amadeus Travel Builder APIs. Expose flight search, tour and activity recommendations, real-time pricing and booking links, airport and city lookup, and other travel capabilities with no API docs to read first.",
    "firstSeen": "2026-11-10"
+  },
+  {
+   "id": "marketplace:amazon-ads-by-markifact",
+   "name": "Amazon Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Amazon Ads in Claude. Markifact's Amazon Ads MCP bouwt Sponsored Products-, Brands- en Display-campagnes, beheert budgetten, biedingen, trefwoorden en doelen, en voert ACoS- en zoektermrapporten uit. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/amazon-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/amazon-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Amazon Ads in Claude. Markifact's Amazon Ads MCP builds Sponsored Products, Brands and Display campaigns, manages budgets, bids, keywords and targets, and runs ACoS and search term reports. Every change waits for your approval."
   },
   {
    "id": "marketplace:amazon-location-service",
@@ -1028,8 +1133,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Your code lives in your repo. The reasons behind it live in Jira work items, Confluence specs, PRs, Loom videos and Slack threads. Teamwork Graph CLI (twg) gives Claude Code one command-line interface to that context. Claude runs twg commands, gets structured JSON back, and pulls in only what the task needs. Commands use your Atlassian sign-in, so Claude can only access what you have permission to see. Run /twg-setup to get started. How it works: 1. Install the plugin. 2. Run /twg-setup to"
+   "descriptionOriginal": "Your code lives in your repo. The reasons behind it live in Jira work items, Confluence specs, PRs, Loom videos and Slack threads. Teamwork Graph CLI (twg) gives Claude Code one command-line interface to that context. Claude runs twg commands, gets structured JSON back, and pulls in only what the task needs. Commands use your Atlassian sign-in, so Claude can only access what you have permission to see. Run /twg-setup to get started. How it works: 1. Install the plugin. 2. Run /twg-setup to",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:atomic-agents",
@@ -1428,6 +1533,21 @@
    "descriptionOriginal": "The new Beautiful.ai plugin builds and edits presentations with you, in the chat. Describe what you need and get a designed deck in your workspace, on your Brand Kit. Then keep going on that deck or any you already have: rewrite, add or redesign slides, add images, restructure. It checks how each slide renders and fixes what looks wrong. Export to PDF or PowerPoint, share, or open it in the editor. Disconnect the old Beautiful.ai connector to avoid duplicate tools."
   },
   {
+   "id": "marketplace:beckett",
+   "name": "Beckett",
+   "origin": "marketplace",
+   "description": "Notities die zichzelf ordenen, plus uw taken en herinneringen, agenda, boodschappenlijstjes, recepten en maaltijdplannen, volglijsten, verjaardagen en gewoonten. Claude kan alles vinden en bijwerken. Om te beginnen selecteert u Verbinden op het tabblad Connectors van de plug-in en logt u in of maakt u een account aan.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/beckett",
+   "source": "https://github.com/yourbeckett/beckett-for-claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "beckett",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Notes that organize themselves, plus your tasks and reminders, calendar, grocery lists, recipes and meal plans, watchlists, birthdays, and habits. Claude can find and update any of it. To start, select Connect on the plugin's Connectors tab and sign in or create an account."
+  },
+  {
    "id": "marketplace:beehiiv",
    "name": "Beehiiv",
    "origin": "marketplace",
@@ -1706,6 +1826,21 @@
    "raw": "https://raw.githubusercontent.com/obra/superpowers/main/skills/brainstorming/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Transform rough ideas into fully-formed designs through structured questioning and alternative exploration."
+  },
+  {
+   "id": "marketplace:branchline",
+   "name": "Branchline",
+   "origin": "marketplace",
+   "description": "Een live Git-geschiedenispaneel naast de chat: branches, tags, HEAD, en hoe elke branch zich verhoudt tot main",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/branchline",
+   "source": "https://github.com/dvalfrid/git-branchline",
+   "verified": true,
+   "installs": 0,
+   "maker": "Code By AB",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "A live Git history pane beside the chat: branches, tags, HEAD, and how each branch stands against main"
   },
   {
    "id": "community:brand-build-skills",
@@ -2372,7 +2507,7 @@
    "description": "De productieplug-in. Skills voor het werk waar een fabriek feitelijk mee bezig is: het samenvoegen van de exporten en systemen in één dataset, het citeren van op bestelling gemaakte opdrachten op basis van tekeningen, het schrijven van non-conformiteiten en 8D's, het diagnosticeren van storingen en het rapporteren van de ochtendcijfers. Werkt met Microsoft 365, Oracle NetSuite, Infor M3 en Autodesk Fusion zodra ze zijn verbonden, verbindt al het andere via een aangepaste connector en draait op geplande bestandsexports wanneer een systeem helemaal geen connector heeft. Installeer het en vraag het vervolgens aan Claude",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/claude-for-manufacturing",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/48f690aaa6388514b36f28fd241e12d7b13f33c9/plugins/claude-for-manufacturing",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/13c93bde72a6e3b1d001eab1bec73f9177f4fe1c/plugins/claude-for-manufacturing",
    "verified": true,
    "installs": 0,
    "maker": "Anthropic",
@@ -3704,6 +3839,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:display-video-360-by-markifact",
+   "name": "Display & Video 360 by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over DV360 in Claude. Markifact's Display & Video 360 MCP bouwt campagnes, invoegopdrachten en regelitems, beheert budgetten, tempo, targeting, kanalen en zoekwoordenlijsten, en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/display-video-360-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/dv360",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on DV360 in Claude. Markifact's Display & Video 360 MCP builds campaigns, insertion orders and line items, manages budgets, pacing, targeting, channels and keyword lists, and pulls reports. Every change waits for your approval."
+  },
+  {
    "id": "official:doc-coauthoring",
    "name": "doc-coauthoring",
    "origin": "official",
@@ -3818,8 +3968,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-11-11",
-   "descriptionOriginal": "[Beta] The single plugin for all DoubleVerify agentic capabilities, connecting you to DV campaign performance data, insights, recommendations and workflows."
+   "descriptionOriginal": "[Beta] The single plugin for all DoubleVerify agentic capabilities, connecting you to DV campaign performance data, insights, recommendations and workflows.",
+   "firstSeen": "2026-11-11"
   },
   {
    "id": "marketplace:dropbox",
@@ -3912,13 +4062,13 @@
    "description": "Eksplane voor AWS: skills om het hele platform uit te proberen zonder een AWS-account en erop te oefenen, het in te stellen, omgevingen toe te voegen, applicaties aan boord te nemen, plannen te implementeren en te beoordelen, met de alleen-lezen Eksplane MCP-server voor proefbegeleiding, wat is bewezen, documenten, voorbeeldconfiguratie, configuratiecontroles en planbeoordeling.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/eksplane",
-   "source": "https://github.com/khalidsaidi/eksplane/tree/b1f4cd763a16ee4ebf0f5f87b19aaa55f039beb5/plugins/eksplane",
+   "source": "https://github.com/khalidsaidi/eksplane/tree/b8442a97d5003b0b44941f0df1b2e5e0ad1986a0/plugins/eksplane",
    "verified": true,
    "installs": 0,
    "maker": "Eksplane",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Eksplane for AWS: skills to try the whole platform without an AWS account and practise on it, set it up, add environments, onboard applications, deploy and review plans, with the read-only Eksplane MCP server for trial guidance, what is proven, docs, example config, config checks and plan review."
+   "descriptionOriginal": "Eksplane for AWS: skills to try the whole platform without an AWS account and practise on it, set it up, add environments, onboard applications, deploy and review plans, with the read-only Eksplane MCP server for trial guidance, what is proven, docs, example config, config checks and plan review.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:elastic",
@@ -3954,6 +4104,21 @@
    ],
    "descriptionOriginal": "ElixirLS for Claude Code — code intelligence and diagnostics for .ex, .exs, .heex files.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:email-campaigns-automations-app",
+   "name": "Email Campaigns - Automations.app",
+   "origin": "marketplace",
+   "description": "14 praktische AI-agentvaardigheden voor het opzetten van e-mailcampagnes en het beheren van e-mailcampagnes in Poptin. Maak verbinding met OAuth, stel nieuwsbrieven en promoties op, gebruik opgeslagen sjablonen of importeer aangepaste HTML, bekijk een voorbeeld van in aanmerking komende abonnees, bouw herbruikbare segmenten en beheer contacteigenschappen. Controleer de gereedheid van de afzender, personaliseer veilig, stuur een test, plan met expliciete goedkeuring, vergelijk campagneanalyses, ontwerp A/B-tests en gebruik de gedocumenteerde REST API. Alleen instructie; sluit Poptin afzonderlijk aan voor",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/email-campaigns-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/email-campaigns-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Poptin",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for"
   },
   {
    "id": "marketplace:email-design-copy-automations-app",
@@ -4044,6 +4209,21 @@
    "about": [],
    "descriptionOriginal": "Reviews hires and terminations for jurisdiction-specific risk flags, classifies workers against the controlling state test, tracks leave deadlines before they're missed, runs internal investigations, and drafts policies with state supplements where the law differs.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:endform",
+   "name": "Endform",
+   "origin": "marketplace",
+   "description": "Endform voert uw bestaande Playwright-suite parallel uit, tot 10x sneller, en helpt u deze gezond te houden terwijl deze groeit. Met deze plug-in kan uw agent uw tests uitvoeren op Endform en falende, slechte en langzame tests vinden, deze vervolgens repareren of in quarantaine plaatsen of gebruikersstromen verifiëren in een externe browser.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/endform",
+   "source": "https://github.com/endformdev/skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Endform",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Endform runs your existing Playwright suite in parallel, up to 10x faster, and helps you keep it healthy as it grows. This plugin lets your agent run your tests on Endform and find failing, flaky, and slow tests, then fix or quarantine them or verify user flows in a remote browser."
   },
   {
    "id": "marketplace:endgame",
@@ -4236,6 +4416,21 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Exa web search, content fetching, and multi-step research via MCP tools and skills."
+  },
+  {
+   "id": "marketplace:exotool",
+   "name": "Exotool",
+   "origin": "marketplace",
+   "description": "Bouw veilige, full-stack PWA's (Progressive Web Apps) door ze te beschrijven. Sluit om te beginnen de Exotool-connector aan die bij deze plug-in wordt geleverd en log in; Als u geen Exotool-account heeft, kunt u zich hiervoor aanmelden op de inlogpagina. Claude ontwerpt de schermen, de logica en de opgeslagen gegevens in uw Exotool-account, Exotool compileert ze in de apparaat-side code en de server-side code, en bij elke opslag wordt een live preview bijgewerkt. Bij abonnementen die implementatie omvatten, kan de volledige code worden geïmplementeerd in een",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/exotool",
+   "source": "https://github.com/exotool-llc/exotool-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Exotool, LLC",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Build secure, full-stack PWAs (Progressive Web Apps) by describing them. To start, connect the Exotool connector that comes with this plugin and sign in; if you have no Exotool account, you can sign up for one on the sign-in page. Claude designs the screens, the logic and the stored data in your Exotool account, Exotool compiles them into the device side code and the server side code, and every save updates a live preview. On plans that include deployment, the complete code can be deployed to a"
   },
   {
    "id": "marketplace:scrimba-explain",
@@ -4683,6 +4878,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:flybest-hotels-ai-travel-booking",
+   "name": "FlyBest Hotels — AI Travel Booking",
+   "origin": "marketplace",
+   "description": "Live zoek- en boekingstools voor hotels met Skills voor het vergelijken van tarieven, kamers, adviseurvoordelen en annuleringsvoorwaarden, en doorgaan via een beveiligde betalingspagina. Alleen hotels, gratis te gebruiken.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/flybest-hotels-ai-travel-booking",
+   "source": "https://github.com/flybestorg-cyber/flybest-connector",
+   "verified": true,
+   "installs": 0,
+   "maker": "FlyBest",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Live hotel search and booking tools with Skills for comparing rates, rooms, advisor benefits and cancellation terms, and continuing through a secure payment page. Hotels only, free to use."
+  },
+  {
    "id": "marketplace:followrabbit",
    "name": "Followrabbit",
    "origin": "marketplace",
@@ -4711,8 +4921,8 @@
    "installs": 0,
    "maker": "Jotform Inc.",
    "about": [],
-   "firstSeen": "2026-12-01",
-   "descriptionOriginal": "Build surveys, registration and RSVP forms, and feedback forms. Preview forms and analyze responses."
+   "descriptionOriginal": "Build surveys, registration and RSVP forms, and feedback forms. Preview forms and analyze responses.",
+   "firstSeen": "2026-12-01"
   },
   {
    "id": "marketplace:form-design-copy-automations-app",
@@ -4881,8 +5091,8 @@
    "installs": 0,
    "maker": "Fysigo",
    "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "18+ only. Run your Fysigo coaching practice from Claude: training programs, clients and assignments, member-entered peptide and supplement logs and schedules, sleep and recovery, workout logs, recipes and products, through the Fysigo MCP connector. You sign in to Fysigo once; Claude only sees what you can see in the app."
+   "descriptionOriginal": "18+ only. Run your Fysigo coaching practice from Claude: training programs, clients and assignments, member-entered peptide and supplement logs and schedules, sleep and recovery, workout logs, recipes and products, through the Fysigo MCP connector. You sign in to Fysigo once; Claude only sees what you can see in the app.",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "marketplace:ga4-skills",
@@ -5081,7 +5291,7 @@
    "description": "Gebruik Glean om de kennis van uw bedrijf te doorzoeken, chat met Glean Assistant en ontdek en gebruik de skills en verbonden tools die voor uw organisatie beschikbaar zijn.",
    "category": "Productiviteit",
    "url": "https://claude.com/marketplace/plugins/glean",
-   "source": "https://github.com/gleanwork/claude-plugins/tree/dc3809bd97277e70c74e560209596df5f6ba3938/plugins/glean",
+   "source": "https://github.com/gleanwork/claude-plugins/tree/2b1d44308b604ed847c84aa8b9414531d3b40f3c/plugins/glean",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -5103,6 +5313,21 @@
    "about": [],
    "descriptionOriginal": "Search the public Glean developer documentation — APIs, SDKs, MCP, and integration guides for building with Glean.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:gleap",
+   "name": "Gleap",
+   "origin": "marketplace",
+   "description": "Werk aan uw Gleap-ondersteuningswachtrij van Claude: sorteer de inbox en stel gefundeerde antwoorden op tickets op, die pas worden verzonden nadat u ze hebt goedgekeurd.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/gleap",
+   "source": "https://github.com/gleapsdk/gleap-claude-plugin/tree/112d15a0f63f5cf6c8bfd7a873915c8a41226055/plugins/directory",
+   "verified": true,
+   "installs": 0,
+   "maker": "Gleap",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Work your Gleap support queue from Claude: triage the inbox and draft grounded replies to tickets, sent only after you approve them."
   },
   {
    "id": "marketplace:gopls-lsp",
@@ -5142,6 +5367,96 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "GoodMem: AI memory infrastructure. Python SDK and MCP tools manage embedders, spaces, memories via natural language."
+  },
+  {
+   "id": "marketplace:google-ads-by-markifact",
+   "name": "Google Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Google Ads in Claude. Markifact's Google Ads MCP bouwt Search- en Performance Max-campagnes en responsieve zoekadvertenties, beheert budgetten, biedingen, zoekwoorden en negatieven, en voert rapporten en audits uit. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/google-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/google-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Google Ads in Claude. Markifact's Google Ads MCP builds Search and Performance Max campaigns and responsive search ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-analytics-by-markifact",
+   "name": "Google Analytics by Markifact",
+   "origin": "marketplace",
+   "description": "Rapporteer en configureer Google Analytics in Claude. De Google Analytics MCP van Markifact verzamelt GA4-verkeer, conversies, trechter- en realtimerapporten, controleert de tracking en beheert belangrijke gebeurtenissen, aangepaste dimensies, doelgroepen en property-instellingen. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/google-analytics-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/google-analytics",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Report on and configure Google Analytics in Claude. Markifact's Google Analytics MCP pulls GA4 traffic, conversion, funnel and real-time reports, audits tracking, and manages key events, custom dimensions, audiences and property settings. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-business-profile-by-markifact",
+   "name": "Google Business Profile by Markifact",
+   "origin": "marketplace",
+   "description": "Beheer recensies, berichten en profielen in Claude. Markifact's Google Bedrijfsprofiel MCP reageert op recensies, publiceert berichten en foto's, werkt openingstijden en bedrijfsgegevens bij en rapporteert over oproepen, routebeschrijvingen en weergaven per locatie. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/google-business-profile-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/google-business-profile",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Manage reviews, posts and profiles in Claude. Markifact's Google Business Profile MCP replies to reviews, publishes posts and photos, updates hours and business details, and reports on calls, directions and views per location. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-merchant-center-by-markifact",
+   "name": "Google Merchant Center by Markifact",
+   "origin": "marketplace",
+   "description": "Merchant Center in Claude repareren, beheren en rapporteren. Markifact's Google Merchant Center MCP vindt afgekeurde producten, werkt producten, promoties en verzending bij, en rapporteert over productprestaties, prijsbenchmarks en bestsellers. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/google-merchant-center-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/google-merchant-center",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Fix, manage and report on Merchant Center in Claude. Markifact's Google Merchant Center MCP finds disapproved products, updates products, promotions and shipping, and reports on product performance, price benchmarks and best sellers. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-search-console-by-markifact",
+   "name": "Google Search Console by Markifact",
+   "origin": "marketplace",
+   "description": "Houd ranglijsten, klikken en indexering bij in Claude. De Google Search Console MCP van Markifact haalt zoekopdrachten, pagina's, klikken en posities op, inclusief AI-overzichten en AI-modusresultaten, inspecteert URL's op indexeringsproblemen en beheert sitemaps. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/google-search-console-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/google-search-console",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for indexing issues and manages sitemaps. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-tag-manager-by-markifact",
+   "name": "Google Tag Manager by Markifact",
+   "origin": "marketplace",
+   "description": "Audit, bouw en publiceer Google Tag Manager in Claude. Markifact's Google Tag Manager MCP beoordeelt containers, maakt en updatet tags, triggers en variabelen, geeft voorbeelden van werkruimten en publiceert versies voor web- en servercontainers. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/google-tag-manager-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/google-tag-manager",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Audit, build and publish Google Tag Manager in Claude. Markifact's Google Tag Manager MCP reviews containers, creates and updates tags, triggers and variables, previews workspaces and publishes versions for web and server containers. Every change waits for your approval."
   },
   {
    "id": "community:google-workspace-skills",
@@ -5334,6 +5649,81 @@
    ],
    "descriptionOriginal": "Build on Solana with Helius — live blockchain tools, expert coding patterns, and autonomous account signup",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:hermoso",
+   "name": "Hermoso",
+   "origin": "marketplace",
+   "description": "Onderzoek de advertenties die al op welke markt dan ook werken, rapporteer over uw eigen advertentieaccounts en websiteanalyses, bouw en beheer uw eigen Meta-, Google Ads- en TikTok-campagnes, publiceer en plan uw eigen berichten, voer campagnes voor makers uit, zet uw eigen website live met uw domein, e-maildoorsturen en betalingen, en zorg ervoor dat deze wordt gevonden in zoekmachines en AI-antwoorden, van Claude. Zeven Hermoso-verbindingen in één plug-in: Advertentieonderzoek, Advertentierapportage, Advertentiebeheer, Social Scheduler, Creator-campagnes, Lanceer uw",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/hermoso",
+   "source": "https://github.com/hermoso-ai/hermoso/tree/cccb8f30db263c01403bb9f2c5cef763c076cb1d/directory-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hermoso AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Research the ads already working in any market, report on your own ad accounts and website analytics, build and manage your own Meta, Google Ads and TikTok campaigns, publish and schedule your own posts, run creator campaigns, put your own website live with your domain, email forwarding and payments, and get it found in search engines and AI answers, from Claude. Seven Hermoso connections in one plugin: Ad Research, Ads Reporting, Ads Manager, Social Scheduler, Creator Campaigns, Launch Your"
+  },
+  {
+   "id": "marketplace:hermoso-ad-research",
+   "name": "Hermoso Ad Research",
+   "origin": "marketplace",
+   "description": "Onderzoek de advertenties en posts die al op welke markt dan ook werken: vind de concurrenten van een merk, lees hun lopende advertenties in de Meta-, Google- en LinkedIn-advertentiebibliotheken, zoek op organische TikTok, Instagram, YouTube, Reddit en Threads, splits een videoadvertentie op en controleer de advertentietekst aan de hand van Meta's advertentiestandaarden. Alleen-lezen. Concurrentielijsten, demontages, onderzoekssamenvattingen, video-uitsplitsingen en beleidsuitspraken worden geschreven door een AI-model dat wordt beheerd door Hermoso AI. Vereist een Hermoso-account (gratis om te starten).",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/hermoso-ad-research",
+   "source": "https://github.com/hermoso-ai/hermoso/tree/cccb8f30db263c01403bb9f2c5cef763c076cb1d/directory-plugins/ad-research",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hermoso AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Research the ads and posts already working in any market: find a brand's competitors, read their running ads in the Meta, Google and LinkedIn ad libraries, search organic TikTok, Instagram, YouTube, Reddit and Threads, break down a video ad, and check ad copy against Meta's advertising standards. Read-only. Competitor lists, teardowns, research summaries, video breakdowns and policy verdicts are written by an AI model run by Hermoso AI. Requires a Hermoso account (free to start)."
+  },
+  {
+   "id": "marketplace:hermoso-ads-reporting",
+   "name": "Hermoso Ads Reporting",
+   "origin": "marketplace",
+   "description": "Lees de campagne- en advertentieprestaties van uw eigen aangesloten advertentieaccounts (Meta, Google Ads, LinkedIn, TikTok, Microsoft Advertising, Reddit, Pinterest, X en ChatGPT Ads) en uw websiteanalyses (Google Analytics 4 en Search Console) en zet deze vervolgens om in één eerlijk rapport. Alleen-lezen. Vereist een Hermoso-account (gratis om te starten).",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/hermoso-ads-reporting",
+   "source": "https://github.com/hermoso-ai/hermoso/tree/cccb8f30db263c01403bb9f2c5cef763c076cb1d/directory-plugins/ads-reporting",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hermoso AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Read campaign and ad performance from your own connected ad accounts (Meta, Google Ads, LinkedIn, TikTok, Microsoft Advertising, Reddit, Pinterest, X and ChatGPT Ads) and your website analytics (Google Analytics 4 and Search Console), then turn it into one honest report. Read-only. Requires a Hermoso account (free to start)."
+  },
+  {
+   "id": "marketplace:hermoso-creator-campaigns",
+   "name": "Hermoso Creator Campaigns",
+   "origin": "marketplace",
+   "description": "Voer campagnes voor makers uit: vind makers die over uw niche posten, met de openbare cijfers die elk platform rapporteert, houd een shortlist bij met een outreach-status, maak en bewerk campagnes, nodig makers uit met persoonlijke links, bekijk de makers die meedoen en de berichten die ze plaatsen, en rapporteer weergaven, uitgaven en inkomsten. Vereist een Hermoso-account (gratis om te starten).",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/hermoso-creator-campaigns",
+   "source": "https://github.com/hermoso-ai/hermoso/tree/cccb8f30db263c01403bb9f2c5cef763c076cb1d/directory-plugins/creator-campaigns",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hermoso AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Run creator campaigns: find creators who post about your niche, with the public numbers each platform reports, keep a shortlist with an outreach status, create and edit campaigns, invite creators with personal links, review the creators who join and the posts they submit, and report views, spend and earnings. Requires a Hermoso account (free to start)."
+  },
+  {
+   "id": "marketplace:hermoso-social-scheduler",
+   "name": "Hermoso Social Scheduler",
+   "origin": "marketplace",
+   "description": "Publiceer en plan uw eigen berichten op uw eigen verbonden accounts (Facebook, Instagram, Threads, X, LinkedIn, Pinterest, Bluesky, Telegram, YouTube en TikTok, plus Google Bedrijfsprofiel, WordPress, Webflow, Wix, een Shopify-blog, Slack, Discord en Whop indien aangesloten), kijk wat er in de wachtrij staat en kijk welke berichten worden uitgevoerd. Elk bericht en elke wijziging wordt als voorbeeld weergegeven en wordt pas uitgevoerd nadat u deze heeft goedgekeurd. Wanneer je Hermoso vraagt om voor elk kanaal één onderschrift te plaatsen, wordt die versie geschreven door een AI-model",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/hermoso-social-scheduler",
+   "source": "https://github.com/hermoso-ai/hermoso/tree/cccb8f30db263c01403bb9f2c5cef763c076cb1d/directory-plugins/social-scheduler",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hermoso AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Publish and schedule your own posts to your own connected accounts (Facebook, Instagram, Threads, X, LinkedIn, Pinterest, Bluesky, Telegram, YouTube and TikTok, plus Google Business Profile, WordPress, Webflow, Wix, a Shopify blog, Slack, Discord and Whop where connected), see what is queued, and see which posts performed. Each post and change is shown as a preview and runs only after you approve it. When you ask Hermoso to fit one caption to each channel, that version is written by an AI model"
   },
   {
    "id": "marketplace:honeycomb",
@@ -5557,13 +5947,13 @@
    "description": "Beeldopschaler: vergroot, verbeter en verscherp een afbeelding uit uw MegaScenes-bibliotheek tot 2x of 4x voor afdrukken, achtergronden en 4K-schermen. Het grotere bestand wordt binnen enkele seconden gegenereerd.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/image-upscaler",
-   "source": "https://github.com/megascenes-app/claude-plugins/tree/538ff241773d11da14091e5abae9f074930cf3b4/image-upscaler",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/e90daacef72b6e7365a04f89948c881271b98ea4/image-upscaler",
    "verified": true,
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Image upscaler: enlarge, enhance and sharpen an image from your MegaScenes library to 2x or 4x for print, wallpapers and 4K screens. The larger file is generated in seconds."
+   "descriptionOriginal": "Image upscaler: enlarge, enhance and sharpen an image from your MegaScenes library to 2x or 4x for print, wallpapers and 4K screens. The larger file is generated in seconds.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "community:imagen",
@@ -5712,13 +6102,13 @@
    "description": "Breng uw klantenboeken en vaste machtigingen naar Claude. Heeft u geen Intuit Accountant Suite-account? Maak een gratis account aan om aan de slag te gaan. Schakel tussen klanten in één gesprek met dezelfde op rollen gebaseerde toegang. Categoriseer en match transacties, stem rekeningen af, sluit de boeken en voer rapporten uit zoals P&L, balans en A/R en A/P-veroudering. U kiest welke acties uw goedkeuring nodig hebben, met een volledig auditlogboek van voltooide werkzaamheden. Een klein bedrijf runnen? Gebruik in plaats daarvan Intuit QuickBooks.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/intuit-accountant-suite",
-   "source": "https://github.com/intuit/quickbooks-claude-plugin/tree/e71915212f4d736b4931426d82e431edfc57bfa0/ias-plugin",
+   "source": "https://github.com/intuit/quickbooks-claude-plugin/tree/d731086ffd296be560693f73fd721197048a6edf/ias-plugin",
    "verified": true,
    "installs": 0,
    "maker": "Intuit",
    "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Bring your client books and firm permissions into Claude. Don't have an Intuit Accountant Suite account? Create a free account to get started. Switch between clients in one conversation with the same role-based access. Categorize and match transactions, reconcile accounts, close the books, and run reports like P&L, balance sheet and A/R and A/P aging. You choose which actions need your approval, with a full audit log of completed work. Running a small business? Use Intuit QuickBooks instead."
+   "descriptionOriginal": "Bring your client books and firm permissions into Claude. Don't have an Intuit Accountant Suite account? Create a free account to get started. Switch between clients in one conversation with the same role-based access. Categorize and match transactions, reconcile accounts, close the books, and run reports like P&L, balance sheet and A/R and A/P aging. You choose which actions need your approval, with a full audit log of completed work. Running a small business? Use Intuit QuickBooks instead.",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "marketplace:intuit-developer",
@@ -5733,21 +6123,6 @@
    "maker": "Intuit",
    "about": [],
    "descriptionOriginal": "Build QuickBooks integrations with the Intuit Developer Platform — workspace and app setup, sandbox management, browser OAuth, and generate verified QuickBooks API calls through the Intuit Developer Platform.",
-   "firstSeen": "2000-01-01"
-  },
-  {
-   "id": "marketplace:intuit-quickbooks",
-   "name": "Intuit QuickBooks",
-   "origin": "marketplace",
-   "description": "QuickBooks zakelijke inzichten en acties voor Claude: financiële gezondheidsbriefings, branchebenchmarking, facturering, salarisadministratie en leningen.",
-   "category": "Overig",
-   "url": "https://claude.com/marketplace/plugins/intuit-quickbooks",
-   "source": "https://github.com/intuit/quickbooks-claude-plugin",
-   "verified": true,
-   "installs": 0,
-   "maker": "",
-   "about": [],
-   "descriptionOriginal": "QuickBooks business insights and actions for Claude: financial health briefings, industry benchmarking, invoicing, payroll, and lending.",
    "firstSeen": "2000-01-01"
   },
   {
@@ -5940,8 +6315,8 @@
    "installs": 0,
    "maker": "Klue",
    "about": [],
-   "firstSeen": "2026-12-11",
-   "descriptionOriginal": "Competitive research for Klue: grounded seller guidance on competitors, positioning, objections, win/loss, buyer feedback, and deals, with a connection to Klue's MCP."
+   "descriptionOriginal": "Competitive research for Klue: grounded seller guidance on competitors, positioning, objections, win/loss, buyer feedback, and deals, with a connection to Klue's MCP.",
+   "firstSeen": "2026-12-11"
   },
   {
    "id": "marketplace:knock",
@@ -6052,8 +6427,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "For marketing team leaders rebuilding how their team works. Start from a reference process for your function, with KPIs and sourced benchmarks, so you can see what good looks like. Tell it the project you're on, such as a campaign, an event or leads going cold, and it drafts the plan, brief or reply. With a Kowalah account, the team's context, processes and goals sit in one place, so everyone works from the same playbook."
+   "descriptionOriginal": "For marketing team leaders rebuilding how their team works. Start from a reference process for your function, with KPIs and sourced benchmarks, so you can see what good looks like. Tell it the project you're on, such as a campaign, an event or leads going cold, and it drafts the plan, brief or reply. With a Kowalah account, the team's context, processes and goals sit in one place, so everyone works from the same playbook.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:krea",
@@ -6092,7 +6467,7 @@
    "description": "Bouw en publiceer AI-agents en chatbots in Landbot vanuit uw codeeragent – kwalificeer leads, boek vergaderingen en beantwoord vragen van klanten, op uw site en op WhatsApp.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/landbot",
-   "source": "https://github.com/landbot-org/landbot-ai-skills/tree/7116dd44154163f1dddc9b9a5468ca25b039d952/plugins/landbot",
+   "source": "https://github.com/landbot-org/landbot-ai-skills/tree/4245374a105ca0278feee3d398097f03fecd2303/plugins/landbot",
    "verified": true,
    "installs": 0,
    "maker": "Landbot",
@@ -6412,6 +6787,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:linkedin-ads-by-markifact",
+   "name": "LinkedIn Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over LinkedIn-advertenties in Claude. Markifact's LinkedIn Ads MCP bouwt campagnes, leadgeneratieformulieren en beeld-, video- en documentadvertenties, beheert budgetten, biedingen en targeting, en rapporteert op functietitel en bedrijf. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/linkedin-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/linkedin-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on LinkedIn Ads in Claude. Markifact's LinkedIn Ads MCP builds campaigns, lead gen forms and image, video and document ads, manages budgets, bids and targeting, and reports by job title and company. Every change waits for your approval."
+  },
+  {
    "id": "marketplace:linkly",
    "name": "Linkly",
    "origin": "marketplace",
@@ -6663,6 +7053,21 @@
    "descriptionOriginal": "Turn recurring work you spot in Claude into Make automations and AI Agents that keep running in the cloud. Build, run, and manage them from Claude Chat, Cowork, or Claude Code, connected to the apps and data they need. Everything stays visible in Make's visual landscape, so you can inspect and change it anytime."
   },
   {
+   "id": "marketplace:makebox-for-etsy",
+   "name": "MakeBox for Etsy",
+   "origin": "marketplace",
+   "description": "Etsy SEO, listingcreatie, trefwoordonderzoek en shopbeheer voor Etsy-verkopers. Na de installatie logt u één keer in bij MakeBox (in Codex: Instellingen, Plug-ins, MCP's, makebox, Authenticeren); jouw Etsy shop is verbonden in MakeBox, nooit via deze plugin.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/makebox-for-etsy",
+   "source": "https://github.com/russol07/makebox-etsy-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "MakeBox AI",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Etsy SEO, listing creation, keyword research and shop management for Etsy sellers. After installing, sign in to MakeBox once (in Codex: Settings, Plugins, MCPs, makebox, Authenticate); your Etsy shop is connected in MakeBox, never through this plugin."
+  },
+  {
    "id": "marketplace:mapbox",
    "name": "Mapbox",
    "origin": "marketplace",
@@ -6760,7 +7165,7 @@
    "description": "Los concurrentiewiskunde op (IMO, Putnam, USAMO) met vijandige verificatie die opvangt wat zelfverificatie mist. Nieuwe-contextverificateurs vallen bewijzen aan met specifieke foutpatronen. Calibrated abstention over bluffing.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/math-olympiad",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/e599fbcef8b361848e833ec5e3f5de10f450dac7/plugins/math-olympiad",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/13c93bde72a6e3b1d001eab1bec73f9177f4fe1c/plugins/math-olympiad",
    "verified": true,
    "installs": 3392,
    "maker": "",
@@ -7021,6 +7426,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:meta-ads-by-markifact",
+   "name": "Meta Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over meta-advertenties in Claude. Markifact's Meta Ads MCP bouwt Facebook- en Instagram-campagnes, advertentiesets en advertenties, beheert budgetten, biedingen, doelgroepen en advertenties, en haalt rapporten op met uitsplitsingen. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/meta-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/meta-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Meta Ads in Claude. Markifact's Meta Ads MCP builds Facebook and Instagram campaigns, ad sets and ads, manages budgets, bids, audiences and creatives, and pulls reports with breakdowns. Every change waits for your approval."
+  },
+  {
    "id": "marketplace:meta-vr",
    "name": "Meta VR",
    "origin": "marketplace",
@@ -7046,6 +7466,21 @@
    "raw": "https://raw.githubusercontent.com/mhattingpete/claude-skills-marketplace/main/computer-forensics-skills/skills/metadata-extraction/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Extract and analyze file metadata for forensic purposes."
+  },
+  {
+   "id": "marketplace:microsoft-ads-by-markifact",
+   "name": "Microsoft Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Microsoft Ads in Claude. Markifact's Microsoft Ads (Bing Ads) MCP bouwt Search- en Performance Max-campagnes, importeert vanuit Google Ads, beheert budgetten, biedingen, zoekwoorden en negatieven, en voert rapporten en audits uit. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/microsoft-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/microsoft-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Microsoft Ads in Claude. Markifact's Microsoft Ads (Bing Ads) MCP builds Search and Performance Max campaigns, imports from Google Ads, manages budgets, bids, keywords and negatives, and runs reports and audits. Every change waits for your approval."
   },
   {
    "id": "marketplace:dataverse",
@@ -7109,7 +7544,7 @@
    "description": "Deze gratis tool beoordeelt het gebruik, de geografie en de factureringsgegevens van uw huidige cloudprovider om AWS-services en -prijzen te schatten en te vergelijken, en beveelt migratie of voortgezet gebruik van uw huidige provider aan. Ondersteunt GCP- en Heroku-migraties. De AWS-prijzen zijn gebaseerd op de huidige gepubliceerde prijzen en kunnen in de loop van de tijd variëren. De tool kan een .migration-map genereren met vergelijkings- en migratie-uitvoeringsgegevens, die u na voltooiing kunt verwijderen of kunt gebruiken om naar AWS te migreren.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/migration-to-aws",
-   "source": "https://github.com/awslabs/startups/tree/8bf656a55e3bf79a5d8118740d23a0d1281005d7/migrate/plugins/migration-to-aws",
+   "source": "https://github.com/awslabs/startups/tree/4f0b570562266f4c23e0111643f0f07391ad3535/migrate/plugins/migration-to-aws",
    "verified": true,
    "installs": 2370,
    "maker": "",
@@ -7396,6 +7831,21 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Analyzes Move language packages against the official Move Book Code Quality Checklist for Move 2024 Edition compliance and best practices."
+  },
+  {
+   "id": "marketplace:movena",
+   "name": "Movena",
+   "origin": "marketplace",
+   "description": "Verbind Claude met Movena. Eigenaren en personeel van sportschool vragen naar leads, check-ins van leden, boekingen en hun sportschool; leden vragen naar hun eigen opleiding. Alleen-lezen, en alleen met uw goedkeuring in Movena.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/movena",
+   "source": "https://github.com/prashbn/movena-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Movena",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Connect Claude to Movena. Gym owners and staff ask about leads, member check-ins, bookings and their gym; members ask about their own training. Read-only, and only with your approval in Movena."
   },
   {
    "id": "community:n8n-skills",
@@ -7750,6 +8200,21 @@
    "descriptionOriginal": "OneSignal onboarding & activation skills: install and initialize the SDK, provision your app and push credentials, and verify real delivery."
   },
   {
+   "id": "marketplace:onlyfonts",
+   "name": "OnlyFonts",
+   "origin": "marketplace",
+   "description": "Gratis, openlijk gelicentieerde lettertypen en de CSS om ze te gebruiken.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/onlyfonts",
+   "source": "https://github.com/systemoperators/claude-plugins/tree/26574c3327846036b722c0d972c8cc26c0acccd5/onlyfonts",
+   "verified": true,
+   "installs": 0,
+   "maker": "system operator",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Free, openly licensed fonts and the CSS to use them."
+  },
+  {
    "id": "marketplace:open-targets",
    "name": "Open Targets",
    "origin": "marketplace",
@@ -7763,6 +8228,21 @@
    "about": [],
    "descriptionOriginal": "Drug target discovery and prioritisation platform. The Open Targets Platform is a comprehensive tool that supports systematic identification and prioritisation of potential therapeutic drug targets, integrating publicly available datasets to build and score target-disease associations.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:openai-ads-by-markifact",
+   "name": "OpenAI Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over OpenAI-advertenties in Claude. Markifact's OpenAI Ads (ChatGPT-advertenties) MCP bouwt campagnes, advertentiegroepen en advertenties, beheert budgetten, biedingen, doelgroepen, pixels en productfeeds en haalt prestatierapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/openai-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/7e507c8018d4135c868d7465040ed9f158b841d7/plugins/claude/openai-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on OpenAI Ads in Claude. Markifact's OpenAI Ads (ChatGPT ads) MCP builds campaigns, ad groups and ads, manages budgets, bids, audiences, pixels and product feeds, and pulls performance reports. Every change waits for your approval."
   },
   {
    "id": "community:openweb",
@@ -8129,16 +8609,16 @@
    "id": "marketplace:parallel",
    "name": "Parallel",
    "origin": "marketplace",
-   "description": "Zoek op internet, lees pagina's, onderzoek vragen en beoordeel claims via de MCP-server van Parallel. Zoeken, Ophalen en Beslissingen werken zonder account; Voor onderzoek is inloggen vereist. Inclusief CLI-skills voor diepgaand onderzoek, verrijking, FindAll en monitoring.",
-   "category": "Ontwikkeling",
+   "description": "Zoeken op internet, webonderzoek en webscrapen voor openbare pagina's. Zoek op internet en lees pagina's zonder account. Zoek bronnen voor een factcheck of concurrentieanalyse. Gebruik Parallel als webschraper voor gegevensextractie van prijspagina's. Factcheck codevoorbeelden aan de hand van API-documenten. Meld u aan voor diepgaand onderzoek met citaten. CLI-skills voegen dataverrijking, FindAll en webmonitoring toe voor bedrijfsonderzoek en marktonderzoek. In aanmerking komende gebruikers kunnen vluchten zoeken en Shopping gebruiken voor prijsvergelijkingen.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/parallel",
    "source": "https://github.com/parallel-web/parallel-agent-skills",
    "verified": true,
    "installs": 0,
    "maker": "Parallel Web Systems",
    "about": [],
-   "descriptionOriginal": "Search the web, read pages, research questions, and assess claims through Parallel's MCP server. Search, Fetch, and Decisions work without an account; Research requires sign-in. Includes CLI skills for deep research, enrichment, FindAll, and monitoring.",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Web search, web research, and web scraping for public pages. Search the web and read pages without an account. Find sources for a fact check or competitor analysis. Use Parallel as a web scraper for data extraction from pricing pages. Fact-check code examples against API docs. Sign in for deep research with citations. CLI skills add data enrichment, FindAll, and web monitoring for company research and market research. Eligible users can search flights and use Shopping for price comparison."
   },
   {
    "id": "marketplace:parcel",
@@ -8345,6 +8825,21 @@
    ],
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Pinecone vector database integration. Streamline your Pinecone development with powerful tools for managing vector indexes, querying data, and rapid prototyping. Use slash commands like /quickstart to generate AGENTS.md files and initialize Python projects and /query to quickly explore indexes. Access the Pinecone MCP server for creating, describing, upserting and querying indexes with Claude. Perfect for developers building semantic search, RAG applications, recommendation systems, and other ve"
+  },
+  {
+   "id": "marketplace:pinterest-ads-by-markifact",
+   "name": "Pinterest Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Pinterest-advertenties in Claude. Markifact's Pinterest Ads MCP bouwt campagnes, advertentiegroepen en beeld-, video- en carrouseladvertenties, beheert budgetten, zoekwoorden, doelgroepen en promoties, en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/pinterest-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fa0bd6f2760adcb90d323470096e35076f9522ec/plugins/claude/pinterest-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Pinterest Ads in Claude. Markifact's Pinterest Ads MCP builds campaigns, ad groups and image, video and carousel ads, manages budgets, keywords, audiences and promotions, and pulls reports. Every change waits for your approval."
   },
   {
    "id": "marketplace:pitch-agent",
@@ -8791,7 +9286,7 @@
    "description": "Beheer taken, plan uw dag en bouw een geheugen op voor belangrijke context over uw werk. Synchroniseert met uw agenda, e-mail en chat om alles georganiseerd en op het goede spoor te houden.",
    "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/productivity",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/7c79abd1e3d642ae1c56c128d65c9e818d121c33/productivity",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/f25a35d97b8f776bae5361a19172c4d23b7694d6/productivity",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -9041,13 +9536,13 @@
    "description": "Arch: Redis-cache, PostgreSQL/SQLAlchemy, S3/MinIO Parquet-objectarchief",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/pyvar-arch-storage",
-   "source": "https://github.com/fibtecltd/pyvar/tree/51c04ad1d4b2df1c19a547736ea9163c02ae7c47/plugins/arch/storage",
+   "source": "https://github.com/fibtecltd/pyvar/tree/2cffed88edfb2bc7cb959e357597e42cf2488015/plugins/arch/storage",
    "verified": true,
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Arch: Redis cache, PostgreSQL/SQLAlchemy, S3/MinIO Parquet object store"
+   "descriptionOriginal": "Arch: Redis cache, PostgreSQL/SQLAlchemy, S3/MinIO Parquet object store",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:pyvar-credit-risk",
@@ -9274,6 +9769,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:quanterlab",
+   "name": "QuanterLab",
+   "origin": "marketplace",
+   "description": "Test de handelsregels met woorden, controleer ze op jaren die ze nog nooit hebben gezien, scan een index op kandidaten, voer uw opgeslagen strategieën uit en volg er een als een gesimuleerde papieren transactie, via uw QuanterLab-account.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/quanterlab",
+   "source": "https://github.com/quanterlab-ug/quanterlab-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "QuanterLab",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Test trading rules in words, check them on years they never saw, scan an index for candidates, run your saved strategies and follow one as a simulated paper trade, through your QuanterLab account."
+  },
+  {
    "id": "marketplace:quarkus-agent",
    "name": "Quarkus Agent",
    "origin": "marketplace",
@@ -9349,7 +9859,7 @@
   },
   {
    "id": "marketplace:rails-query",
-   "name": "rails-query",
+   "name": "Rails Query",
    "origin": "marketplace",
    "description": "Voer alleen-lezen databasequery's uit op de database van een Ruby on Rails 8.2+ app via `rails query` - ActiveRecord of SQL, s...",
    "category": "Data & analyse",
@@ -9361,8 +9871,8 @@
    "about": [
     "Run read-only database queries against a Ruby on Rails 8.2+ app's database via `rails query` — ActiveRecord or SQL, schema/model introspection, EXPLAIN, pagination, and remote execution via Kamal."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Run read-only database queries against a Ruby on Rails 8.2+ app's database via `rails query` — ActiveRecord or SQL, s..."
+   "descriptionOriginal": "Run read-only database queries against a Ruby on Rails 8.2+ app's database via `rails query` — ActiveRecord or SQL, s...",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:railway",
@@ -9462,6 +9972,21 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Recursive research up to PhD level across any domain (science, tech, business, arts, humanities) with source tiering, WDM + Munger inversion for autonomous decisions, and disk checkpointing to survive context compaction."
+  },
+  {
+   "id": "marketplace:reddit-ads-by-markifact",
+   "name": "Reddit Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer Reddit-advertenties in Claude. Markifact's Reddit Ads MCP bouwt campagnes, advertentiegroepen en beeld-, video-, carrousel- en tekstadvertenties, richt zich op gemeenschappen, interesses en trefwoorden, beheert budgetten en doelgroepen en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/reddit-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fa0bd6f2760adcb90d323470096e35076f9522ec/plugins/claude/reddit-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Reddit Ads in Claude. Markifact's Reddit Ads MCP builds campaigns, ad groups and image, video, carousel and text ads, targets communities, interests and keywords, manages budgets and audiences, and pulls reports. Every change waits for your approval."
   },
   {
    "id": "community:reddit-fetch",
@@ -9838,7 +10363,7 @@
    "description": "Bouw, train en implementeer AI-modellen met diepgaande AWS AI/ML-expertise die rechtstreeks in uw codeerassistenten wordt gebracht en die het oppervlak van Amazon SageMaker AI bestrijkt.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/sagemaker-ai",
-   "source": "https://github.com/awslabs/agent-plugins/tree/2c504df556df2a32a940dc3db7fa4e45e1630660/plugins/sagemaker-ai",
+   "source": "https://github.com/awslabs/agent-plugins/tree/166915af63c9d3eb7e966c810845cb14e599eb3b/plugins/sagemaker-ai",
    "verified": true,
    "installs": 1469,
    "maker": "",
@@ -10192,6 +10717,21 @@
    "about": [],
    "firstSeen": "2026-12-14",
    "descriptionOriginal": "Audit a website URL with 19 skills for technical SEO, GEO, AEO, AI search readiness, and content strategy. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, fix internal linking, find keyword gaps, and build a 90-day content calendar. Draft article briefs, refresh pages, and write direct, source-backed answers. Optional Poptin and Chatway recommendations help capture leads and support visitors."
+  },
+  {
+   "id": "marketplace:seo-by-markifact",
+   "name": "SEO by Markifact",
+   "origin": "marketplace",
+   "description": "Volg rankings, verkeer en indexering in Claude. De SEO MCP van Markifact haalt Google Search Console- en Bing Webmaster-rapporten op, inspecteert de indexering, verzendt sitemaps en URL's en onderzoekt trefwoorden, backlinks en concurrenten met Semrush, Ahrefs of DataForSEO. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/seo-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/7e507c8018d4135c868d7465040ed9f158b841d7/plugins/claude/seo",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Track rankings, traffic and indexing in Claude. Markifact's SEO MCP pulls Google Search Console and Bing Webmaster reports, inspects indexing, submits sitemaps and URLs, and researches keywords, backlinks and competitors with Semrush, Ahrefs or DataForSEO. Every change waits for your approval."
   },
   {
    "id": "marketplace:seo-skills",
@@ -10578,6 +11118,21 @@
    "firstSeen": "2026-12-02"
   },
   {
+   "id": "marketplace:snapchat-ads-by-markifact",
+   "name": "Snapchat Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Snapchat-advertenties in Claude. Markifact's Snapchat Ads MCP bouwt campagnes, advertentieteams en beeld-, video-, verhaal- en collectieadvertenties, beheert budgetten, doelgroepen en leadformulieren en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/snapchat-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/snapchat-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Snapchat Ads in Claude. Markifact's Snapchat Ads MCP builds campaigns, ad squads and image, video, story and collection ads, manages budgets, audiences and lead forms, and pulls reports. Every change waits for your approval."
+  },
+  {
    "id": "marketplace:snowflake-cortex-code",
    "name": "Snowflake Cortex Code",
    "origin": "marketplace",
@@ -10774,6 +11329,21 @@
    ],
    "descriptionOriginal": "Manage Spotify ad campaigns, audiences, measurement, account access, assets, and reporting with natural language and OAuth.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:spotify-ads-by-markifact",
+   "name": "Spotify Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over Spotify Ads in Claude. Markifact's Spotify Ads MCP bouwt campagnes, advertentiesets en audio-, video-, display- en carrouseladvertenties, beheert budgetten, targeting en doelgroepen en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/spotify-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fa0bd6f2760adcb90d323470096e35076f9522ec/plugins/claude/spotify-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on Spotify Ads in Claude. Markifact's Spotify Ads MCP builds campaigns, ad sets and audio, video, display and carousel ads, manages budgets, targeting and audiences, and pulls reports. Every change waits for your approval."
   },
   {
    "id": "marketplace:stack-overflow-for-agents",
@@ -11263,8 +11833,8 @@
    "installs": 0,
    "maker": "Techpool",
    "about": [],
-   "firstSeen": "2026-12-09",
-   "descriptionOriginal": "Techpool field service operations in Claude: missions, schedules, field work reports, timesheets, expenses, invoices and clients, through the Techpool MCP connector. Your admin installs it once; every tech has it."
+   "descriptionOriginal": "Techpool field service operations in Claude: missions, schedules, field work reports, timesheets, expenses, invoices and clients, through the Techpool MCP connector. Your admin installs it once; every tech has it.",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": "marketplace:telegram",
@@ -11425,6 +11995,21 @@
    "descriptionOriginal": "Use Sigma detection rules to hunt for threats and analyze security events."
   },
   {
+   "id": "marketplace:tiktok-ads-by-markifact",
+   "name": "TikTok Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer over TikTok-advertenties in Claude. Markifact's TikTok Ads MCP bouwt campagnes, advertentiegroepen en video- en beeldadvertenties, beheert budgetten, statussen en targeting en haalt rapporten op, waaronder GMV Max. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/tiktok-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/tiktok-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on TikTok Ads in Claude. Markifact's TikTok Ads MCP builds campaigns, ad groups and video and image ads, manages budgets, statuses and targeting, and pulls reports including GMV Max. Every change waits for your approval."
+  },
+  {
    "id": "marketplace:tinyfish",
    "name": "TinyFish",
    "origin": "marketplace",
@@ -11515,6 +12100,21 @@
    "about": [],
    "descriptionOriginal": "Read-only access to your Treblle APIs, requests, endpoints, customers, incidents, specifications, and governance reports.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:tree-structured-planning",
+   "name": "Tree-Structured Planning",
+   "origin": "marketplace",
+   "description": "Boomgestructureerde planningsintegratie voor codeeragenten. Lees TSP-plannen, routeer implementatiewerkzaamheden, registreer de voortgang terug naar het canvas en breng code omgekeerd in kaart naar bestuursknooppunten. Meer informatie vindt u op https://treestructuredplanning.com.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/tree-structured-planning",
+   "source": "https://github.com/webifyservices/tsp-plugin/tree/1d9687f78b9b60ac089e5d77eebcb5d5db7e4386/tsp",
+   "verified": true,
+   "installs": 0,
+   "maker": "Tree-Structured Planning",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Tree-Structured Planning integration for coding agents. Read TSP plans, route implementation work, record progress back to the canvas, and reverse-map code to governing nodes. Learn more at https://treestructuredplanning.com."
   },
   {
    "id": "marketplace:tres-finance-plugin",
@@ -11898,6 +12498,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:velocity-for-shopify",
+   "name": "Velocity for Shopify",
+   "origin": "marketplace",
+   "description": "Beheer verkopers, teams, klanteigendom en commissies in Velocity voor uw Shopify-winkel. Velocity is een Shopify-app voor B2B-merken die verkopen via verkopers, en berekent commissie over elke bestelling. Gebruik deze plug-in om vertegenwoordigers toe te voegen en bij te werken, vertegenwoordigers Rep Portal-toegang te geven, klanten en bedrijven aan vertegenwoordigers toe te wijzen, commissieprogramma's in te stellen en commissies te vinden op vertegenwoordiger, bestelling of datumbereik.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/velocity-for-shopify",
+   "source": "https://github.com/medshift/velocity-shopify-agent-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "MedShift",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Manage sales reps, teams, customer ownership, and commissions in Velocity for your Shopify store. Velocity is a Shopify app for B2B brands that sell through sales reps, and it calculates commission on every order. Use this plugin to add and update reps, give reps Rep Portal access, assign customers and companies to reps, set up commission programs, and find commissions by rep, order, or date range."
+  },
+  {
    "id": "marketplace:vercel",
    "name": "Vercel",
    "origin": "marketplace",
@@ -12070,6 +12685,21 @@
    "about": [],
    "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems.",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "marketplace:voiceflow",
+   "name": "Voiceflow",
+   "origin": "marketplace",
+   "description": "Maak verbinding met Voiceflow en bouw en verbeter agenten met gedeelde productbegeleiding.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/voiceflow",
+   "source": "https://github.com/voiceflow/agent-plugins/tree/c8fee1a457dd9fae811dee7a88feeab07e92b49d/voiceflow",
+   "verified": true,
+   "installs": 0,
+   "maker": "Voiceflow, Inc.",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Connect to Voiceflow, then build and improve agents with shared product guidance."
   },
   {
    "id": "marketplace:voila-api",
@@ -12400,6 +13030,21 @@
    "descriptionOriginal": "Set up WorkOS AuthKit with no account: npx workos@latest install provisions an environment you can claim later. Also covers SSO, Directory Sync, RBAC, Vault, Audit Logs, migrations, and API references."
   },
   {
+   "id": "marketplace:world-monitor",
+   "name": "World Monitor",
+   "origin": "marketplace",
+   "description": "Door bronnen ondersteunde mondiale inlichtingen in Claude: wereldnieuwsoverzichten, landenrisico's, gewapende conflicten, maritieme knelpunten, natuurrampen en marktmomentopnamen van de World Monitor MCP-server, met skills die bronnen, observatietijden en datalacunes in elk antwoord bijhouden.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/world-monitor",
+   "source": "https://github.com/koala73/worldmonitor-plugins/tree/bfcf4c039d56005a48ab0c978c01d9c0ee7e2c0a/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "World Monitor",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Source-backed global intelligence in Claude: world news briefs, country risk, armed conflict, maritime chokepoints, natural hazards and market snapshots from the World Monitor MCP server, with skills that keep sources, observation times and data gaps in every answer."
+  },
+  {
    "id": "marketplace:writesonic",
    "name": "Writesonic",
    "origin": "marketplace",
@@ -12445,6 +13090,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:x-ads-by-markifact",
+   "name": "X Ads by Markifact",
+   "origin": "marketplace",
+   "description": "Creëer, beheer en rapporteer X-advertenties in Claude. Markifact's X Ads (Twitter Ads) MCP bouwt campagnes, advertentiegroepen en tekst-, beeld-, video- en carrouseladvertenties, beheert budgetten, targeting en doelgroepen en haalt rapporten op. Elke wijziging wacht op uw goedkeuring.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/x-ads-by-markifact",
+   "source": "https://github.com/markifact/markifact-mcp/tree/2f64e14976795b1ad2791291de421523d8370683/plugins/claude/x-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "Markifact",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Create, manage and report on X Ads in Claude. Markifact's X Ads (Twitter Ads) MCP builds campaigns, ad groups and text, image, video and carousel ads, manages budgets, targeting and audiences, and pulls reports. Every change waits for your approval."
+  },
+  {
    "id": "marketplace:xata",
    "name": "Xata",
    "origin": "marketplace",
@@ -12456,8 +13116,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Manage Xata projects, Postgres branches, schemas, data, and platform resources through the Xata MCP server."
+   "descriptionOriginal": "Manage Xata projects, Postgres branches, schemas, data, and platform resources through the Xata MCP server.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "official:xlsx",
@@ -12501,6 +13161,21 @@
    "about": [],
    "firstSeen": "2026-12-10",
    "descriptionOriginal": "XMemo is the Memory OS for AI agents. Give Claude a user-owned memory it shares with your other AI tools, so you can switch AIs and keep everything: projects, decisions, preferences, and progress."
+  },
+  {
+   "id": "marketplace:xo-medtech",
+   "name": "XO Medtech",
+   "origin": "marketplace",
+   "description": "Werk uw XO Medtech-campagnes vanuit uw AI-assistent: plan outreach, stel uw stem op, voer de dagelijkse takenlijst uit, stuur goedgekeurde contacten naar uw CRM en controleer de campagnestatus.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/xo-medtech",
+   "source": "https://github.com/xomedtech/agent-plugins/tree/ef25b83331f2a6dee4fecbc058faf21eee17af76/plugins/xo-medtech",
+   "verified": true,
+   "installs": 0,
+   "maker": "XO Medtech",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Work your XO Medtech campaigns from your AI assistant: plan outreach, draft in your voice, run the daily to-do list, send approved contacts to your CRM, and check campaign health."
   },
   {
    "id": "marketplace:xweather-api-maps",
@@ -12564,6 +13239,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:zapier-for-customer-support",
+   "name": "Zapier for Customer Support",
+   "origin": "marketplace",
+   "description": "Werk aan de ondersteuningswachtrij in Zendesk, Freshdesk, Help Scout, Intercom en Front: vind tickets en lees hun geschiedenis, stel antwoorden op voor goedkeuring door agenten, zoek het Recharge-abonnement, ShipStation-verzending of Vitally-account van de klant op, escaleer bugs naar GitHub, GitLab of Shortcut, markeer urgente tickets en stuur dagelijks een ticketoverzicht. Werkt via Zapier, eenmalig vanuit een chat of als automatisering bij ieder nieuw ticket.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/zapier-for-customer-support",
+   "source": "https://github.com/zapier/mcp/tree/af2f7f8d6cb6ee39ed492a1624180957dcd148b4/plugins/zapier-customer-support",
+   "verified": true,
+   "installs": 0,
+   "maker": "Zapier",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Work the support queue in Zendesk, Freshdesk, Help Scout, Intercom and Front: find tickets and read their history, draft replies for agent approval, look up the customer's Recharge subscription, ShipStation shipment or Vitally account, escalate bugs to GitHub, GitLab or Shortcut, flag urgent tickets and send a daily ticket digest. Works through Zapier, once from a chat or as an automation for every new ticket."
+  },
+  {
    "id": "marketplace:zapier-for-home-services",
    "name": "Zapier for Home Services",
    "origin": "marketplace",
@@ -12579,13 +13269,28 @@
    "firstSeen": "2026-12-04"
   },
   {
+   "id": "marketplace:zapier-for-real-estate",
+   "name": "Zapier for Real Estate",
+   "origin": "marketplace",
+   "description": "Werk aan vastgoedleads en deals in Follow Up Boss, kvCORE en Lofty: zoek en update contacten, voeg notities en taken toe, sms binnen enkele minuten nieuwe leads, rangschik wie je eerst moet bellen, plaats nieuwe vermeldingen en open een Dotloop-loop wanneer een deal onder contract staat. Werkt via Zapier met Brivity, Sierra Interactive, Wise Agent, BoomTown, Real Geeks, Homebot en Fello. Voor agenten, teams en makelaars, eenmalig vanuit een chat of als automatisering.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/zapier-for-real-estate",
+   "source": "https://github.com/zapier/mcp/tree/af2f7f8d6cb6ee39ed492a1624180957dcd148b4/plugins/zapier-real-estate",
+   "verified": true,
+   "installs": 0,
+   "maker": "Zapier",
+   "about": [],
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "Work real estate leads and deals in Follow Up Boss, kvCORE and Lofty: find and update contacts, add notes and tasks, text new leads within minutes, rank who to call first, post new listings and open a Dotloop loop when a deal goes under contract. Works through Zapier with Brivity, Sierra Interactive, Wise Agent, BoomTown, Real Geeks, Homebot and Fello. For agents, teams and brokerages, once from a chat or as an automation."
+  },
+  {
    "id": "marketplace:zapier-for-sales",
    "name": "Zapier for Sales",
    "origin": "marketplace",
    "description": "Werk aan leads en deals in Follow Up Boss, Pipedrive, Salesforce, HubSpot, Close, Zoho CRM en LeadConnector: sms nieuwe leads binnen enkele minuten, log notities van Plaud, Fathom en Fireflies in de CRM, maak deals wanneer een Calendly-vergadering is geboekt en volg PandaDoc- en Docusign-voorstellen. Werkt via Zapier met Quo, Twilio, RingCentral en Aircall voor bellen en sms'en. Doe het eenmalig vanuit een chat of als automatisering voor elke nieuwe lead of geboekte meeting.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/zapier-for-sales",
-   "source": "https://github.com/zapier/mcp/tree/ebc2accdfc2854f58fd3f1143bda8c1849ee0778/plugins/zapier-sales",
+   "source": "https://github.com/zapier/mcp/tree/af2f7f8d6cb6ee39ed492a1624180957dcd148b4/plugins/zapier-sales",
    "verified": true,
    "installs": 0,
    "maker": "Zapier",
@@ -12774,23 +13479,14 @@
   "marketplace:citellm",
   "marketplace:ai-operations-consultant",
   "marketplace:reco",
-  "marketplace:nimble"
+  "marketplace:nimble",
+  "marketplace:ai-adoption"
  ],
- "updated": "2026-12-14T06:39:45.793236+00:00",
+ "updated": "2026-12-15T12:57:49.922004+00:00",
  "tonight": {
-  "date": "2026-12-14",
-  "id": "marketplace:nimble",
-  "text": [
-   "Nimble geeft Claude de mogelijkheid om het live web op te halen, te doorzoeken, te schrapen en te crawlen. Het biedt twee complementaire skills: a",
-   "voor onmiddellijk ophalen van gegevens en een herbruikbare",
-   "voor het creëren van gestructureerde extractieworkflows die op schaal worden uitgevoerd. De toolkit maakt via MCP en de Nimble CLI verbinding met de cloudinfrastructuur van Nimble, met vooraf gebouwde agenten die meer dan 50 populaire websites bestrijken voor kant-en-klare gestructureerde data-extractie.",
-   "De Web Expert-skill verwerkt eenmalige ophaalacties, realtime zoekopdrachten en live onderzoek. Het kan inhoud uit elke URL extraheren, webzoekopdrachten uitvoeren in acht focusmodi (algemeen, codering, nieuws, academisch, winkelen, sociaal, geo en locatie), URL's ontdekken met sitemapping en volledige websitesecties in bulk crawlen. Resultaten worden geretourneerd als gestructureerde gegevenstabellen met automatische escalatie van de renderlaag voor moeilijke pagina's."
-  ],
-  "textOriginal": [
-   "Nimble gives Claude the ability to fetch, search, scrape, and crawl the live web. It provides two complementary skills: a",
-   "for immediate data retrieval and a reusable",
-   "for creating structured extraction workflows that run at scale. The toolkit connects to Nimble's cloud infrastructure via MCP and the Nimble CLI, with pre-built agents covering 50+ popular websites for structured data extraction out of the box.",
-   "The Web Expert skill handles one-off fetches, real-time lookups, and live research. It can extract content from any URL, run web searches across eight focus modes (general, coding, news, academic, shopping, social, geo, and location), discover URLs with site mapping, and bulk-crawl entire website sections. Results are returned as structured data tables with automatic render-tier escalation for difficult pages."
-  ]
+  "date": "2026-12-15",
+  "id": "marketplace:ai-adoption",
+  "text": [],
+  "textOriginal": []
  }
 }
