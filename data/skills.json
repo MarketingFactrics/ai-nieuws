@@ -368,6 +368,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:agility-cms",
+   "name": "Agility CMS",
+   "origin": "marketplace",
+   "description": "Zoek, schrijf, publiceer en modelleer inhoud in Agility CMS, bouw pagina's en sluit frontends aan, met behulp van de officiële Agility CMS MCP-server en uw eigen Agility-accountmachtigingen.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/agility-cms",
+   "source": "https://github.com/agility/mcp-server/tree/0283c58d730c7c41e38498de3bd6a51d4ab6a476/plugins/agility-cms",
+   "verified": true,
+   "installs": 0,
+   "maker": "Agility CMS",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Find, write, publish and model content in Agility CMS, build pages, and wire up front ends, using the official Agility CMS MCP server and your own Agility account permissions."
+  },
+  {
    "id": "marketplace:ai-adoption",
    "name": "AI Adoption",
    "origin": "marketplace",
@@ -787,6 +802,21 @@
    "about": [],
    "descriptionOriginal": "Team messaging for people and AI agents: read shared conversations, find decisions with source links, and send team updates with context.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:answering-service-care",
+   "name": "Answering Service Care",
+   "origin": "marketplace",
+   "description": "Controleer uw Answering Service Care-berichten, stel vervolgtaken in, update wie er bereikbaar is en hoe ze worden bereikt, en bekijk uw saldo met een beveiligde link om te betalen in het klantenportaal.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/answering-service-care",
+   "source": "https://github.com/answering-service-care/answering-service-care-plugin/tree/0c10edac7c8fd47ac6f07d1b80f22068e5ecf221/plugins/answering-service-care",
+   "verified": true,
+   "installs": 0,
+   "maker": "Answering Service Care",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Check your Answering Service Care messages, set up follow-up To Dos, update who's on call and how they're reached, and see your balance with a secure link to pay in the Client Portal."
   },
   {
    "id": "community:anydesign",
@@ -1608,6 +1638,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:bigcartel-sales-cro-skills-automations-app",
+   "name": "BigCartel Sales & CRO Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Controleer de URL van een Big Cartel-winkel en zet zwak verkeer, winkelwagentjes of verkopen om in gerichte conversietests. Verbeter productpagina's, mobiele navigatie, duidelijkheid over verzending, afrekenen, beperkte aanbiedingen, kortingen, lanceringspagina's en aanmeldingsstromen voor aanmelding. Meet bestellingen en winst met scorekaarten die geschikt zijn voor kleine winkels. Inclusief 10 skills en optionele installatiebegeleiding voor Poptin.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/bigcartel-sales-cro-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/bigcartel-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Audit a Big Cartel shop URL and turn weak traffic, carts, or sales into focused conversion tests. Improve product pages, mobile navigation, shipping clarity, checkout, limited drops, discounts, launch pages, and opt-in signup flows. Measure orders and profit with small-shop-friendly scorecards. Includes 10 skills and optional Poptin setup guidance."
+  },
+  {
    "id": "marketplace:bigcommerce-sales-cro-automations-app",
    "name": "BigCommerce Sales & CRO - Automations.app",
    "origin": "marketplace",
@@ -2276,6 +2321,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:chameleon-control",
+   "name": "Chameleon Control",
+   "origin": "marketplace",
+   "description": "Chameleon Control voor Claude: vraag naar de gebouwen, appartementen en controllers die u beheert in Chameleon Admin. Alleen-lezen. Voor Chameleon-klanten in de Europese Unie.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/chameleon-control",
+   "source": "https://github.com/chameleon-smarthome/claude-plugins/tree/5705d4115ba07494e649cf2b3febdc3373114be6/chameleon",
+   "verified": true,
+   "installs": 0,
+   "maker": "Chameleon Smart Home Nyrt.",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Chameleon Control for Claude: ask about the buildings, apartments and controllers you manage in Chameleon Admin. Read-only. For Chameleon customers in the European Union."
+  },
+  {
    "id": "community:changelog-generator",
    "name": "Changelog Generator",
    "origin": "community",
@@ -2677,6 +2737,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:clawifi",
+   "name": "Clawifi",
+   "origin": "marketplace",
+   "description": "Agent-native internetgateway: webinhoud zoeken, ophalen, schrapen, crawlen, in kaart brengen en extraheren via de gehoste Clawifi API.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/clawifi",
+   "source": "https://github.com/rearclabs/clawifi-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ReARC Labs Inc.",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Agent-native internet gateway: search, fetch, scrape, crawl, map and extract web content through the hosted Clawifi API."
+  },
+  {
    "id": "marketplace:clickhouse",
    "name": "ClickHouse",
    "origin": "marketplace",
@@ -2885,7 +2960,7 @@
    "description": "Begeleide modernisering voor elke bestaande codebase: begin met /modernize, ontvang een beoordeling, een interactieve kaart, de bedrijfsregels die uit de code zijn gehaald en een plan dat u goedkeurt, en vervolgens een upgrade, een herschrijving of een herbouw met onafhankelijk bewijs dat de nieuwe code zich gedraagt als de oude. Inclusief verbeterde beveiliging, een rapport van één pagina, gespecialiseerde agenten en een optioneel deelvenster met live voortgang (vroege toegang).",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/code-modernization",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5/plugins/code-modernization",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-modernization",
    "verified": true,
    "installs": 5860,
    "maker": "",
@@ -3799,6 +3874,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:delinea-secret-server",
+   "name": "Delinea Secret Server",
+   "origin": "marketplace",
+   "description": "Werk met Delinea Secret Server en het Delinea Platform van Claude: vind en gebruik geheimen zonder wachtwoorden vrij te geven, voer SQL-rapporten uit en beheer mappen, gebruikers, groepen, rollen en toegangsverzoeken.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/delinea-secret-server",
+   "source": "https://github.com/delineaxpm/delinea-mcp/tree/3a6eb37871b6d54f8ff0d3a3ca8e4372f7634c60/plugins/delinea",
+   "verified": true,
+   "installs": 0,
+   "maker": "Delinea",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Work with Delinea Secret Server and the Delinea Platform from Claude: find and use secrets without exposing passwords, run SQL reports, and manage folders, users, groups, roles and access requests."
+  },
+  {
    "id": "marketplace:deploy-on-aws",
    "name": "Deploy on AWS",
    "origin": "marketplace",
@@ -4159,6 +4249,21 @@
    "about": [],
    "descriptionOriginal": "Earnings call and filings to model update to note draft",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:easygerber",
+   "name": "EasyGerber",
+   "origin": "marketplace",
+   "description": "AI PCB-ontwerp, lay-out en routing",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/easygerber",
+   "source": "https://github.com/easygerber/easygerber-agent-plugin/tree/6e9edb1a02dc66b02103aa209a8969685313d9a7/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "EasyGerber",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "AI PCB design, layout, and routing"
   },
   {
    "id": "marketplace:eksplane",
@@ -5499,6 +5604,21 @@
    "descriptionOriginal": "Go language server for code intelligence and refactoring"
   },
   {
+   "id": "marketplace:gomarble",
+   "name": "GoMarble",
+   "origin": "marketplace",
+   "description": "GoMarble's betaalde mediaagent binnen Claude. Verbind Meta, Google, TikTok, LinkedIn en Microsoft Ads met GA4, Shopify, Klaviyo en Search Console en vraag vervolgens wat er is veranderd en waarom. Voer een diagnose van de prestaties, analyseer winnend advertentiemateriaal, onderzoek advertenties van concurrenten, schrijf creatieve instructies, beperk verspilde uitgaven, verschuif budget, start en bewerk Meta- en Google-campagnes, stel rapporten op en stel agenten in die uw accounts volgens een schema bekijken. Wijzigingen worden eerst voorgesteld en pas toegepast nadat u ze binnen de gestelde termijn heeft goedgekeurd",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/gomarble",
+   "source": "https://github.com/gomarble-ai/marketing-agent/tree/3a054bc475e8c5b908c55116da32c9adf1a51ec0/plugins/gomarble",
+   "verified": true,
+   "installs": 0,
+   "maker": "GoMarble",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "GoMarble's paid media agent inside Claude. Connect Meta, Google, TikTok, LinkedIn and Microsoft Ads with GA4, Shopify, Klaviyo and Search Console, then ask what changed and why. Diagnose performance, analyze winning creative, research competitor ads, write creative briefs, cut wasted spend, shift budget, launch and edit Meta and Google campaigns, build reports, and set up agents that watch your accounts on a schedule. Changes are proposed first and applied only after you approve them, within"
+  },
+  {
    "id": "marketplace:goodmem",
    "name": "GoodMem",
    "origin": "marketplace",
@@ -5592,6 +5712,21 @@
    "about": [],
    "firstSeen": "2026-12-15",
    "descriptionOriginal": "Track rankings, clicks and indexing in Claude. Markifact's Google Search Console MCP pulls queries, pages, clicks and positions, including AI Overviews and AI Mode results, inspects URLs for indexing issues and manages sitemaps. Every change waits for your approval."
+  },
+  {
+   "id": "marketplace:google-search-console-by-paidsync-ai",
+   "name": "Google Search Console by PaidSync.ai",
+   "origin": "marketplace",
+   "description": "Google Search Console-skills voor site-eigenaren en SEO's: waarom pagina's niet op Google staan, welke zoekopdrachten en pagina's klikken verliezen, welke pagina's te weinig klikken verdienen voor hun ranglijst met correcties voor titel en beschrijving, en een sitemap- en robots.txt-controle. Werk vanuit uw Search Console-exports of live via de gebundelde PaidSync-connector. De connector beheert ook advertentieaccounts en elke wijziging die wordt aangebracht, wordt eerst aan u getoond en pas doorgevoerd nadat u deze heeft goedgekeurd.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/google-search-console-by-paidsync-ai",
+   "source": "https://github.com/paidsync/paidsync-ads-skills/tree/35787bdd3288300de77dd50a0f37a103b4ba72a5/plugins/google-search-console",
+   "verified": true,
+   "installs": 0,
+   "maker": "PaidSync",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Google Search Console skills for site owners and SEOs: why pages are not on Google, which queries and pages are losing clicks, which pages earn too few clicks for their rankings with title and description fixes, and a sitemap and robots.txt check. Work from your Search Console exports, or live through the bundled PaidSync connector. The connector also manages ad accounts, and any change it makes is shown to you first and made only after you approve it."
   },
   {
    "id": "marketplace:google-tag-manager-by-markifact",
@@ -5797,6 +5932,21 @@
    "about": [],
    "descriptionOriginal": "Claude skills for Handsontable (JavaScript data grid component) and HyperFormula (headless spreadsheet calculation engine)",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:hd-video-upscaler",
+   "name": "HD Video Upscaler",
+   "origin": "marketplace",
+   "description": "HD Video Upscaler: schaalt een video uit uw MegaScenes-bibliotheek 2x of 4x op, of naar 1080p, 1440p of 2160p, met Topaz- of SeedVR2-upscalers die het bestaande beeldmateriaal verscherpen zonder het opnieuw te tekenen, waarbij de lengte, het geluid en de framesnelheid behouden blijven. Het resultaat wordt weer opgeslagen in uw bibliotheek.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/hd-video-upscaler",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/baf4bf910c23f6796489a2a480001364518b224a/video-upscaler",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "HD Video Upscaler: upscales a video from your MegaScenes library 2x or 4x, or to 1080p, 1440p or 2160p, with Topaz or SeedVR2 upscalers that sharpen the existing footage without redrawing it, keeping its length, sound and frame rate. The result is saved back to your library."
   },
   {
    "id": "marketplace:helius",
@@ -6228,6 +6378,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:inheat-control",
+   "name": "InHeat Control",
+   "origin": "marketplace",
+   "description": "InHeat Control voor Claude: vraag naar de gebouwen, appartementen en controllers die u beheert in InHeat Admin. Alleen-lezen. Voor InHeat-klanten in de Europese Unie.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/inheat-control",
+   "source": "https://github.com/chameleon-smarthome/claude-plugins/tree/5705d4115ba07494e649cf2b3febdc3373114be6/inheat",
+   "verified": true,
+   "installs": 0,
+   "maker": "Chameleon Smart Home Nyrt.",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "InHeat Control for Claude: ask about the buildings, apartments and controllers you manage in InHeat Admin. Read-only. For InHeat customers in the European Union."
+  },
+  {
    "id": "marketplace:instagram",
    "name": "Instagram",
    "origin": "marketplace",
@@ -6512,6 +6677,21 @@
    "raw": "https://raw.githubusercontent.com/NeoLabHQ/context-engineering-kit/master/plugins/kaizen/skills/kaizen/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Applies continuous improvement methodology with multiple analytical approaches, based on Japanese Kaizen philosophy and Lean methodology."
+  },
+  {
+   "id": "marketplace:kauneonga",
+   "name": "Kauneonga",
+   "origin": "marketplace",
+   "description": "Werk samen met uw antwoordservice van Claude: controleer uw berichten, stel vervolg-To Do's in en laat weten wie er bereikbaar is en hoe ze worden bereikt, met uw eigen klantenportaal-login.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/kauneonga",
+   "source": "https://github.com/kauneonga/kauneonga-plugin/tree/b0f182b66a93ff3dcb45977607dc7c59cb7b2851/plugins/kauneonga",
+   "verified": true,
+   "installs": 0,
+   "maker": "Kauneonga LLC",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Work with your answering service from Claude: check your messages, set up follow-up To Dos, and update who's on call and how they're reached, with your own client portal login."
   },
   {
    "id": "marketplace:keenable",
@@ -8393,6 +8573,36 @@
    "firstSeen": "2026-11-17"
   },
   {
+   "id": "marketplace:nuvemshop-sales-cro-skills-automations-app",
+   "name": "Nuvemshop Sales & CRO Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "10 Engelse skills voor Nuvemshop: productvarianten, mobiel afrekenen, Pix, termijnen, Braziliaanse verzending via CEP, couponwinstgevendheid, pop-up opt-ins, winkelwagenherstel, Shopping-feeds en GA4. Optionele Poptin-begeleiding.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/nuvemshop-sales-cro-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/nuvemshop-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "10 English skills for Nuvemshop: product variants, mobile checkout, Pix, installments, Brazilian shipping by CEP, coupon profitability, popup opt-ins, cart recovery, Shopping feeds and GA4. Optional Poptin guidance."
+  },
+  {
+   "id": "marketplace:nvidia-bionemo-agent-toolkit",
+   "name": "NVIDIA BioNeMo Agent Toolkit",
+   "origin": "marketplace",
+   "description": "40 NVIDIA BioNeMo-skills voor biomoleculair onderzoek: structuurvoorspelling, docking, genomica, verfijning en gevolgtrekking van modellen, simulatie en workflowvalidatie.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/nvidia-bionemo-agent-toolkit",
+   "source": "https://github.com/nvidia/skills/tree/d65fcdeb2989641cb4c92e77aa139898a4ae9e4d/plugins/nvidia-bionemo",
+   "verified": true,
+   "installs": 0,
+   "maker": "NVIDIA BioNeMo",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "40 NVIDIA BioNeMo skills for biomolecular research: structure prediction, docking, genomics, model fine-tuning and inference, simulation, and workflow validation."
+  },
+  {
    "id": "marketplace:nvidia-doca",
    "name": "NVIDIA DOCA",
    "origin": "marketplace",
@@ -8406,6 +8616,21 @@
    "about": [],
    "descriptionOriginal": "NVIDIA DOCA skills for developing, deploying, operating, and debugging applications on BlueField DPUs and ConnectX networking devices.",
    "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "marketplace:nvidia-flare",
+   "name": "NVIDIA FLARE",
+   "origin": "marketplace",
+   "description": "NVIDIA FLARE-skills voor federatieve leerconversie, taakdiagnose, federatieve statistieken en Auto-FL-optimalisatie en -rapportage.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/nvidia-flare",
+   "source": "https://github.com/nvidia/skills/tree/d65fcdeb2989641cb4c92e77aa139898a4ae9e4d/plugins/nvidia-nvflare",
+   "verified": true,
+   "installs": 0,
+   "maker": "NVIDIA FLARE Team",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "NVIDIA FLARE skills for federated learning conversion, job diagnosis, federated statistics, and Auto-FL optimization and reporting."
   },
   {
    "id": "marketplace:nvidia-skills",
@@ -9526,8 +9751,8 @@
     ", supporting Now/Next/Later, quarterly themes, and OKR-aligned formats.",
     "Generate tailored stakeholder updates with"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Write feature specs, plan roadmaps, and synthesize user research faster. Keep stakeholders updated and stay ahead of the competitive landscape."
+   "descriptionOriginal": "Write feature specs, plan roadmaps, and synthesize user research faster. Keep stakeholders updated and stay ahead of the competitive landscape.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:product-tracking-skills",
@@ -10232,6 +10457,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:recipe360",
+   "name": "Recipe360",
+   "origin": "marketplace",
+   "description": "Uw AI voert uw gegevensworkflows elke keer op dezelfde manier uit, op elk model, met een record van elke run. Uw gegevens blijven op uw computer staan.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/recipe360",
+   "source": "https://github.com/sebastianarangouribe-coder/recipe360-mcp/tree/2ebc020b2313fbac823b0f7cb5eea0e5c524d43e/plugins/recipe360",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pulso 360 S.A.S.",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Your AI runs your data workflows the same way every time, on any model, with a record of every run. Your data stays on your computer."
+  },
+  {
    "id": "marketplace:reco",
    "name": "Reco",
    "origin": "marketplace",
@@ -10694,21 +10934,6 @@
    "descriptionOriginal": "Prepare for a Salesforce pipeline review. See what's open, what changed and which deal to discuss first. Connect with the included Salesforce server or the CLI, try a sample or use a redacted CSV. The skill only reads, but the Salesforce server can also create, update and delete records your account can edit. Block its write tools to enforce read-only."
   },
   {
-   "id": "marketplace:sales-cloud",
-   "name": "Sales Cloud",
-   "origin": "marketplace",
-   "description": "Verkoopworkflows voor accountmanagers en verkoopleiders, inclusief accountonderzoek, telefoonvoorbereiding, follow-up, pijplijnbeoordeling, prognoses, deal-slippage-scenario's, leadtriage, outreach-opstelling, goedkeuringsafhankelijke Salesforce-updates en nog veel meer. Zowel de plug-in als de Salesforce-connector zijn bètaservices; het gebruik ervan valt onder de [bètavoorwaarden](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Agreements/beta-agreements/Beta-Services-Agreement.pdf).",
-   "category": "Code review & testen",
-   "url": "https://claude.com/marketplace/plugins/sales-cloud",
-   "source": "https://github.com/salesforce/salesforce-skills/tree/80434ffa64fad714c52bb1dc7475783306997ca7/salesforce-for-sales",
-   "verified": true,
-   "installs": 0,
-   "maker": "",
-   "about": [],
-   "descriptionOriginal": "Sales workflows for account executives and sales leaders, including account research, call prep, follow-up, pipeline review, forecasting, deal-slippage scenarios, lead triage, outreach drafting, approval-gated Salesforce updates and much more. Both the plugin and the Salesforce connector are Beta services, their use is governed by the [Beta terms](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/legal/Agreements/beta-agreements/Beta-Services-Agreement.pdf).",
-   "firstSeen": "2000-01-01"
-  },
-  {
    "id": "marketplace:salesforce",
    "name": "Salesforce",
    "origin": "marketplace",
@@ -10720,8 +10945,8 @@
    "installs": 0,
    "maker": "Salesforce, Inc.",
    "about": [],
-   "firstSeen": "2026-12-16",
-   "descriptionOriginal": "The Salesforce in Claude plugin pairs the Salesforce MCP Server with prebuilt skills for sellers, marketers, revenue teams, and B2B commerce teams. Securely access Customer 360 data and Salesforce capabilities in chat: prep for meetings, create campaigns, manage quotes and orders, and place orders for buyers. Customers can also configure and customize with the Salesforce MCP connector. Take action where you already work, all with Salesforce security, permissions, and governance."
+   "descriptionOriginal": "The Salesforce in Claude plugin pairs the Salesforce MCP Server with prebuilt skills for sellers, marketers, revenue teams, and B2B commerce teams. Securely access Customer 360 data and Salesforce capabilities in chat: prep for meetings, create campaigns, manage quotes and orders, and place orders for buyers. Customers can also configure and customize with the Salesforce MCP connector. Take action where you already work, all with Salesforce security, permissions, and governance.",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "marketplace:salesforce-development",
@@ -11037,7 +11262,7 @@
    "id": "marketplace:seo-geo-aeo-optimizer-automations-app",
    "name": "SEO & GEO & AEO Optimizer - Automations.app",
    "origin": "marketplace",
-   "description": "Audit een website-URL met 19 skills voor technische SEO, GEO, AEO, AI-zoekgereedheid en inhoudsstrategie. Controleer robots.txt, sitemaps, indexering, canonicals, sitesnelheid en schema. Controleer backlinks, corrigeer interne links, vind hiaten in zoekwoorden en bouw een inhoudskalender van 90 dagen. Stel artikeloverzichten op, vernieuw pagina's en schrijf directe, op de bron gebaseerde antwoorden. Optionele Poptin-begeleiding helpt bij het vastleggen van leads en het opvolgen van aangemelde abonnees.",
+   "description": "Begin met een gratis website-audit op https://automations.app/seo-optimizer/. Gebruik dan 19 skills voor technische SEO, GEO, AEO en AI-zoekgereedheid. Controleer robots.txt, sitemaps, indexering, canonicals, sitesnelheid en schema. Controleer backlinks, verbeter interne links, plan inhoud, stel artikeloverzichten op en schrijf beknopte, door de bron ondersteunde antwoorden. Optionele Poptin-begeleiding helpt bij het vastleggen van leads en het opvolgen van aangemelde abonnees.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/seo-geo-aeo-optimizer-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/seo-geo-aeo-optimizer-skills",
@@ -11046,7 +11271,7 @@
    "maker": "Automations.app",
    "about": [],
    "firstSeen": "2026-12-14",
-   "descriptionOriginal": "Audit a website URL with 19 skills for technical SEO, GEO, AEO, AI search readiness, and content strategy. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, fix internal linking, find keyword gaps, and build a 90-day content calendar. Draft article briefs, refresh pages, and write direct, source-backed answers. Optional Poptin guidance helps capture leads and follow up with opted-in subscribers."
+   "descriptionOriginal": "Start with a free website audit at https://automations.app/seo-optimizer/. Then use 19 skills for technical SEO, GEO, AEO, and AI search readiness. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, improve internal links, plan content, draft article briefs, and write concise, source-backed answers. Optional Poptin guidance helps capture leads and follow up with opted-in subscribers."
   },
   {
    "id": "marketplace:seo-by-markifact",
@@ -11164,7 +11389,7 @@
    "description": "Genereer een verkenbaar HTML-rapport van het gebruik van Claude Code-sessies (tokens, cache-efficiëntie, subagents, skills en de duurste aanwijzingen) op basis van lokale ~/.claude/projects-transcripties.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/session-report",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5/plugins/session-report",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/session-report",
    "verified": true,
    "installs": 11694,
    "maker": "",
@@ -11251,6 +11476,21 @@
    "descriptionOriginal": "Audit a Shopify store URL to find where shoppers drop off and what to fix first. Ten skills cover Shopify Markets, conversion rate optimization (CRO), product pages, cart and checkout funnels, coupon profitability, gamified and exit-intent popups, signup forms, and email marketing. Draft abandoned-cart and win-back automations, and plan A/B tests that measure sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans."
   },
   {
+   "id": "marketplace:shoptet-sales-cro-skills-automations-app",
+   "name": "Shoptet Sales & CRO Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Tien Shoptet-skills voor winkelaudits, productvarianten, afrekenen en verzending, couponwinstgevendheid, vastleggen van opt-in, levenscyclus-e-mail, Multishop, winkelfeeds en conversietests. De add-on van Poptin is optioneel voor relevante aanmeldingsworkflows.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/shoptet-sales-cro-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/shoptet-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Ten Shoptet skills for storefront audits, product variants, checkout and shipping, coupon profitability, opt-in capture, lifecycle email, Multishop, shopping feeds, and conversion testing. Poptin’s add-on is optional for relevant signup workflows."
+  },
+  {
    "id": "marketplace:sigma",
    "name": "Sigma",
    "origin": "marketplace",
@@ -11302,7 +11542,7 @@
    "description": "Creëer nieuwe skills, verbeter bestaande skills en meet de prestaties van skills. Gebruik dit wanneer gebruikers een skill helemaal opnieuw willen creëren, een bestaande skill willen bijwerken of optimaliseren, evaluaties willen uitvoeren om een skill te testen of de prestaties van skills willen benchmarken met variantieanalyse.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/skill-creator",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5/plugins/skill-creator",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/skill-creator",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -13075,6 +13315,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:video-creation-skills",
+   "name": "Video Creation Skills",
+   "origin": "marketplace",
+   "description": "Branded, gesproken video's gemaakt door Claude: conceptuitleg, productdemo's opgenomen vanuit uw webapp, macOS-app of terminal, tutorials, lanceringsclips en 9:16-beelden, met woordgesynchroniseerde bijschriften. Bouwt eerst uw merkkit op, stemmen standaard met een gratis lokale stem (betaalde stemmen pas nadat u de kosten hebt goedgekeurd), beoordeelt elke video aan de hand van geautomatiseerde kwaliteitspoorten en exporteert MP4's.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/video-creation-skills",
+   "source": "https://github.com/himanshu-sikaria/video-creation-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Himanshu Sikaria",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Branded, narrated videos made by Claude: concept explainers, product demos recorded from your web app, macOS app or terminal, tutorials, launch clips and 9:16 reels, with word-synced captions. Builds your brand kit first, voices with a free local voice by default (paid voices only after you approve the cost), reviews every video against automated quality gates and exports MP4s."
+  },
+  {
    "id": "community:video-downloader",
    "name": "Video Downloader",
    "origin": "community",
@@ -13085,6 +13340,21 @@
    "raw": "https://raw.githubusercontent.com/ComposioHQ/awesome-claude-skills/master/video-downloader/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options."
+  },
+  {
+   "id": "marketplace:video-generator",
+   "name": "Video Generator",
+   "origin": "marketplace",
+   "description": "Geanimeerde tekstkaartstudio: verander een korte briefing in een voltooide MP4 met geanimeerde titelkaarten, accentvormen en overgangen, opgeslagen in uw MegaScenes-bibliotheek. Verticale, liggende of vierkante clips zonder generatief mediamodel.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/video-generator",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/5329f70dde26c0a104a9491f1533f21662a021f5/animated-text-cards",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Animated text card studio: turn a short brief into a finished MP4 with animated title cards, accent shapes and transitions, saved in your MegaScenes library. Vertical, landscape or square clips without a generative media model."
   },
   {
    "id": "marketplace:video-generator-megascenes",
@@ -13128,8 +13398,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-03",
-   "descriptionOriginal": "Video editing, clips, subtitles, transcripts and video search. Answers, summaries and translations come from VideoDB's hosted AI models. The VideoDB server uploads media, creates shareable playback/download links, switches collections between public and private, sends webhook alerts and feedback, and can permanently delete media, collections and analysis data. Processing and GPU sandbox compute use account credits. Desktop screen/audio capture requires a local desktop app on macOS or Windows; it"
+   "descriptionOriginal": "Video editing, clips, subtitles, transcripts and video search. Answers, summaries and translations come from VideoDB's hosted AI models. The VideoDB server uploads media, creates shareable playback/download links, switches collections between public and private, sends webhook alerts and feedback, and can permanently delete media, collections and analysis data. Processing and GPU sandbox compute use account credits. Desktop screen/audio capture requires a local desktop app on macOS or Windows; it",
+   "firstSeen": "2026-12-03"
   },
   {
    "id": "marketplace:videorecompress-studio",
@@ -13195,6 +13465,21 @@
    "about": [],
    "descriptionOriginal": "Vocal remover: split a song from your MegaScenes library into the instrumental and the vocals, two files for karaoke, covers, practice and remixes, or into six stems.",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "marketplace:voice-cleaner",
+   "name": "Voice Cleaner",
+   "origin": "marketplace",
+   "description": "Voice Cleaner: verwijdert achtergrondgeluiden uit de spraak in een audio- of videobestand uit uw MegaScenes-bibliotheek en slaat de opgeschoonde kopie weer op in uw bibliotheek. Bij een video blijft het beeld exact hetzelfde en wordt alleen de soundtrack vervangen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/voice-cleaner",
+   "source": "https://github.com/megascenes-app/claude-plugins/tree/baf4bf910c23f6796489a2a480001364518b224a/voice-cleaner",
+   "verified": true,
+   "installs": 0,
+   "maker": "MegaScenes",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Voice Cleaner: removes background noise from the speech in an audio or video file from your MegaScenes library and saves the cleaned copy back to your library. In a video the picture stays exactly the same and only the sound track is replaced."
   },
   {
    "id": "marketplace:voiceflow",
@@ -13366,6 +13651,21 @@
    "descriptionOriginal": "Discover possibilities you haven't considered: what-if questions and niche assumptions grounded in real-world events."
   },
   {
+   "id": "marketplace:whatagraph-marketing",
+   "name": "Whatagraph Marketing",
+   "origin": "marketplace",
+   "description": "Marketingplaybooks op basis van uw Whatagraph-gegevens: budgettempo, dagelijkse controles, wekelijkse rapporten, accountwijzigingen, beoordelingen van advertentiemateriaal en zoektermen, locatieoverzichten en goedgekeurde campagnebewerkingen in Google Ads, Meta, GA4 en meer dan 50 kanalen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/whatagraph-marketing",
+   "source": "https://github.com/whatagraph/whatagraph-claude-plugin/tree/415fb8d1b8554b7d61d6bfd7662ab7c139bc4c6b/plugins/whatagraph-marketing",
+   "verified": true,
+   "installs": 0,
+   "maker": "Whatagraph",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Marketing playbooks on your Whatagraph data: budget pacing, daily checks, weekly reports, account changes, creative and search-term reviews, location roll-ups and approved campaign edits across Google Ads, Meta, GA4 and 50+ more channels."
+  },
+  {
    "id": "marketplace:whenever",
    "name": "Whenever",
    "origin": "marketplace",
@@ -13491,6 +13791,21 @@
    "about": [],
    "descriptionOriginal": "Audit a Woo (WooCommerce) store URL to find where shoppers drop off. Ten WordPress ecommerce skills cover conversion rate optimization (CRO), product variations, coupon profitability, and shipping and payment troubleshooting for Checkout Blocks and classic checkout. Plan popups, signup forms, email campaigns, and cart recovery, then test which changes drive more sales and profit. Results may recommend a free signup for Poptin’s own service or mention its paid plans.",
    "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "marketplace:woodstitch-human-tts-voice-ai-evals",
+   "name": "Woodstitch — Human TTS & Voice AI Evals",
+   "origin": "marketplace",
+   "description": "Betaalde menselijke luisteraars beoordelen uw tekst-naar-spraak-audio blind: paarsgewijze voorkeur, MOS-, CMOS- of mens-vs-AI-detectie, met betrouwbaarheidsintervallen. Voegt de Woodstitch MCP-tools toe en een skill die weet wanneer en hoe een luistertest moet worden uitgevoerd. Sommige tools werken op uw account: create_eval maakt een onderzoek aan en prijst het (gratis), start_eval besteedt accounttegoed tot aan de offerte die u hebt goedgekeurd, cancel_eval stopt een onderzoek, delete_file verwijdert een geüpload bestand. Geen enkele tool verzendt berichten, publiceert of wijzigt de toegang.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/woodstitch-human-tts-voice-ai-evals",
+   "source": "https://github.com/woodstitch-llc/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Woodstitch LLC",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Paid human listeners judge your text-to-speech audio blind: pairwise preference, MOS, CMOS or human-vs-AI detection, with confidence intervals. Adds the Woodstitch MCP tools and a skill that knows when and how to run a listening test. Some tools act on your account: create_eval creates and prices a study (no charge), start_eval spends account credit up to the quote you approved, cancel_eval stops a study, delete_file deletes an uploaded file. No tool sends messages, publishes, or changes access."
   },
   {
    "id": "marketplace:wordpress-lead-generation-cro-automations-app",
@@ -13958,6 +14273,21 @@
    ],
    "descriptionOriginal": "Zyte Web Data for Claude Code",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:24-automations-app",
+   "name": "카페24 매출·전환율 개선 스킬 - Automations.app",
+   "origin": "marketplace",
+   "description": "Er is een waarde van 24 stuks en een waarde van 10 stuks. 상품 옵션·재고, 주문서·배송, 네이버페이, 쿠폰, 팝업·신청 폼, 이메일, 해외몰과 전환 Controleer de werking. Het apparaat kan niet meer worden gebruikt.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/24-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/cafe24-sales-cro-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "카페24 쇼핑몰의 매출과 전환율을 개선하는 한국어 스킬 10개. 상품 옵션·재고, 주문서·배송, 네이버페이, 쿠폰, 팝업·신청 폼, 이메일, 해외몰과 전환 측정을 점검합니다. 팝틴은 필요한 경우에만 선택 사항으로 안내합니다."
   }
  ],
  "history": [
@@ -14008,7 +14338,7 @@
   "marketplace:ai-adoption",
   "marketplace:mcp-server-dev"
  ],
- "updated": "2026-12-16T07:45:33.925888+00:00",
+ "updated": "2026-12-16T23:11:23.655722+00:00",
  "tonight": {
   "date": "2026-12-16",
   "id": "marketplace:mcp-server-dev",
