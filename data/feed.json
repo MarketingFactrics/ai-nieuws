@@ -1,6 +1,69 @@
 {
  "editions": [
   {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.348",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.348",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+     "published": "2026-12-15T20:07:02+00:00",
+     "summary": "`bijlagen` toegevoegd aan de invoer van `UserPromptSubmit` hooks: de afbeeldingen en documenten die met de prompt worden verzonden, met een bestandspad voor elke afbeelding · Toetsen toegevoegd om tekst te selecteren en koppelingen te openen in volledig schermmodus: `Shift+Left` bij een lege prompt toont een cursor waaruit u kunt selecteren, en `Ctrl+]`...",
+     "bullets": [
+      "'attachments' toegevoegd aan de invoer van 'UserPromptSubmit' hooks: de afbeeldingen en documenten die met de prompt zijn verzonden, met een bestandspad voor elke afbeelding",
+      "Toetsen toegevoegd om tekst te selecteren en links te openen in de modus Volledig scherm: `Shift+Links` bij een lege prompt toont een cursor waaruit u kunt selecteren, en `Ctrl+]` opent de link eronder",
+      "`CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP` toegevoegd: als dit is ingesteld, herstelt `claude -p` een beschadigde `~/.claude.json` van de nieuwste goede back-up in plaats van af te sluiten",
+      "Een waarschuwing toegevoegd op stderr wanneer `claude -p` doorgaat, hoewel een beheerde hook niet kon worden uitgevoerd, een time-out had of een ongeldige JSON retourneerde (op Windows, alleen met tekst...",
+      "Er is een notitieveld toegevoegd aan toestemmingsprompts in de schermlezermodus. Selecteer een optie en druk vervolgens op Tab",
+      "Windows: Een vinkje toegevoegd dat een `rm` van je thuismap weigert, rechtstreeks getypt in een Git Bash-opdracht, maar niet één in een script, `bash -c` of PowerShell",
+      "Probleem opgelost dat sommige HTTP MCP-servers hun tools verloren na een kort netwerkverlies (regressie in 2.1.347)",
+      "Probleem opgelost waarbij elk bericht mislukte op nieuwere modellen achter een gateway of cloudproxy die een nieuwe bètaheader met een 403-naam weigert (regressie in 2.1.347)"
+     ],
+     "titleOriginal": "claude-code v2.1.348",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "kind": "anthropic",
+     "source": "Anthropic",
+     "title": "Een misleidende rekruteringsoperatie verstoren",
+     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+     "published": "2026-12-15T00:00:00+00:00",
+     "summary": "Ons rapport beschrijft hoe Claude werd gebruikt in een operatie om op bedrieglijke wijze buitenlanders te rekruteren voor de Russische oorlog tegen Oekraïne, en hoe wij daarop reageerden.",
+     "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+     "titleOriginal": "Disrupting a deceptive recruitment operation",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Waardoor Claude Science eenvoudiger te gebruiken en te delen is",
+     "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
+     "published": "2026-12-15T00:00:00+00:00",
+     "summary": "Onderzoekers kunnen Claude Science nu gebruiken naast hun andere projecten en tools in Claude.",
+     "image": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share/opengraph-image/og",
+     "titleOriginal": "Making Claude Science easier to use and share",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50906767",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "De Anthropic en OpenAI SDK's hebben mijn Go-binaire grootte met 75 MB vergroot",
+     "url": "https://jo3-l.dev/posts/chonky-sdk/",
+     "published": "2026-12-15T16:19:24+00:00",
+     "summary": "207 punten · 114 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50906767",
+     "score": 207,
+     "titleOriginal": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "items": [
     {
@@ -1530,95 +1593,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-24",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.331",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.331",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-     "published": "2026-11-23T21:34:41+00:00",
-     "summary": "Ondersteuning voor codemodus toegevoegd in terminalsessies op Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry en Claude Platform op AWS · `oidc.groups_jsonpath` toegevoegd aan de Claude apps-gateway, om groepen te lezen uit de overeenkomende items van een lijst met objecten met een kleine...",
-     "bullets": [
-      "Ondersteuning voor codemodus toegevoegd in terminalsessies op Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry en Claude Platform op AWS",
-      "`oidc.groups_jsonpath` toegevoegd aan de Claude apps-gateway, om groepen te lezen uit de overeenkomende vermeldingen van een lijst met objecten met een kleine subset van JSONPath (RFC...",
-      "Een API-connectiviteitssectie toegevoegd aan `claude doctor` die rapporteert of de API kan worden bereikt, met de HTTP-status of de fout, of zegt waarom dit niet het geval was...",
-      "Er is een melding toegevoegd wanneer het spraakdicteren in de tikmodus vanzelf stopt, na 15 seconden zonder herkende spraak of na de limiet van 2 minuten",
-      "`CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION` toegevoegd om te vragen naar niet-gecomprimeerde modelreacties achter een proxy die gecomprimeerde antwoorden afsnijdt; nog niet geadviseerd voor…",
-      "`CLAUDE_GATEWAY_IDP_CONNECT_BY_HOSTNAME=1` toegevoegd voor Claude apps gateways: met `oidc.use_proxy: true` geven aanmeldingsverzoeken de proxy een `https` IdP's...",
-      "`gen_ai.usage.*`, `gen_ai.response.model` en `gen_ai.operation.name` toegevoegd aan `claude_code.llm_request` traceringsreeksen; `gen_ai.usage.input_tokens` omvat…",
-      "'OptionalDependencies' toegevoegd aan plug-inmanifesten: plug-ins die worden geïnstalleerd met de plug-in die ze vermeldt en die op zichzelf kunnen worden uitgeschakeld of verwijderd"
-     ],
-     "titleOriginal": "claude-code v2.1.331",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "De ondernemingsgids voor het beveiligen van codeeragenten",
-     "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
-     "published": "2026-11-23T00:00:00+00:00",
-     "summary": "Hoe beveiligings- en technische leiders de risico's van codeeragenten kunnen beperken en beperken: AI-specifieke risico's, de gelaagde verdediging van Claude Code en centraal afgedwongen beleid.",
-     "image": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents/opengraph-image/og",
-     "titleOriginal": "The enterprise guide to securing coding agents",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:ANcPabMDH14",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Uitleg over Claude’s CRISPR-achtige ontdekking",
-     "url": "https://www.youtube.com/watch?v=ANcPabMDH14",
-     "published": "2026-11-23T20:35:03+00:00",
-     "summary": "CRISPR begon als een vreemd herhalingspatroon in bacterieel DNA dat jaren duurde om uit te leggen. Claude signaleerde onlangs een soortgelijk patroon in viraal DNA. Antropische wetenschappers voeren nu experimenten uit om erachter te komen of het ook maar enigszins werkt.",
-     "image": "https://i.ytimg.com/vi/ANcPabMDH14/hqdefault.jpg",
-     "videoId": "ANcPabMDH14",
-     "titleOriginal": "Explaining Claude’s CRISPR-like discovery",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/introducing-claude-ship",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Maak kennis met Claude Ship",
-     "url": "https://claude.com/resources/articles/introducing-claude-ship",
-     "published": "2026-11-23T00:00:00+00:00",
-     "summary": "Open een pull-aanvraag en ga terug naar het bouwen. Claude kan nu pull-aanvragen beoordelen, repareren en de verzoeken goedkeuren die het beleid van een team toestaat.",
-     "image": "https://claude.com/resources/articles/introducing-claude-ship/opengraph-image/og",
-     "titleOriginal": "Introducing Claude Ship",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:MkeKXJzJo98",
-     "kind": "video",
-     "source": "Matthew Berman",
-     "title": "Antropisch net opgeloste wiskunde… Wat nu?",
-     "url": "https://www.youtube.com/watch?v=MkeKXJzJo98",
-     "published": "2026-11-24T02:30:08+00:00",
-     "summary": "Probeer Grok Bot van SpaceXSI (begint bij $ 30 met X Subscription Premium): https://tinyurl.com/yc4b4ymz Deze video is volledig bewerkt door Scarlet, onze gratis en open source AI-video-editor: https://github.com/Forward-Future/scarlet 3Blue1Brown: https://www.youtube.com/watch?v=zqzk43bSdDI…",
-     "image": "https://i.ytimg.com/vi/MkeKXJzJo98/hqdefault.jpg",
-     "videoId": "MkeKXJzJo98",
-     "titleOriginal": "Anthropic JUST Solved Mathematics… Now what?",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:TqsT28sRag8",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik betaalde Claude $ 1 versus $ 1.000 om een videogame te bouwen",
-     "url": "https://www.youtube.com/watch?v=TqsT28sRag8",
-     "published": "2026-11-23T13:55:10+00:00",
-     "summary": "GRATIS First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=claude-price-ladder&sl=yt_claude-price-ladder Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/TqsT28sRag8/hqdefault.jpg",
-     "videoId": "TqsT28sRag8",
-     "titleOriginal": "I Paid Claude $1 vs $1,000 to Build a Video Game",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -1759,6 +1733,7 @@
     "https://www.anthropic.com/news/developing-computer-use",
     "https://www.anthropic.com/news/developing-nuclear-safeguards-for-ai-through-public-private-partnership",
     "https://www.anthropic.com/news/disrupting-AI-espionage",
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
     "https://www.anthropic.com/news/distillation-defenses",
     "https://www.anthropic.com/news/donate-public-first-action",
     "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
@@ -1847,6 +1822,7 @@
     "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
     "https://www.anthropic.com/news/physical-ai",
     "https://www.anthropic.com/news/policy",
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://www.anthropic.com/news/policy-recap-q4-2023",
     "https://www.anthropic.com/news/position-open-weights-models",
     "https://www.anthropic.com/news/preparing-for-global-elections-in-2024",
@@ -2015,6 +1991,7 @@
     "https://claude.com/resources/articles/claude-platform-on-aws",
     "https://claude.com/resources/articles/claude-powered-artifacts",
     "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
     "https://claude.com/resources/articles/claude-security-now-scans-continuously-and-tracks-fixes",
     "https://claude.com/resources/articles/claude-security-public-beta",
     "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
@@ -2267,6 +2244,7 @@
    "gh:anthropics/claude-code:v2.1.345",
    "gh:anthropics/claude-code:v2.1.346",
    "gh:anthropics/claude-code:v2.1.347",
+   "gh:anthropics/claude-code:v2.1.348",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2373,6 +2351,7 @@
    "hn:50859326",
    "hn:50859956",
    "hn:50899093",
+   "hn:50906767",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2695,6 +2674,7 @@
    "web:https://claude.com/resources/articles/claude-meetings",
    "web:https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
    "web:https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "web:https://claude.com/resources/articles/claude-science-easier-to-use-and-share",
    "web:https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
    "web:https://claude.com/resources/articles/claude-tag-guide-for-startups",
    "web:https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build",
@@ -2772,6 +2752,7 @@
    "web:https://claude.com/resources/articles/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work",
    "web:https://claude.com/resources/articles/workload-authorization-grant",
    "web:https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+   "web:https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "web:https://www.anthropic.com/news/expanding-partnership-gsa",
    "web:https://www.anthropic.com/news/joint-statement-cryptography",
    "web:https://www.anthropic.com/news/physical-ai",
@@ -2986,7 +2967,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-15T12:57:21.297147+00:00"
+  "last_run": "2026-12-16T07:45:07.916008+00:00"
  },
- "generated": "2026-12-15T12:57:21.297147+00:00"
+ "generated": "2026-12-16T07:45:07.916008+00:00"
 }
