@@ -125,6 +125,53 @@
      "videoId": "COi3px3Y33g",
      "titleOriginal": "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)",
      "lang": "nl"
+    },
+    {
+     "id": "gh:anthropics/claude-code:v2.1.352",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code: 2 nieuwe versies (v2.1.351 → v2.1.352)",
+     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+     "published": "2026-12-17T18:35:15+00:00",
+     "summary": "`/code-review --stack` toegevoegd om een branch en die waarop deze is gestapeld in één run te beoordelen, met bevindingen gegroepeerd per branch. Met `--comment` gaat elke bevinding naar... · Ondersteuning toegevoegd in instellingenbestanden voor weiger- en vraagregels voor één parameter van een MCP-tool, zoals `mcp__github__create_pull_request(repo:acme*)` · Beheerde instelling `pluginRedirects` toegevoegd: organisaties kunnen gebruikers van een plug-in verplaatsen naar een gecontroleerde kopie op een marktplaats die zij beheren, waarbij de ingeschakelde status behouden blijft...",
+     "bullets": [
+      "`/code-review --stack` toegevoegd om een branch en die waarop deze is gestapeld in één run te beoordelen, met bevindingen gegroepeerd per branch. Met `--commentaar` gaat elke bevinding naar...",
+      "Ondersteuning toegevoegd in instellingenbestanden voor deny- en ask-regels voor één parameter van een MCP-tool, zoals `mcp__github__create_pull_request(repo:acme*)`",
+      "Beheerde instelling 'pluginRedirects' toegevoegd: organisaties kunnen gebruikers van een plug-in verplaatsen naar een gecontroleerde kopie op een marktplaats die zij beheren, waarbij de ingeschakelde status behouden blijft...",
+      "Tabbladen toegevoegd aan `/diff` voor de repository's van uw sessie, zoals een toegevoegd met `/add-dir`, en `/diff` ondersteuning voor sessies gestart in een map met...",
+      "`sandbox.network.allowLocalPorts` toegevoegd om sandboxopdrachten op macOS verbinding te laten maken met specifieke localhost-poorten",
+      "Snelle modus (`/fast`) toegevoegd aan Claude Models op Google Cloud (beheerd door Anthropic), behalve in Claude Desktop, voor Opus 5.5 en de nieuwste Fable; het valt terug op...",
+      "`OTEL_LOG_TOOL_NAMES` toegevoegd om MCP-, vaardigheids- en plug-innamen te loggen, zonder gereedschapinvoer, in de tool van OpenTelemetry, `skill_activated` en `plugin_loaded` gebeurtenissen",
+      "Rust toegevoegd aan de `/claude-api` skill: in Rust-projecten gebruikt Claude nu de Anthropic SDK voor Rust in plaats van cURL voor te stellen",
+      "Bugfixes en betrouwbaarheidsverbeteringen"
+     ],
+     "titleOriginal": "claude-code: 2 nieuwe versies (v2.1.351 → v2.1.352)",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/how-t-mobile-uses-claude",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Hoe T-Mobile Claude gebruikt om de klantervaring opnieuw vorm te geven",
+     "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+     "published": "2026-12-17T00:00:00+00:00",
+     "summary": "De technici van T-Mobile gebruiken Claude om nieuwe functies sneller naar T-Life te brengen, T-Mix over een paar maanden te lanceren en de hoofdoorzaak van softwareproblemen eerder te vinden.",
+     "image": "https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og",
+     "titleOriginal": "How T-Mobile uses Claude to reimagine the customer experience",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:mY9lemOtqmU",
+     "kind": "video-official",
+     "source": "Anthropic",
+     "title": "Het laatste nieuws van ons biologieteam",
+     "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+     "published": "2026-12-17T17:24:23+00:00",
+     "summary": "Sinds we onze laatste aflevering hebben opgenomen, is het werk van ons biologieteam met Claude in een stroomversnelling gekomen. Onze producer sprak met het team voorafgaand aan een grote aankondiging. Wat wil je weten over AI? Stuur uw vragen naar podcast@anthropic.com.…",
+     "image": "https://i.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
+     "videoId": "mY9lemOtqmU",
+     "titleOriginal": "The latest from our biology team",
+     "lang": "nl"
     }
    ]
   },
@@ -1627,100 +1674,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-25",
-   "items": [
-    {
-     "id": "web:https://claude.com/resources/articles/install-as-app",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Verander artefacten in Mac- en Windows-apps",
-     "url": "https://claude.com/resources/articles/install-as-app",
-     "published": "2026-11-24T00:00:00+00:00",
-     "summary": "Open de artefacten die u elke dag gebruikt, zoals elke andere app, en laat ze meer doen op uw computer. Uitrol als bètaversie in Claude voor Mac en Windows.",
-     "image": "https://claude.com/resources/articles/install-as-app/opengraph-image/og",
-     "titleOriginal": "Turn artifacts into Mac and Windows apps",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "MCP-servers kunnen nu skills verzenden, taken uitvoeren en meer met Claude",
-     "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-     "published": "2026-11-24T00:00:00+00:00",
-     "summary": "Skills via MCP bevinden zich in de publieke bètafase in Claude, dus MCP-servers kunnen naast hun tools ook skills verzenden. Taken en elicitatie zijn nu algemeen beschikbaar en bestandsuploads worden binnenkort uitgerold.",
-     "image": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more/opengraph-image/og",
-     "titleOriginal": "MCP servers can now ship skills, run tasks, and more with Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:8Aoq6mJeAXI",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Lessen van bouwagenten op het Claude Platform",
-     "url": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
-     "published": "2026-11-24T17:01:50+00:00",
-     "summary": "Anthropic bouwde de infrastructuur achter Claude Managed Agents drie keer voordat hij er een platform voor klanten van maakte. Jess Yan (Product Manager, Claude Managed Agents), Michael Cohen (lid van de technische staf, Claude Managed Agents) en Lance Martin (lid van de technische…",
-     "image": "https://i.ytimg.com/vi/8Aoq6mJeAXI/hqdefault.jpg",
-     "videoId": "8Aoq6mJeAXI",
-     "titleOriginal": "Lessons from building agents on the Claude Platform",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50627836",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic breekt onder de IPO-prijs van $ 83",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-     "published": "2026-11-24T13:23:47+00:00",
-     "summary": "332 punten · 661 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50627836",
-     "score": 332,
-     "titleOriginal": "Anthropic breaks below $83 IPO price",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50630809",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Vraag het aan HN: Anthropic beschuldigt mijn bedrijf van distilleren. Hoe kan ik bewijzen dat ik dat niet ben?",
-     "url": "https://news.ycombinator.com/item?id=50630809",
-     "published": "2026-11-24T16:45:44+00:00",
-     "summary": "220 punten · 163 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50630809",
-     "score": 220,
-     "titleOriginal": "Ask HN: Anthropic is accusing my company of distilling. How can I prove I'm not?",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:O_-QoxNBDX0",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Claude Artefacts heeft zojuist een enorme upgrade gekregen",
-     "url": "https://www.youtube.com/watch?v=O_-QoxNBDX0",
-     "published": "2026-11-25T00:23:51+00:00",
-     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-artifacts-apps&sl=yt_claude-artifacts-apps Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/O_-QoxNBDX0/hqdefault.jpg",
-     "videoId": "O_-QoxNBDX0",
-     "titleOriginal": "Claude Artifacts Just Got a Huge Upgrade",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:80fV5H-Wc_4",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Claude Code heeft zojuist stilletjes een goedkopere modus uitgebracht",
-     "url": "https://www.youtube.com/watch?v=80fV5H-Wc_4",
-     "published": "2026-11-24T13:48:56+00:00",
-     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-code-code-mode&sl=yt_claude-code-code-mode Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/80fV5H-Wc_4/hqdefault.jpg",
-     "videoId": "80fV5H-Wc_4",
-     "titleOriginal": "Claude Code Just Silently Released a Cheaper Mode",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2215,6 +2168,8 @@
     "https://claude.com/resources/articles/how-our-partners-are-putting-opus-to-work-for-cybersecurity",
     "https://claude.com/resources/articles/how-outtake-built-a-cyber-investigator-on-claude",
     "https://claude.com/resources/articles/how-people-are-using-claude-cowork",
+    "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+    "https://claude.com/resources/articles/how-teams-evaluate-new-models",
     "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
     "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
     "https://claude.com/resources/articles/how-to-configure-hooks",
@@ -2264,6 +2219,7 @@
     "https://claude.com/resources/articles/new-in-claude-managed-agents",
     "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
     "https://claude.com/resources/articles/observability-for-developers-building-connectors",
+    "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
     "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development",
     "https://claude.com/resources/articles/optimize-code-performance-quickly",
     "https://claude.com/resources/articles/opus-4-6-finance",
@@ -2295,6 +2251,7 @@
     "https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform",
     "https://claude.com/resources/articles/subagents-in-claude-code",
     "https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+    "https://claude.com/resources/articles/talk-instead-of-type",
     "https://claude.com/resources/articles/team-plan-and-ios",
     "https://claude.com/resources/articles/the-advisor-strategy",
     "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
@@ -2302,6 +2259,7 @@
     "https://claude.com/resources/articles/the-claude-cowork-product-guide",
     "https://claude.com/resources/articles/the-founders-playbook",
     "https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
+    "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
     "https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode",
     "https://claude.com/resources/articles/token-saving-updates",
     "https://claude.com/resources/articles/tool-use-ga",
@@ -2379,6 +2337,8 @@
    "gh:anthropics/claude-code:v2.1.348",
    "gh:anthropics/claude-code:v2.1.349",
    "gh:anthropics/claude-code:v2.1.350",
+   "gh:anthropics/claude-code:v2.1.351",
+   "gh:anthropics/claude-code:v2.1.352",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2488,6 +2448,9 @@
    "hn:50906767",
    "hn:50922761",
    "hn:50924467",
+   "hn:50927814",
+   "hn:50930674",
+   "hn:50938868",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2822,6 +2785,8 @@
    "web:https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
    "web:https://claude.com/resources/articles/how-anthropics-marketing-operations-team-uses-claude-to-automate-reporting-and-campaign-builds",
    "web:https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
+   "web:https://claude.com/resources/articles/how-t-mobile-uses-claude",
+   "web:https://claude.com/resources/articles/how-teams-evaluate-new-models",
    "web:https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
    "web:https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
    "web:https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
@@ -2842,6 +2807,7 @@
    "web:https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
    "web:https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
    "web:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+   "web:https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
    "web:https://claude.com/resources/articles/organization-skills-and-directory",
    "web:https://claude.com/resources/articles/preparing-your-security-program-for-ai-accelerated-offense",
    "web:https://claude.com/resources/articles/preview-review-and-merge-with-claude-code",
@@ -2871,6 +2837,7 @@
    "web:https://claude.com/resources/articles/structured-outputs-on-the-claude-developer-platform",
    "web:https://claude.com/resources/articles/subagents-in-claude-code",
    "web:https://claude.com/resources/articles/t-rowe-price-brings-more-of-claude-to-its-investment-process",
+   "web:https://claude.com/resources/articles/talk-instead-of-type",
    "web:https://claude.com/resources/articles/team-plan-and-ios",
    "web:https://claude.com/resources/articles/the-advisor-strategy",
    "web:https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
@@ -2878,6 +2845,7 @@
    "web:https://claude.com/resources/articles/the-claude-cowork-product-guide",
    "web:https://claude.com/resources/articles/the-founders-playbook",
    "web:https://claude.com/resources/articles/the-full-claude-desktop-experience-on-aws-google-cloud-and-microsoft-foundry",
+   "web:https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
    "web:https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode",
    "web:https://claude.com/resources/articles/token-saving-updates",
    "web:https://claude.com/resources/articles/tool-use-ga",
@@ -2921,10 +2889,12 @@
    "yt:-K91f75tYjU",
    "yt:-OH1y7CjIew",
    "yt:0Ft9GM1_Ao8",
+   "yt:0GFJIq8QNbY",
    "yt:0RF9ml43ups",
    "yt:0XQele28q0w",
    "yt:0vH2F5fSEbI",
    "yt:1I5ty4lQl2c",
+   "yt:1tyywaRhWck",
    "yt:2JkwwF5GUXo",
    "yt:2TM8W66NI_8",
    "yt:2_z9c-6AOSc",
@@ -3026,6 +2996,7 @@
    "yt:UxJZrCFzTHY",
    "yt:V0PzEBcnAdk",
    "yt:VXTpCssys10",
+   "yt:Vqa1avJhcUI",
    "yt:Vyf_xvsn4Os",
    "yt:WPWZ8tqrd3Y",
    "yt:Wbb5g_fJ9Pg",
@@ -3078,6 +3049,7 @@
    "yt:kJA3fQnntpY",
    "yt:kSo_1IqhLjQ",
    "yt:kYJO0y8fVTA",
+   "yt:mY9lemOtqmU",
    "yt:n9WfoNW2XnE",
    "yt:nJMwXtD56mA",
    "yt:o4A03TVuadg",
@@ -3115,7 +3087,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-16T23:10:51.061537+00:00"
+  "last_run": "2026-12-17T20:42:15.132068+00:00"
  },
- "generated": "2026-12-16T23:10:51.061537+00:00"
+ "generated": "2026-12-17T20:42:15.132068+00:00"
 }
