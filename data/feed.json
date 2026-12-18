@@ -1,6 +1,82 @@
 {
  "editions": [
   {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.353",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.353",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+     "published": "2026-12-18T20:34:55+00:00",
+     "summary": "Skills van MCP-servers zijn nu algemeen beschikbaar · `earlier_results` toegevoegd aan `claude -p --output-format json`: de antwoorden van eerdere beurten, wanneer het achtergrondwerk een nieuwe beurt begint · `ctrl+x d` toegevoegd om een geblokkeerde site of opdracht te weigeren en door te gaan naar de volgende prompt",
+     "bullets": [
+      "Skills van MCP-servers zijn nu algemeen beschikbaar",
+      "`earlier_results` toegevoegd aan `claude -p --output-format json`: de antwoorden van eerdere beurten, wanneer achtergrondwerk een nieuwe beurt begint",
+      "`ctrl+x d` toegevoegd om een geblokkeerde site of opdracht te weigeren en door te gaan naar de volgende prompt",
+      "Afbeeldingsminiaturen toegevoegd aan de transcriptie op volledig scherm in Ghostty en Kitty, behalve bij externe providers; klik om te vergroten, of stel in...",
+      "Knopinfo toegevoegd die het adres van een link toont wanneer de muisaanwijzer op volledig scherm wordt geplaatst, behalve bij externe providers",
+      "Een handaanwijzer toegevoegd over knoppen en links op volledig scherm in Ghostty, Kitty en Foot, behalve bij externe providers",
+      "Waarschuwingen voor pensionering toegevoegd voor Claude Opus 4.1, die op 8 januari 2027 met pensioen gaat op Bedrock en op 14 september 2026 met pensioen gaat op Vertex; gebruik `/model` om…",
+      "Een Claude in Chrome-sectie toegevoegd aan 'claude doctor' die laat zien wanneer het beleid van uw organisatie dit uitschakelt en de beleidssleutel een naam geeft"
+     ],
+     "titleOriginal": "claude-code v2.1.353",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Morgan Stanley werkt samen met Claude",
+     "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+     "published": "2026-12-18T00:00:00+00:00",
+     "summary": "Morgan Stanley werkte samen met Anthropic om agenten te creëren die informatie opsporen en uitzonderingen onderzoeken, waardoor financiële en fondsspecialisten meer tijd krijgen voor werk waarvoor hun oordeelsvermogen vereist is.",
+     "image": "https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og",
+     "titleOriginal": "Morgan Stanley works with Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:H7RaHot-U7s",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Agenten runnen via Uber",
+     "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
+     "published": "2026-12-18T18:00:26+00:00",
+     "summary": "Uber verzendt 65.000 diffs per week, en een AI-recensent ziet 90% daarvan. CTO Praveen Neppalli Naga vertelt Boris Cherny hoe Uber daar terecht is gekomen: het begon met een paar kleine experimenten, liet de beste ingenieurs anderen coachen en koppelde elke taak aan het juiste Claude-model. 0:00 Uber-beoordelingen…",
+     "image": "https://i.ytimg.com/vi/H7RaHot-U7s/hqdefault.jpg",
+     "videoId": "H7RaHot-U7s",
+     "titleOriginal": "Running agents across Uber",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Salesforce’s Meir Amiel over waarom waarborgen thuishoren in de architectuur",
+     "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+     "published": "2026-12-18T00:00:00+00:00",
+     "summary": "De Chief Trust and Infrastructure Officer van Salesforce over de vragen die beveiligingsleiders moeten stellen voordat ze frontier AI gaan gebruiken.",
+     "image": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og",
+     "titleOriginal": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50953345",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "De rateltaal van Anthropic",
+     "url": "https://github.com/anthropics/rattle",
+     "published": "2026-12-18T16:15:01+00:00",
+     "summary": "403 punten · 290 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50953345",
+     "score": 403,
+     "titleOriginal": "Anthropic's Rattle Language",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "items": [
     {
@@ -1596,84 +1672,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-26",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.332",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.332",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-     "published": "2026-11-25T01:32:14+00:00",
-     "summary": "Skills toegevoegd van MCP-servers (bèta). Ze worden weergegeven als `server:skill` in het `/` menu; andere skills behouden hun naam · Een 'PreSkillShellCommand' hook-gebeurtenis toegevoegd die de inline shell-opdrachten van een skill of commando kan weigeren terwijl deze wordt geladen; op 2.1.331 en ouder, een instellingenbestand met de naam… ·…",
-     "bullets": [
-      "Skills toegevoegd van MCP-servers (bèta). Ze worden weergegeven als `server:skill` in het `/` menu; andere skills behouden hun naam",
-      "Een `PreSkillShellCommand` hook-gebeurtenis toegevoegd die de inline shell-opdrachten van een skill of commando kan weigeren terwijl deze wordt geladen; op 2.1.331 en ouder, een instellingenbestand met de naam ...",
-      "\"Altijd bezorgen\" toegevoegd aan de prompt voor vastgehouden berichten uit andere sessies",
-      "Een voettekstregel toegevoegd die blijft staan zolang een gemarkeerd bericht uw sessie op een ander model heeft, totdat u er een kiest met `/model`",
-      "Een OpenTelemetry `assistant_response`-gebeurtenis toegevoegd voor tekst die Claude verzendt via SendUserMessage of de berichtentool van Cowork, wanneer het loggen van reacties is ingeschakeld",
-      "Een waarschuwing toegevoegd op het tabblad Code van VS Code en Desktop wanneer een deel van een sessie niet kon worden opgeslagen, waarin wordt aangegeven hoe dit kan worden opgeslagen met `/compact`",
-      "Er is een melding toegevoegd op het tabblad Code van VS Code en Desktop wanneer de eerdere berichten van een hervatte sessie niet waren geladen, zoals de terminal al laat zien",
-      "Uw toegangsniveau voor het Cyber Verificatieprogramma is toegevoegd aan de opstartkop, naast de modelnaam wanneer uw niveau van toepassing is op dat model en u bent aangemeld met een..."
-     ],
-     "titleOriginal": "claude-code v2.1.332",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50648050",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Veel kortere versie van GRH Lean-verificatie van Anthropic",
-     "url": "https://github.com/lsernau/grh-lean",
-     "published": "2026-11-25T21:48:10+00:00",
-     "summary": "218 punten · 98 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50648050",
-     "score": 218,
-     "titleOriginal": "Much shorter version of GRH Lean verification from Anthropic",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:Mrl_jKJ3VtA",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik heb 9 manieren getest om Claude Code gratis te gebruiken",
-     "url": "https://www.youtube.com/watch?v=Mrl_jKJ3VtA",
-     "published": "2026-11-25T21:48:24+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/Mrl_jKJ3VtA/hqdefault.jpg",
-     "videoId": "Mrl_jKJ3VtA",
-     "titleOriginal": "I Tested 9 Ways to Use Claude Code for Free",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50634426",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Lancering HN: Versine (YC F26) – MCP om geld te verzenden en te ontvangen",
-     "url": "https://news.ycombinator.com/item?id=50634426",
-     "published": "2026-11-24T20:44:15+00:00",
-     "summary": "103 punten · 101 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50634426",
-     "score": 103,
-     "titleOriginal": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:YHRCFtHD5yo",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik heb 9 manieren getest om Claude Code gratis te gebruiken (3 zijn de moeite waard)",
-     "url": "https://www.youtube.com/watch?v=YHRCFtHD5yo",
-     "published": "2026-11-25T18:52:36+00:00",
-     "summary": "Hostinger VPS-code NATEHERK voor 10% korting op jaarabonnementen: https://hostinger.com/nateherk10 GRATIS installatiehandleiding: https://www.skool.com/ai-automation-society/about?el=claude-code-free&hcategory=youtube-videos&utm_campaign=free-group Mijn tools💻 GRATIS MAAND voice-to-text:…",
-     "image": "https://i.ytimg.com/vi/YHRCFtHD5yo/hqdefault.jpg",
-     "videoId": "YHRCFtHD5yo",
-     "titleOriginal": "I Tested 9 Ways to Use Claude Code for Free (3 are worth it)",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -1902,7 +1900,6 @@
     "https://www.anthropic.com/news/partnering-with-scale",
     "https://www.anthropic.com/news/partnerships",
     "https://www.anthropic.com/news/paul-smith-to-join-anthropic",
-    "https://www.anthropic.com/news/physical-ai",
     "https://www.anthropic.com/news/policy",
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://www.anthropic.com/news/policy-recap-q4-2023",
@@ -2213,6 +2210,7 @@
     "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
     "https://claude.com/resources/articles/millennium-and-anthropic-are-building-a-digital-risk-analyst-with-claude",
     "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+    "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
     "https://claude.com/resources/articles/multi-agent-coordination-patterns",
     "https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
     "https://claude.com/resources/articles/new-guide-deploying-claude-across-the-enterprise-with-claude-cowork",
@@ -2238,10 +2236,12 @@
     "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
     "https://claude.com/resources/articles/running-an-ai-native-engineering-org",
     "https://claude.com/resources/articles/salesforce-in-claude",
+    "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
     "https://claude.com/resources/articles/scaling-agentic-coding",
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
     "https://claude.com/resources/articles/self-serve-enterprise",
     "https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+    "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
     "https://claude.com/resources/articles/sheets-whiteboards-data",
     "https://claude.com/resources/articles/skills",
     "https://claude.com/resources/articles/skills-explained",
@@ -2339,6 +2339,7 @@
    "gh:anthropics/claude-code:v2.1.350",
    "gh:anthropics/claude-code:v2.1.351",
    "gh:anthropics/claude-code:v2.1.352",
+   "gh:anthropics/claude-code:v2.1.353",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2451,6 +2452,7 @@
    "hn:50927814",
    "hn:50930674",
    "hn:50938868",
+   "hn:50953345",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2805,6 +2807,7 @@
    "web:https://claude.com/resources/articles/message-threads",
    "web:https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
    "web:https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
+   "web:https://claude.com/resources/articles/morgan-stanley-works-with-claude",
    "web:https://claude.com/resources/articles/new-agents-and-products-claude-marketplace",
    "web:https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
    "web:https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
@@ -2824,10 +2827,12 @@
    "web:https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
    "web:https://claude.com/resources/articles/running-an-ai-native-engineering-org",
    "web:https://claude.com/resources/articles/salesforce-in-claude",
+   "web:https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
    "web:https://claude.com/resources/articles/scaling-agentic-coding",
    "web:https://claude.com/resources/articles/self-hosted-claude-managed-agents",
    "web:https://claude.com/resources/articles/self-serve-enterprise",
    "web:https://claude.com/resources/articles/self-service-data-analytics-in-slack-how-anthropic-deploys-claude-tag-for-ad-hoc-questions",
+   "web:https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
    "web:https://claude.com/resources/articles/sheets-whiteboards-data",
    "web:https://claude.com/resources/articles/skills",
    "web:https://claude.com/resources/articles/skills-explained",
@@ -2954,6 +2959,7 @@
    "yt:Gydc63v6a5I",
    "yt:H2nWsau3ItE",
    "yt:H7KruLVX2Rk",
+   "yt:H7RaHot-U7s",
    "yt:I0Fasi1-teQ",
    "yt:I2uKGtp57r8",
    "yt:ICGS7LlRfpI",
@@ -3087,7 +3093,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-17T20:42:15.132068+00:00"
+  "last_run": "2026-12-18T20:44:06.132992+00:00"
  },
- "generated": "2026-12-17T20:42:15.132068+00:00"
+ "generated": "2026-12-18T20:44:06.132992+00:00"
 }
