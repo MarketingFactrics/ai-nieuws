@@ -1,6 +1,63 @@
 {
  "editions": [
   {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "id": "hn:50965083",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Antropisch wordt een van de grootste bedreigingen voor de wetenschappelijke vrijheid",
+     "url": "https://twitter.com/mark_k/status/2134189805395120497",
+     "published": "2026-12-19T14:06:24+00:00",
+     "summary": "1276 punten · 502 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50965083",
+     "score": 1276,
+     "titleOriginal": "Anthropic is becoming one of the greatest threats to scientific freedom",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50966598",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "MIT + GEEN CLAUDE-licentie (MITNC-1.0)",
+     "url": "https://github.com/the-shop/mitnc",
+     "published": "2026-12-19T16:14:51+00:00",
+     "summary": "1047 punten · 283 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50966598",
+     "score": 1047,
+     "titleOriginal": "MIT + NO CLAUDE License (MITNC-1.0)",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:9WxDKVf3DWY",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Ik smeek je om Claude's nieuwe projecten te gaan gebruiken",
+     "url": "https://www.youtube.com/watch?v=9WxDKVf3DWY",
+     "published": "2026-12-19T16:06:53+00:00",
+     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=claude-projects&sl=yt_claude-projects Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
+     "image": "https://i.ytimg.com/vi/9WxDKVf3DWY/hqdefault.jpg",
+     "videoId": "9WxDKVf3DWY",
+     "titleOriginal": "I'm Begging You To Start Using Claude's New Projects",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:p6BOTeBdMWQ",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Ik vroeg de oprichter van n8n of ze in paniek raakten vanwege Claude Code",
+     "url": "https://www.youtube.com/watch?v=p6BOTeBdMWQ",
+     "published": "2026-12-19T12:00:05+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/p6BOTeBdMWQ/hqdefault.jpg",
+     "videoId": "p6BOTeBdMWQ",
+     "titleOriginal": "I asked n8n's founder if they panicked because of Claude Code",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "items": [
     {
@@ -1656,22 +1713,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-27",
-   "items": [
-    {
-     "id": "simon:https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-     "kind": "simon",
-     "source": "Simon Willison",
-     "title": "Citaat van Jack Despain Zhou",
-     "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-     "published": "2026-11-26T15:09:31+00:00",
-     "summary": "Een van de vele reeds bestaande effecten van AI is een grote de-individualisering. Ik open een YouTube-video en ik hoor Claude. Ik zit in een conferentiepresentatie en ik hoor Claude. Ik open mijn e-mailinbox en vind pitches en artikelen van ogenschijnlijk serieuze mensen met…",
-     "titleOriginal": "Quoting Jack Despain Zhou",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -1833,6 +1874,7 @@
     "https://www.anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services",
     "https://www.anthropic.com/news/expanding-partnership-gsa",
     "https://www.anthropic.com/news/expanding-project-glasswing",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://www.anthropic.com/news/expanding-support-for-scientists",
     "https://www.anthropic.com/news/fable-mythos-access",
     "https://www.anthropic.com/news/fable-safeguards-jailbreak-framework",
@@ -2453,6 +2495,11 @@
    "hn:50930674",
    "hn:50938868",
    "hn:50953345",
+   "hn:50958822",
+   "hn:50964854",
+   "hn:50965083",
+   "hn:50966598",
+   "hn:50968353",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2866,6 +2913,7 @@
    "web:https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
    "web:https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "web:https://www.anthropic.com/news/expanding-partnership-gsa",
+   "web:https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "web:https://www.anthropic.com/news/joint-statement-cryptography",
    "web:https://www.anthropic.com/news/model-hardware-standard-arm",
    "web:https://www.anthropic.com/news/physical-ai",
@@ -2925,6 +2973,7 @@
    "yt:8ccw0DznyRQ",
    "yt:8nh1dcH4uJU",
    "yt:9GtcbnmldcY",
+   "yt:9WxDKVf3DWY",
    "yt:9gZXj1dqp40",
    "yt:A5SfzBD6M3o",
    "yt:ANcPabMDH14",
@@ -3064,6 +3113,7 @@
    "yt:oiGL80JVD80",
    "yt:omihvjf0A2k",
    "yt:p2xvJAbF-i4",
+   "yt:p6BOTeBdMWQ",
    "yt:pjYntsza2FA",
    "yt:pswPMk4qqr4",
    "yt:qLA1x2ytak8",
@@ -3093,7 +3143,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-18T20:44:06.132992+00:00"
+  "last_run": "2026-12-19T19:55:35.628977+00:00"
  },
- "generated": "2026-12-18T20:44:06.132992+00:00"
+ "generated": "2026-12-19T19:55:35.628977+00:00"
 }
