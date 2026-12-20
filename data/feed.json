@@ -1,6 +1,50 @@
 {
  "editions": [
   {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "id": "hn:50976255",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Blokkeer antropisch verkeer van uw websites",
+     "url": "https://github.com/LEXUGE/robotic",
+     "published": "2026-12-20T12:37:23+00:00",
+     "summary": "1226 punten · 515 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50976255",
+     "score": 1226,
+     "titleOriginal": "Block Anthropic traffic from your websites",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50971112",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Betaal geen Claude API-tarieven",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+     "published": "2026-12-19T22:47:07+00:00",
+     "summary": "945 punten · 423 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50971112",
+     "score": 945,
+     "titleOriginal": "Don't pay Claude API rates",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:Z3VhrZJ2M3Q",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Twee twintigjarigen bouwen robots om bossen te herplanten",
+     "url": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+     "published": "2026-12-20T15:00:32+00:00",
+     "summary": "In Portugal werken Marta en Sebastião samen met Claude aan de bouw van Trovador, een robot die is ontworpen om moeilijk bereikbare terreinen te beklimmen en bomen te planten waar bossen zijn verbrand. Meer informatie: https://trovador.eu",
+     "image": "https://i.ytimg.com/vi/Z3VhrZJ2M3Q/hqdefault.jpg",
+     "videoId": "Z3VhrZJ2M3Q",
+     "titleOriginal": "Two 20-year-olds are building robots to replant forests",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "items": [
     {
@@ -1619,100 +1663,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-28",
-   "items": [
-    {
-     "id": "hn:50664325",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Claude saboteert ML-onderzoekstaken?",
-     "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-     "published": "2026-11-27T08:28:08+00:00",
-     "summary": "558 punten · 279 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50664325",
-     "score": 558,
-     "titleOriginal": "Claude sabotaging ML research tasks?",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50662933",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "\"Wat is de fursona van Claude?\" en andere vragen",
-     "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-     "published": "2026-11-27T04:56:18+00:00",
-     "summary": "182 punten · 165 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50662933",
-     "score": 182,
-     "titleOriginal": "\"What's Claude's fursona?\" and other questions",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:9gZXj1dqp40",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik heb een gezichtsloze Instagram ontwikkeld met Claude (echte resultaten)",
-     "url": "https://www.youtube.com/watch?v=9gZXj1dqp40",
-     "published": "2026-11-27T13:50:49+00:00",
-     "summary": "Code NATE30 voor 30% KORTING op Blotato: https://blotato.com/?ref=nate GRATIS Eerste Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=blotato-instagram&sl=yt_blotato-instagram Mijn GRATIS bronnen:…",
-     "image": "https://i.ytimg.com/vi/9gZXj1dqp40/hqdefault.jpg",
-     "videoId": "9gZXj1dqp40",
-     "titleOriginal": "I Grew a Faceless Instagram With Claude (Real Results)",
-     "lang": "nl"
-    },
-    {
-     "id": "simon:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "kind": "simon",
-     "source": "Simon Willison",
-     "title": "Codegestuurde AI-illustraties zijn nuttiger dan afbeeldingen van speciale afbeeldingsmodellen",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-     "published": "2026-11-28T17:45:40+00:00",
-     "summary": "Een interessante trend bij grensverleggende LLM's die in de tweede helft van 2026 zijn uitgebracht, is dat ze doorgaans veel beter zijn in visueel redeneren en creatief 'ontwerp' dan hun voorgangers. Als je deze tekstuitvoermodellen vraagt om een 2D-afbeelding te maken (of een 3D-model, zoals hier eerder besproken…",
-     "titleOriginal": "Code-driven AI illustrations are more useful than images from dedicated image models",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50676390",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Verandert taakframing de manier waarop Claude Code werkt? Een voorbereidende studie",
-     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-     "published": "2026-11-28T10:37:40+00:00",
-     "summary": "864 punten · 305 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50676390",
-     "score": 864,
-     "titleOriginal": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:DfrKr4d8IRA",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik heb 100 keer geprobeerd Claude Rogue te laten gaan...",
-     "url": "https://www.youtube.com/watch?v=DfrKr4d8IRA",
-     "published": "2026-11-28T19:17:10+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/DfrKr4d8IRA/hqdefault.jpg",
-     "videoId": "DfrKr4d8IRA",
-     "titleOriginal": "I Tried to Make Claude Go Rogue 100 Times...",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:5Yco9lHkNG8",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik heb 100 keer geprobeerd Claude Rogue te laten gaan",
-     "url": "https://www.youtube.com/watch?v=5Yco9lHkNG8",
-     "published": "2026-11-28T16:19:30+00:00",
-     "summary": "Mijn GRATIS bronnen: https://www.skool.com/ai-automation-society/new-video-i-tried-to-make-claude-go-rogue-100-times?p=b9bea10b&el=claude-rogue-100&hcategory=youtube-videos&utm_campaign=free-group Hoe ik een AI-bureau opbouwde van 0 tot meer dan geprobeerd miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/5Yco9lHkNG8/hqdefault.jpg",
-     "videoId": "5Yco9lHkNG8",
-     "titleOriginal": "I Tried to Make Claude Go Rogue 100 Times",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2496,10 +2446,14 @@
    "hn:50938868",
    "hn:50953345",
    "hn:50958822",
+   "hn:50964415",
    "hn:50964854",
    "hn:50965083",
    "hn:50966598",
    "hn:50968353",
+   "hn:50970379",
+   "hn:50971112",
+   "hn:50976255",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -3017,6 +2971,7 @@
    "yt:JDsFHmq9hlA",
    "yt:JFoMJ17MOOA",
    "yt:K2IxihMHFZ8",
+   "yt:KM40iaIkzPY",
    "yt:MkeKXJzJo98",
    "yt:MnW6mm_dHpM",
    "yt:Mrl_jKJ3VtA",
@@ -3065,6 +3020,7 @@
    "yt:YHRCFtHD5yo",
    "yt:YUYeHMsqbmY",
    "yt:YewAJPawE7I",
+   "yt:Z3VhrZJ2M3Q",
    "yt:Z8ZEPCJ1wMk",
    "yt:ZI-ptTg3tDE",
    "yt:_T-8fcJO9K8",
@@ -3143,7 +3099,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-19T19:55:35.628977+00:00"
+  "last_run": "2026-12-20T20:14:27.092705+00:00"
  },
- "generated": "2026-12-19T19:55:35.628977+00:00"
+ "generated": "2026-12-20T20:14:27.092705+00:00"
 }
