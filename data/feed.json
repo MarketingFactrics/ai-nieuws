@@ -1,6 +1,134 @@
 {
  "editions": [
   {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.354",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.354",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+     "published": "2026-12-21T19:35:06+00:00",
+     "summary": "Claude Opus 5.6 (`claude-opus-5-6`) toegevoegd, nu het standaard Opus-model op de meeste abonnementen en providers - 1M context, $4/$20 per Mtok · Claude Sonnet 5.6 (`claude-sonnet-5-6`) toegevoegd, nu het standaard Sonnet-model op de meeste abonnementen en providers - 1M context, $2/$10 per Mtok · Opus gewijzigd...",
+     "bullets": [
+      "Claude Opus 5.6 (`claude-opus-5-6`) toegevoegd, nu het standaard Opus-model op de meeste abonnementen en providers – 1M-context, $4/$20 per Mtok",
+      "Claude Sonnet 5.6 (`claude-sonnet-5-6`) toegevoegd, nu het standaard Sonnet-model op de meeste abonnementen en providers - 1M-context, $2/$10 per Mtok",
+      "Opus 5.5- en Sonnet 5.5-keuzes gewijzigd die in uw account zijn opgeslagen, om naar 5.6 te gaan (op Enterprise, zodra een beheerder dit toestaat); model-ID's in de instellingen blijven behouden. Om terug te gaan,…",
+      "Gewijzigde poging om op medium te beginnen op Opus 5.6 en Sonnet 5.6: een niveau- of auto-compact venster dat je hebt bewaard voor Opus 5.5 of Sonnet 5.5 wordt niet overgedragen. Stel het in…",
+      "Bij Enterprise-abonnementen zijn Opus 5.6 en Sonnet 5.6 in eerste instantie uitgeschakeld en kan een beheerder deze inschakelen. `opus`, `sonnet` en 5,5 opgeslagen keuzes, gebruik ze dan; de standaard…",
+      "Opus 5.6 en Sonnet 5.6 zijn nog niet beschikbaar op Amazon Bedrock's Mantle-eindpunt (\"bedrock-mantle\")",
+      "Snelle modus toegevoegd voor Opus 5.6 op Google Cloud's Agent Platform (Vertex) en Claude Models op Google Cloud (beheerd door Anthropic)",
+      "Nieuwe sessies gewijzigd met snelle modus aan, in de terminal en VS Code, om op Opus 5.5 te blijven waar Opus 5.6 niet snel kan werken; kies Opus 5.6 in het modelmenu om..."
+     ],
+     "titleOriginal": "claude-code v2.1.354",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://www.anthropic.com/news/updating-claudes-constitution",
+     "kind": "anthropic",
+     "source": "Anthropic",
+     "title": "Het bijwerken van de grondwet van Claude",
+     "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+     "published": "2026-12-21T00:00:00+00:00",
+     "summary": "We hebben de constitutie van Claude bijgewerkt, die het karakter en het gedrag beschrijft waarnaar we streven bij het trainen van Claude.",
+     "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+     "titleOriginal": "Updating Claude’s constitution",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:YacP2xlzrlY",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Mike Krieger x David Rosenthal: Wat is de toekomst voor startups",
+     "url": "https://www.youtube.com/watch?v=YacP2xlzrlY",
+     "published": "2026-12-21T22:32:13+00:00",
+     "summary": "Mike Krieger (Anthropic Labs) en David Rosenthal (overgenomen) over de toekomst voor startups die voortbouwen op Claude. Opgenomen in Claude Founder House San Francisco, oktober 2026. Claude voor Startups: https://claude.com/programs/startups Vind de volledige lijst met lezingen:…",
+     "image": "https://i.ytimg.com/vi/YacP2xlzrlY/hqdefault.jpg",
+     "videoId": "YacP2xlzrlY",
+     "titleOriginal": "Mike Krieger x David Rosenthal: What's next for startups",
+     "lang": "nl"
+    },
+    {
+     "id": "web:https://claude.com/resources/articles/claude-3d-builds",
+     "kind": "claude-blog",
+     "source": "Claude blog",
+     "title": "Zet ideeën om in fysieke objecten met Claude 3D Builds",
+     "url": "https://claude.com/resources/articles/claude-3d-builds",
+     "published": "2026-12-21T00:00:00+00:00",
+     "summary": "Ga van idee naar 3D-model met Claude 3D Builds, nu in bèta.",
+     "image": "https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og",
+     "titleOriginal": "Turn ideas into physical objects with Claude 3D Builds",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50983207",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Tot ziens, Antropisch",
+     "url": "https://verne.sh/goodbye-anthropic/",
+     "published": "2026-12-20T23:50:36+00:00",
+     "summary": "1693 punten · 891 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50983207",
+     "score": 1693,
+     "titleOriginal": "Goodbye, Anthropic",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:FNYRLqo2o64",
+     "kind": "video",
+     "source": "IndyDevDan",
+     "title": "GPT 6.3 Astra versus Fable 5.2 versus DeepSeek: wie is BETER in RuneScape?",
+     "url": "https://www.youtube.com/watch?v=FNYRLqo2o64",
+     "published": "2026-12-21T14:00:39+00:00",
+     "summary": "Ingenieurs, GPT-6.3 Astra had een prima plan. Toen hakte Claude Fable 5.2 de boom om. 🪓 Wat doet uw AI-agent als EEN ANDERE agent als eerste arriveert? Ik heb GPT-6.3 Astra, DeepSeek V4.1 Flash 1214 en Claude Fable 5.2 in dezelfde RuneScape-wereld geplaatst om erachter te komen. 🎥 VIDEO…",
+     "image": "https://i.ytimg.com/vi/FNYRLqo2o64/hqdefault.jpg",
+     "videoId": "FNYRLqo2o64",
+     "titleOriginal": "GPT 6.3 Astra vs Fable 5.2 vs DeepSeek: Who's BETTER At RuneScape?",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:50991352",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Ik hoop dat Anthropic geen einde maakt aan ons geluk",
+     "url": "https://simmsreeve.com/blog/lucky/",
+     "published": "2026-12-21T14:47:45+00:00",
+     "summary": "853 punten · 443 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=50991352",
+     "score": 853,
+     "titleOriginal": "I hope Anthropic don’t bring an end to our luck",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:vGr-k5-8p_I",
+     "kind": "video",
+     "source": "Matthew Berman",
+     "title": "Ik kreeg vroege toegang tot Opus 5.6... en ik ben in de war",
+     "url": "https://www.youtube.com/watch?v=vGr-k5-8p_I",
+     "published": "2026-12-21T20:59:48+00:00",
+     "summary": "Word lid van mijn nieuwsbrief voor regelmatige AI-updates 👇🏼 https://forwardfuture.com Mijn links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify:…",
+     "image": "https://i.ytimg.com/vi/vGr-k5-8p_I/hqdefault.jpg",
+     "videoId": "vGr-k5-8p_I",
+     "titleOriginal": "I Got Early Access to Opus 5.6… and I’m Confused",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:8uLH3ik23T0",
+     "kind": "video",
+     "source": "Matthew Berman",
+     "title": "Claude Opus 5.6 is de meest verwarrende AI die ik ooit heb gebruikt",
+     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+     "published": "2026-12-21T19:56:42+00:00",
+     "summary": "Probeer JetBrains Junie Eco Mode en gebruik minder tokens voor codeertaken 👉 https://jb.gg/f8l6l6 Met dank aan JetBrains voor het sponsoren van deze video. Claude Opus 5.6 bouwde in drie prompts een 3-tegen-3 arenaspel. Vervolgens zette ik het aan het werk op Scarlet, mijn AI-video-editor, en moest blijven...",
+     "image": "https://i.ytimg.com/vi/8uLH3ik23T0/hqdefault.jpg",
+     "videoId": "8uLH3ik23T0",
+     "titleOriginal": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "items": [
     {
@@ -1606,63 +1734,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-11-29",
-   "items": [
-    {
-     "id": "hn:50691466",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic heeft een grote doorbraak bereikt in de theoretische cryptanalyse",
-     "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-     "published": "2026-11-29T19:54:02+00:00",
-     "summary": "112 punten · 61 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50691466",
-     "score": 112,
-     "titleOriginal": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50692564",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "MIT-cryptografieworkshop had een panel over \"Inzicht in de antropische resultaten\"",
-     "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-     "published": "2026-11-29T21:46:02+00:00",
-     "summary": "108 punten · 38 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50692564",
-     "score": 108,
-     "titleOriginal": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:oiGL80JVD80",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik gaf Claude 100 echte freelance banen",
-     "url": "https://www.youtube.com/watch?v=oiGL80JVD80",
-     "published": "2026-11-29T16:25:43+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/oiGL80JVD80/hqdefault.jpg",
-     "videoId": "oiGL80JVD80",
-     "titleOriginal": "I Gave Claude 100 Real Freelance Jobs",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:T8IReVFl-lM",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Ik gaf Claude 100 echte freelance banen (het liep tegen een muur)",
-     "url": "https://www.youtube.com/watch?v=T8IReVFl-lM",
-     "published": "2026-11-29T16:06:14+00:00",
-     "summary": "GRATIS First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&utm_medium=organic&utm_content=claude-freelance-jobs&sl=yt_claude-freelance-jobs Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/T8IReVFl-lM/hqdefault.jpg",
-     "videoId": "T8IReVFl-lM",
-     "titleOriginal": "I Gave Claude 100 Real Freelance Jobs (It Hit a Wall)",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -1947,6 +2018,7 @@
     "https://www.anthropic.com/news/tino-cuellar",
     "https://www.anthropic.com/news/uk-ai-safety-summit",
     "https://www.anthropic.com/news/updates-to-our-consumer-terms",
+    "https://www.anthropic.com/news/updating-claudes-constitution",
     "https://www.anthropic.com/news/updating-our-usage-policy",
     "https://www.anthropic.com/news/updating-restrictions-of-sales-to-unsupported-regions",
     "https://www.anthropic.com/news/us-elections-readiness",
@@ -2014,6 +2086,7 @@
     "https://claude.com/resources/articles/ciso-guide-to-agentic-ai",
     "https://claude.com/resources/articles/claude-2-1-prompting",
     "https://claude.com/resources/articles/claude-2-amazon-bedrock",
+    "https://claude.com/resources/articles/claude-3d-builds",
     "https://claude.com/resources/articles/claude-and-slack",
     "https://claude.com/resources/articles/claude-api-skill",
     "https://claude.com/resources/articles/claude-builds-visuals",
@@ -2332,6 +2405,7 @@
    "gh:anthropics/claude-code:v2.1.351",
    "gh:anthropics/claude-code:v2.1.352",
    "gh:anthropics/claude-code:v2.1.353",
+   "gh:anthropics/claude-code:v2.1.354",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2454,6 +2528,15 @@
    "hn:50970379",
    "hn:50971112",
    "hn:50976255",
+   "hn:50983207",
+   "hn:50983657",
+   "hn:50983734",
+   "hn:50984048",
+   "hn:50984921",
+   "hn:50991352",
+   "hn:50994725",
+   "hn:50995436",
+   "hn:50995718",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2769,6 +2852,7 @@
    "web:https://claude.com/resources/articles/async-tools",
    "web:https://claude.com/resources/articles/auto-model-router",
    "web:https://claude.com/resources/articles/building-always-on-agents",
+   "web:https://claude.com/resources/articles/claude-3d-builds",
    "web:https://claude.com/resources/articles/claude-duet-waitlist-lifted",
    "web:https://claude.com/resources/articles/claude-enterprise-security-updates",
    "web:https://claude.com/resources/articles/claude-for-manufacturing",
@@ -2893,6 +2977,7 @@
    "web:https://www.anthropic.com/news/strengthening-our-safeguards-through-collaboration-with-us-caisi-and-uk-aisi",
    "web:https://www.anthropic.com/news/tcs-anthropic-partnership",
    "web:https://www.anthropic.com/news/testing-and-mitigating-elections-related-risks",
+   "web:https://www.anthropic.com/news/updating-claudes-constitution",
    "yt:-K91f75tYjU",
    "yt:-OH1y7CjIew",
    "yt:0Ft9GM1_Ao8",
@@ -2926,6 +3011,7 @@
    "yt:8Pg6G5h05hk",
    "yt:8ccw0DznyRQ",
    "yt:8nh1dcH4uJU",
+   "yt:8uLH3ik23T0",
    "yt:9GtcbnmldcY",
    "yt:9WxDKVf3DWY",
    "yt:9gZXj1dqp40",
@@ -2952,6 +3038,7 @@
    "yt:EuOg5f_Egns",
    "yt:FGnR--LaNJM",
    "yt:FMbXUxn_nBw",
+   "yt:FNYRLqo2o64",
    "yt:FUj0a5B6bVk",
    "yt:Fb-68zqcSVs",
    "yt:Fp1P03610wM",
@@ -3019,6 +3106,7 @@
    "yt:Y9Wz2PV404E",
    "yt:YHRCFtHD5yo",
    "yt:YUYeHMsqbmY",
+   "yt:YacP2xlzrlY",
    "yt:YewAJPawE7I",
    "yt:Z3VhrZJ2M3Q",
    "yt:Z8ZEPCJ1wMk",
@@ -3047,6 +3135,7 @@
    "yt:gNMN-7D9130",
    "yt:ghg9q7ptPtg",
    "yt:h76wUNmRqxc",
+   "yt:hSEQpCT99fA",
    "yt:hW-DwhEY8FA",
    "yt:hc34VXRoX7s",
    "yt:hdFfDdPXRVk",
@@ -3089,6 +3178,7 @@
    "yt:uVS88gnaxcg",
    "yt:uw9atnMi6oE",
    "yt:v7nvfb1sAMA",
+   "yt:vGr-k5-8p_I",
    "yt:vQx0NAkGtnQ",
    "yt:vdYynH177h0",
    "yt:wxKtyHbCT1w",
@@ -3099,7 +3189,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-20T20:14:27.092705+00:00"
+  "last_run": "2026-12-21T23:11:32.666021+00:00"
  },
- "generated": "2026-12-20T20:14:27.092705+00:00"
+ "generated": "2026-12-21T23:11:32.666021+00:00"
 }
