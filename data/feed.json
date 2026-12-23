@@ -1,6 +1,112 @@
 {
  "editions": [
   {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "id": "gh:anthropics/claude-code:v2.1.357",
+     "kind": "release",
+     "source": "claude-code",
+     "title": "claude-code v2.1.357",
+     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+     "published": "2026-12-23T03:05:04+00:00",
+     "summary": "Bugfixes en betrouwbaarheidsverbeteringen",
+     "bullets": [
+      "Bugfixes en betrouwbaarheidsverbeteringen"
+     ],
+     "titleOriginal": "claude-code v2.1.357",
+     "lang": "nl"
+    },
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "Ik citeer Boris Cherny",
+     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+     "published": "2026-12-23T10:29:47+00:00",
+     "summary": "Toen Claude Code in februari 2025 werd gelanceerd, schreef Claude een laag percentage van één cijfer van de code die bij Anthropic was samengevoegd. Vijftien maanden later schreef het meer dan 80%. Vandaag is het bijna 100%, en ik heb al meer dan een jaar geen regel met de hand geschreven. [...] Toen ik met de Claude begon...",
+     "titleOriginal": "Quoting Boris Cherny",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:FD9kC7JXLj4",
+     "kind": "video",
+     "source": "Greg Isenberg",
+     "title": "Weet u niet hoe u uw project op GitHub publiceert, vraag het dan gewoon aan Claude",
+     "url": "https://www.youtube.com/watch?v=FD9kC7JXLj4",
+     "published": "2026-12-22T23:00:37+00:00",
+     "summary": "Ik ga zitten met Louise de Sadeleer om uit te leggen hoe marketeers, verkopers en iedereen die met AI-agenten werkt GitHub kunnen gebruiken. Ze leidt me stuk voor stuk door een repositorypagina, laat vervolgens zien hoe je een repo aan Claude kunt overhandigen, deze op kwaliteit en veiligheid kunt controleren en er een kunt publiceren...",
+     "image": "https://i.ytimg.com/vi/FD9kC7JXLj4/hqdefault.jpg",
+     "videoId": "FD9kC7JXLj4",
+     "titleOriginal": "Don't know how publish your project to GitHub just ask Claude to do it",
+     "lang": "nl"
+    },
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "llm-antropisch 0,32",
+     "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+     "published": "2026-12-22T23:53:09+00:00",
+     "summary": "Release: llm-anthropic 0.32 Toegevoegde modellen claude-opus-5.6 en claude-sonnet-5.6 #110 Tags: llm , antropisch , claude",
+     "titleOriginal": "llm-anthropic 0.32",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51019938",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Zeg tegen HN: Claude houdt alles tegen",
+     "url": "https://news.ycombinator.com/item?id=51019938",
+     "published": "2026-12-23T08:07:08+00:00",
+     "summary": "1559 punten · 691 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51019938",
+     "score": 1559,
+     "titleOriginal": "Tell HN: Claude is stopping my everything",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:fNANSWXFi_c",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "AI-agentenkamers zijn GEK! (Claude Code + Antigravity, gratis en open source)",
+     "url": "https://www.youtube.com/watch?v=fNANSWXFi_c",
+     "published": "2026-12-23T10:19:39+00:00",
+     "summary": "Bezoek Switch: https://devtoolsacademy.link/AICK In deze video laat ik je Switch Rooms van Switch AI zien, waardoor jij, je teamgenoten en de codeeragenten die je al gebruikt in gedeelde kamers worden geplaatst, zodat de context niet meer leeft in de sessie van één agent. Ik installeer Switch Console...",
+     "image": "https://i.ytimg.com/vi/fNANSWXFi_c/hqdefault.jpg",
+     "videoId": "fNANSWXFi_c",
+     "titleOriginal": "AI Agents Rooms are CRAZY! (Claude Code + Antigravity, Free & Open Source)",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51022703",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Claude 5.6 doodt gegarandeerde JSON-uitvoer en brengt je in rekening als het mislukt",
+     "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+     "published": "2026-12-23T13:19:20+00:00",
+     "summary": "562 punten · 177 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51022703",
+     "score": 562,
+     "titleOriginal": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:79WJ0YNDY6E",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Stop met het opbouwen van Claude-skills. Voer in plaats daarvan Skill Loops uit.",
+     "url": "https://www.youtube.com/watch?v=79WJ0YNDY6E",
+     "published": "2026-12-23T20:58:18+00:00",
+     "summary": "GRATIS Skill Loop-skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=e2f9e894d2254400984e45b145ddfdad&el=skill-loop&hcategory=youtube-videos&utm_campaign=free-group GRATIS Discovery Call Cheat Sheet:…",
+     "image": "https://i.ytimg.com/vi/79WJ0YNDY6E/hqdefault.jpg",
+     "videoId": "79WJ0YNDY6E",
+     "titleOriginal": "Stop Building Claude Skills. Run Skill Loops Instead.",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "items": [
     {
@@ -1631,147 +1737,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.333",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.333",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
-     "published": "2026-11-30T22:30:49+00:00",
-     "summary": "REVIEW.md-ondersteuning toegevoegd aan `/code-review`: lokale beoordelingen volgen nu de root REVIEW.md op de standaardvertakking van uw repository · De mogelijkheid toegevoegd voor Claude om één actieve agent van een workflow te stoppen terwijl de anderen doorgaan · Gateway: `error.details.error_code toegevoegd:…",
-     "bullets": [
-      "REVIEW.md-ondersteuning toegevoegd aan `/code-review`: lokale beoordelingen volgen nu de root REVIEW.md op de standaardvertakking van uw repository",
-      "De mogelijkheid voor Claude toegevoegd om één actieve agent van een workflow te stoppen terwijl de anderen doorgaan",
-      "Gateway: `error.details.error_code: spend_limit_reached` toegevoegd aan de 429 voor de bereikte bestedingslimiet van een gebruiker",
-      "`CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` toegevoegd om een langzame PowerShell-parser te stoppen voordat de nieuwe poging begint, zodat de twee niet samen worden uitgevoerd",
-      "Er is een melding toegevoegd wanneer een vastgehouden bericht van een andere sessie onbeantwoord verloopt",
-      "Zelfgehoste runner: Een eenmalige melding toegevoegd aan een subagent die wordt hervat door een nieuw Claude Code-proces, op elke runner, dat eerdere niet-gepushte bestandswijzigingen mogelijk verdwenen zijn",
-      "Een `Runs`-lijst toegevoegd aan `claude plugin validate` voor de opdrachten en servers die de eigen bestanden van een plug-in of marktplaats noemen",
-      "Er is een ingebouwd tabblad toegevoegd aan `/plugin` dat de ingebouwde plug-ins per groep weergeeft met gewone namen, en de plug-ins laat zien waarvan de instellingen van uw organisatie zijn vergrendeld of uitgeschakeld"
-     ],
-     "titleOriginal": "claude-code v2.1.333",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Geverifieerde Amerikaanse cyberverdedigers uit de publieke sector kunnen nu verborgen kwetsbaarheden vinden en oplossen met Claude Mythos in AWS GovCloud",
-     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "published": "2026-11-30T00:00:00+00:00",
-     "summary": "Geverifieerde beveiligingsteams uit de publieke sector kunnen nu Claude Mythos 5.2, Opus 5.5 en Sonnet 5.5 gebruiken voor cyberverdediging, beschikbaar in AWS GovCloud (VS).",
-     "image": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud/opengraph-image/og",
-     "titleOriginal": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:K2IxihMHFZ8",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Samen met Claude een bedrijf starten",
-     "url": "https://www.youtube.com/watch?v=K2IxihMHFZ8",
-     "published": "2026-11-30T17:34:01+00:00",
-     "summary": "Vraag Claude voordat je je startup bouwt om ertegen te protesteren. Het draaiboek van onze oprichter verdeelt het bouwen van een startup in vier fasen: idee, MVP, lancering en schaal. Ze hebben allemaal iets te bewijzen voordat je verder gaat, en deze video laat zien wat je Claude bij elk ervan moet vragen.",
-     "image": "https://i.ytimg.com/vi/K2IxihMHFZ8/hqdefault.jpg",
-     "videoId": "K2IxihMHFZ8",
-     "titleOriginal": "Starting a company with Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Claude-projecten zijn nu in bèta voor Team- en Enterprise-abonnementen",
-     "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
-     "published": "2026-11-30T00:00:00+00:00",
-     "summary": "Claude-projecten bevinden zich in de bètafase van Team- en Enterprise-abonnementen, zodat leden grotere projecten met Claude kunnen uitvoeren, van onderzoek en documenten tot code.",
-     "image": "https://assets.claude.com/b949699a9f8d65c228fce157ea6d88a7d954c297.png?rect=6%2C0%2C2388%2C1254&amp;w=2388&amp;h=1254&amp;fit=crop",
-     "titleOriginal": "Claude projects now in beta on Team and Enterprise plans",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50698797",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Mensen melden dat Claude alle ML-gerelateerde projecten/taken saboteert",
-     "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-     "published": "2026-11-30T12:09:28+00:00",
-     "summary": "1054 punten · 353 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50698797",
-     "score": 1054,
-     "titleOriginal": "People report Claude sabotages any ML-related projects/tasks",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:I2uKGtp57r8",
-     "kind": "video",
-     "source": "Cole Medin",
-     "title": "Hoe Anthropic Claude Code daadwerkelijk gebruikt bij hun moeilijkste problemen (kopieer dit)",
-     "url": "https://www.youtube.com/watch?v=I2uKGtp57r8",
-     "published": "2026-11-30T16:34:02+00:00",
-     "summary": "Open een Revolut Business-account en ontvang een welkomstbonus van $ 200: https://get.revolut.com/Kjth/nn8ax572 Anthropic liet zojuist zien hoe ze Claude Code en hun eigen AI-softwarefabriek gebruikten om het meest kritieke deel van hun infrastructuur van Python naar Rust te migreren. Ik leg uit waarom...",
-     "image": "https://i.ytimg.com/vi/I2uKGtp57r8/hqdefault.jpg",
-     "videoId": "I2uKGtp57r8",
-     "titleOriginal": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50707834",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Eerste beoordeling van de bevindingen van Anthropic op het gebied van roostercryptografie",
-     "url": "https://cirg.org/statements/1/",
-     "published": "2026-11-30T22:55:32+00:00",
-     "summary": "542 punten · 289 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50707834",
-     "score": 542,
-     "titleOriginal": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:hW-DwhEY8FA",
-     "kind": "video",
-     "source": "Wes Roth",
-     "title": "Anthropic heeft zojuist een EMERGENCY-paneel geactiveerd...",
-     "url": "https://www.youtube.com/watch?v=hW-DwhEY8FA",
-     "published": "2026-11-30T05:31:54+00:00",
-     "summary": "Een noodpanel van cryptografie-experts komt bijeen om in het geheim \"Anthropic\" te bespreken... GERELATEERDE VIDEO'S: De AI-wiskundedoorbraakweek en Factoring in P-geruchten (HOLY S*** HOLY S*** HOLY S*** HOLY S*** HOLY S***): https://www.youtube.com/watch?v=RlemAajyNrQ Anthropic en Claude's...",
-     "image": "https://i.ytimg.com/vi/hW-DwhEY8FA/hqdefault.jpg",
-     "videoId": "hW-DwhEY8FA",
-     "titleOriginal": "Anthropic just triggered an EMERGENCY panel...",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:8FZPXup49MQ",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Anthropic heeft zojuist de volgende Claude uitgesteld",
-     "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
-     "published": "2026-11-30T15:49:55+00:00",
-     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=anthropic-delays-next-claude&sl=yt_anthropic-delays-next-claude Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/8FZPXup49MQ/hqdefault.jpg",
-     "videoId": "8FZPXup49MQ",
-     "titleOriginal": "Anthropic Just Delayed the Next Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:vQx0NAkGtnQ",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Anthropic heeft zojuist het volgende Claude-model uitgesteld",
-     "url": "https://www.youtube.com/watch?v=vQx0NAkGtnQ",
-     "published": "2026-11-30T14:32:58+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/vQx0NAkGtnQ/hqdefault.jpg",
-     "videoId": "vQx0NAkGtnQ",
-     "titleOriginal": "Anthropic Just Delayed the Next Claude Model",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2447,6 +2412,7 @@
    "gh:anthropics/claude-code:v2.1.354",
    "gh:anthropics/claude-code:v2.1.355",
    "gh:anthropics/claude-code:v2.1.356",
+   "gh:anthropics/claude-code:v2.1.357",
    "hn:50170021",
    "hn:50171966",
    "hn:50175779",
@@ -2590,6 +2556,9 @@
    "hn:51010508",
    "hn:51010557",
    "hn:51010756",
+   "hn:51019938",
+   "hn:51022703",
+   "hn:51025030",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2868,6 +2837,8 @@
    "simon:https://simonwillison.net/2026/Aug/9/claude-opus-5-system-prompt/",
    "simon:https://simonwillison.net/2026/Dec/21/artificial-analysis/",
    "simon:https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "simon:https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "simon:https://simonwillison.net/2026/Dec/23/boris-cherny/",
    "simon:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
    "simon:https://simonwillison.net/2026/Dec/8/earshot/",
@@ -3060,6 +3031,7 @@
    "yt:5tnMvn6nvtM",
    "yt:6DT8Cy2rnd0",
    "yt:6a1QSJlsYpU",
+   "yt:79WJ0YNDY6E",
    "yt:7DuqiSJj5kA",
    "yt:80fV5H-Wc_4",
    "yt:82fUvn4OwKY",
@@ -3094,6 +3066,7 @@
    "yt:EGV79NQS7O0",
    "yt:Esh-w8QVCpE",
    "yt:EuOg5f_Egns",
+   "yt:FD9kC7JXLj4",
    "yt:FGnR--LaNJM",
    "yt:FMbXUxn_nBw",
    "yt:FNYRLqo2o64",
@@ -3194,6 +3167,7 @@
    "yt:ez4UG_tOltM",
    "yt:ezCmuRCAVXY",
    "yt:fLjGgbW0Ki8",
+   "yt:fNANSWXFi_c",
    "yt:fTWF6Z_CdyA",
    "yt:fUFePz0A2bs",
    "yt:fdtkh30oFA8",
@@ -3256,7 +3230,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-22T21:38:12.731528+00:00"
+  "last_run": "2026-12-23T21:27:16.128364+00:00"
  },
- "generated": "2026-12-22T21:38:12.731528+00:00"
+ "generated": "2026-12-23T21:27:16.128364+00:00"
 }
