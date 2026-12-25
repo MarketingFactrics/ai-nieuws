@@ -1,6 +1,42 @@
 {
  "editions": [
   {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "Pelican brass band Christmas carols",
+     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+     "published": "2026-12-25T15:45:33+00:00",
+     "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
+    },
+    {
+     "id": "hn:51050528",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "url": "https://news.ycombinator.com/item?id=51050528",
+     "published": "2026-12-25T15:34:21+00:00",
+     "summary": "209 punten · 144 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51050528",
+     "score": 209
+    },
+    {
+     "id": "yt:f_WVML9rvpQ",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Claude Code's Founder just open-sourced his whole worklfow and it's crazy!",
+     "url": "https://www.youtube.com/watch?v=f_WVML9rvpQ",
+     "published": "2026-12-25T09:15:31+00:00",
+     "summary": "Join this channel to get access to perks: https://www.youtube.com/channel/@aicodeking/join The person who created Claude Code barely opens the terminal anymore, and almost never tells Claude how to do something. In this video, I’ll go through all twelve tips from Boris Cherny’s…",
+     "image": "https://i.ytimg.com/vi/f_WVML9rvpQ/hqdefault.jpg",
+     "videoId": "f_WVML9rvpQ"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "items": [
     {
@@ -1616,96 +1652,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-12-03",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.335",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.335",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-     "published": "2026-12-03T00:17:36+00:00",
-     "summary": "`claude mcp add --web` toegevoegd om een externe MCP-server toe te voegen als een claude.ai-connector vanaf uw terminal, op betaalde abonnementen · Tabaanvulling toegevoegd voor `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` en `/color` argumenten; in deze en de `/plugin` en `/config` menu's wordt Enter uitgevoerd... ·...",
-     "bullets": [
-      "`claude mcp add --web` toegevoegd om een externe MCP-server toe te voegen als een claude.ai-connector vanaf uw terminal, bij betaalde abonnementen",
-      "Tabaanvulling toegevoegd voor `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` en `/color` argumenten; in deze en de `/plugin` en `/config` menu's wordt Enter uitgevoerd...",
-      "Klik om te bekijken toegevoegd: klik op volledig scherm buiten VS Code, in een git-repository en een venster van 110 kolommen of breder, op een bestandspad in een antwoord- of toolrij om de ...",
-      "Ondersteuning toegevoegd voor cloudsessies die de plug-ins en mods laden in `.claude/skills` van een repository; een hook die uit de map van de plug-in reikt met `../`…",
-      "Er is een manier toegevoegd om het aanmelden bij de gateway van uw organisatie via de identiteitsprovider te voltooien vanaf `/login`, via SSH of op Linux zonder weergave",
-      "Linux: `/desktop` en `claude --desktop` toegevoegd op Linux-desktops",
-      "`/claude-api harnas-audit` toegevoegd om agentharnascode te vinden die voor oudere modellen is geschreven (luslimieten, subagenten, contextbeheer, geïnjecteerde herinneringen,...",
-      "Ondersteuning toegevoegd voor mods die `on()` aanroepen binnen hun `session.start` hook, zodat hooks kunnen worden geregistreerd op basis van een fetch- of MCP-aanroep"
-     ],
-     "titleOriginal": "claude-code v2.1.335",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Inzicht in de zakelijke waarde van Claude Code",
-     "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-     "published": "2026-12-03T00:00:00+00:00",
-     "summary": "Ontdek hoe vier organisaties de waarde van Claude Code meten gedurende de gehele levenscyclus van softwareontwikkeling, met bevindingen over tijdbesparing, levering en codemodernisering.",
-     "image": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code/opengraph-image/og",
-     "titleOriginal": "Understanding the business value of Claude Code",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:uw9atnMi6oE",
-     "kind": "video-official",
-     "source": "Claude",
-     "title": "Binnenin een 83 jaar oude onderzeeër",
-     "url": "https://www.youtube.com/watch?v=uw9atnMi6oE",
-     "published": "2026-12-03T17:00:23+00:00",
-     "summary": "Irving en Dwight dienden elk op een dieselonderzeeër. Tegenwoordig zijn ze docenten aan boord van de USS Pampanito. Ze hebben samen met Claude Code submarinedocent.org gemaakt om door te geven wat ze weten. Je kunt het USS Pampanito Museum and Memorial bezoeken op Pier 45 in San Francisco!",
-     "image": "https://i.ytimg.com/vi/uw9atnMi6oE/hqdefault.jpg",
-     "videoId": "uw9atnMi6oE",
-     "titleOriginal": "Inside an 83-year-old submarine",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50735572",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic en OpenAI zouden hun geheime interne modellen moeten vrijgeven",
-     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-     "published": "2026-12-02T20:28:54+00:00",
-     "summary": "828 punten · 542 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50735572",
-     "score": 828,
-     "titleOriginal": "Anthropic and OpenAI should release their secret internal models",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:sljH_6ptzrI",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Helaas is het nooit te gemakkelijk om je Claude-limiet te bereiken",
-     "url": "https://www.youtube.com/watch?v=sljH_6ptzrI",
-     "published": "2026-12-03T12:00:38+00:00",
-     "summary": "",
-     "image": "https://i.ytimg.com/vi/sljH_6ptzrI/hqdefault.jpg",
-     "videoId": "sljH_6ptzrI",
-     "titleOriginal": "Unfortunately, Never HItting Your Claude Limit is Too Easy",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:H2nWsau3ItE",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Helaas is het te gemakkelijk om nooit je Claude-limiet te bereiken",
-     "url": "https://www.youtube.com/watch?v=H2nWsau3ItE",
-     "published": "2026-12-02T14:44:02+00:00",
-     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=never-hit-claude-usage-limit&sl=yt_never-hit-claude-usage-limit Hoe ik een AI-bureau opbouwde van 0 tot meer dan 5 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/H2nWsau3ItE/hqdefault.jpg",
-     "videoId": "H2nWsau3ItE",
-     "titleOriginal": "Unfortunately, Never Hitting Your Claude Limit is Too Easy",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2526,11 +2472,13 @@
    "hn:51010508",
    "hn:51010557",
    "hn:51010756",
+   "hn:51012335",
    "hn:51019266",
    "hn:51019938",
    "hn:51022703",
    "hn:51023360",
    "hn:51025030",
+   "hn:51050528",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2811,6 +2759,7 @@
    "simon:https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "simon:https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "simon:https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "simon:https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
    "simon:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
    "simon:https://simonwillison.net/2026/Dec/8/earshot/",
@@ -3147,6 +3096,7 @@
    "yt:fNANSWXFi_c",
    "yt:fTWF6Z_CdyA",
    "yt:fUFePz0A2bs",
+   "yt:f_WVML9rvpQ",
    "yt:fdtkh30oFA8",
    "yt:gNMN-7D9130",
    "yt:ghg9q7ptPtg",
@@ -3210,7 +3160,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-24T21:24:03.168287+00:00"
+  "last_run": "2026-12-25T21:27:44.106125+00:00"
  },
- "generated": "2026-12-24T21:24:03.168287+00:00"
+ "generated": "2026-12-25T21:27:44.106125+00:00"
 }
