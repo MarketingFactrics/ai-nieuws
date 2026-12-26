@@ -1,6 +1,113 @@
 {
  "editions": [
   {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "id": "simon:https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "kind": "simon",
+     "source": "Simon Willison",
+     "title": "Ik citeer Sholto Douglas, Antropisch",
+     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "published": "2026-12-26T05:10:47+00:00",
+     "summary": "5.6 is stekelig - het is het slimste model dat beschikbaar is, maar het is ook te paranoïde over regels, wetten en vangrails. Deze obsessie is het grootste probleem dat onze interne productiviteit tegenhoudt (zie afbeelding 2). We boeken vooruitgang, maar hebben het probleem nog niet opgelost. Om de…",
+     "titleOriginal": "Quoting Sholto Douglas, Anthropic",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51053188",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Antropische medewerker bevestigt de paranoia van Opus 5.6 over regels en vangrails",
+     "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "published": "2026-12-25T19:58:31+00:00",
+     "summary": "450 punten · 286 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51053188",
+     "score": 450,
+     "titleOriginal": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:WQMj9XC1LAI",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Kan een robot zachtaardig zijn?",
+     "url": "https://www.youtube.com/watch?v=WQMj9XC1LAI",
+     "published": "2026-12-26T16:33:33+00:00",
+     "summary": "Er zijn veel robots gebouwd om voor mensen te zorgen. In een gemeenschapscafé in Japan zorgen de mensen voor de robot. Ze noemen het Sho-chan, en als het in de airconditioning terechtkomt, schiet iemand te hulp. Mingyang Xu heeft de drijvende vis gemaakt en hij hoopt dat deze mensen...",
+     "image": "https://i.ytimg.com/vi/WQMj9XC1LAI/hqdefault.jpg",
+     "videoId": "WQMj9XC1LAI",
+     "titleOriginal": "Can a robot be gentle?",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51056347",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Claude Opus 5.6 staat op nummer 1 in de Artificial Analysis Intelligence Index",
+     "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+     "published": "2026-12-26T01:55:21+00:00",
+     "summary": "91 punten · 104 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51056347",
+     "score": 91,
+     "titleOriginal": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:vEPrVAuMlJY",
+     "kind": "video",
+     "source": "Matthew Berman",
+     "title": "Waarom een onderzoeker Claude een presse-papier van $ 200 noemde",
+     "url": "https://www.youtube.com/watch?v=vEPrVAuMlJY",
+     "published": "2026-12-26T20:04:30+00:00",
+     "summary": "Word lid van mijn nieuwsbrief voor regelmatige AI-updates 👇🏼 https://forwardfuture.com Mijn links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify:…",
+     "image": "https://i.ytimg.com/vi/vEPrVAuMlJY/hqdefault.jpg",
+     "videoId": "vEPrVAuMlJY",
+     "titleOriginal": "Why a Researcher Called Claude a $200 Paperweight",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:7bwB0kyoPFU",
+     "kind": "video",
+     "source": "Matthew Berman",
+     "title": "Claude kan nee zeggen",
+     "url": "https://www.youtube.com/watch?v=7bwB0kyoPFU",
+     "published": "2026-12-26T16:06:48+00:00",
+     "summary": "Word lid van mijn nieuwsbrief voor regelmatige AI-updates 👇🏼 https://forwardfuture.com Mijn links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify:…",
+     "image": "https://i.ytimg.com/vi/7bwB0kyoPFU/hqdefault.jpg",
+     "videoId": "7bwB0kyoPFU",
+     "titleOriginal": "Claude Can Say No",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:o_ycl56Juzs",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Stop met tegen Claude te zeggen: ‘Je bent een expert’",
+     "url": "https://www.youtube.com/watch?v=o_ycl56Juzs",
+     "published": "2026-12-26T15:14:36+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/o_ycl56Juzs/hqdefault.jpg",
+     "videoId": "o_ycl56Juzs",
+     "titleOriginal": "Stop Telling Claude “You’re an Expert”",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:WAgDpy3XecM",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Claude Engineering Lead legt uit: hoe de top 1% Claude gebruikt",
+     "url": "https://www.youtube.com/watch?v=WAgDpy3XecM",
+     "published": "2026-12-26T15:04:24+00:00",
+     "summary": "GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=felix-rieseberg-podcast&sl=yt_felix-rieseberg-podcast Hoe ik een AI-bureau opbouwde van 0 tot meer dan $1 miljoen per jaar:…",
+     "image": "https://i.ytimg.com/vi/WAgDpy3XecM/hqdefault.jpg",
+     "videoId": "WAgDpy3XecM",
+     "titleOriginal": "Claude Engineering Lead Explains: How the Top 1% Use Claude",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "items": [
     {
@@ -2479,6 +2586,8 @@
    "hn:51023360",
    "hn:51025030",
    "hn:51050528",
+   "hn:51053188",
+   "hn:51056347",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -2760,6 +2869,7 @@
    "simon:https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "simon:https://simonwillison.net/2026/Dec/23/boris-cherny/",
    "simon:https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "simon:https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "simon:https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
    "simon:https://simonwillison.net/2026/Dec/8/earshot/",
@@ -2955,6 +3065,7 @@
    "yt:6a1QSJlsYpU",
    "yt:79WJ0YNDY6E",
    "yt:7DuqiSJj5kA",
+   "yt:7bwB0kyoPFU",
    "yt:80fV5H-Wc_4",
    "yt:82fUvn4OwKY",
    "yt:8Aoq6mJeAXI",
@@ -3054,7 +3165,9 @@
    "yt:VXTpCssys10",
    "yt:Vqa1avJhcUI",
    "yt:Vyf_xvsn4Os",
+   "yt:WAgDpy3XecM",
    "yt:WPWZ8tqrd3Y",
+   "yt:WQMj9XC1LAI",
    "yt:Wbb5g_fJ9Pg",
    "yt:X0dchaShHMQ",
    "yt:XSehihyKFqw",
@@ -3122,6 +3235,7 @@
    "yt:o4A03TVuadg",
    "yt:oPAe-qZZqlA",
    "yt:oYTDHC3gqug",
+   "yt:o_ycl56Juzs",
    "yt:oiGL80JVD80",
    "yt:omihvjf0A2k",
    "yt:p2xvJAbF-i4",
@@ -3147,6 +3261,7 @@
    "yt:uVS88gnaxcg",
    "yt:uw9atnMi6oE",
    "yt:v7nvfb1sAMA",
+   "yt:vEPrVAuMlJY",
    "yt:vGr-k5-8p_I",
    "yt:vQx0NAkGtnQ",
    "yt:vdYynH177h0",
@@ -3160,7 +3275,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-25T21:27:44.106125+00:00"
+  "last_run": "2026-12-26T20:16:29.606519+00:00"
  },
- "generated": "2026-12-25T21:27:44.106125+00:00"
+ "generated": "2026-12-26T20:16:29.606519+00:00"
 }
