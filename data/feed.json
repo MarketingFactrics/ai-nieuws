@@ -1,6 +1,63 @@
 {
  "editions": [
   {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "yt:mx0oTbSDXE8",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Een plek waar de kleine overwinningen optellen",
+     "url": "https://www.youtube.com/watch?v=mx0oTbSDXE8",
+     "published": "2026-12-27T16:46:20+00:00",
+     "summary": "Het is gemakkelijk om de kleine overwinningen van het jaar te vergeten. Daarom heeft Pete een plek gebouwd waar ze allemaal kloppen. Vind Little Wins op claude.ai/explore en maak er je eigen van.",
+     "image": "https://i.ytimg.com/vi/mx0oTbSDXE8/hqdefault.jpg",
+     "videoId": "mx0oTbSDXE8",
+     "titleOriginal": "A place where the little wins add up",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:Y3W1Es5xiMo",
+     "kind": "video",
+     "source": "Greg Isenberg",
+     "title": "Claude 3D-builds zullen 1.000 miljonairs creëren",
+     "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
+     "published": "2026-12-27T15:00:05+00:00",
+     "summary": "In deze solo-aflevering analyseer ik Claude 3D Builds, het nieuwe artefact van de lancering van Claude 5.6 dat een zin verandert in een fysiek object dat je kunt verkopen of op je bureau kunt bewaren. Ik leg uit hoe het werkt, hoe het zich verhoudt tot andere 3D- en CAD-tools, en wat mensen ermee hebben gemaakt in...",
+     "image": "https://i.ytimg.com/vi/Y3W1Es5xiMo/hqdefault.jpg",
+     "videoId": "Y3W1Es5xiMo",
+     "titleOriginal": "Claude 3D Builds Will Create 1,000 Millionaires",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:z5M4YJ0-zF4",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Ardia is de BESTE browser voor Claude Code, Deepseek!",
+     "url": "https://www.youtube.com/watch?v=z5M4YJ0-zF4",
+     "published": "2026-12-27T09:15:20+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video laat ik je Ardia zien, een gratis en open-source browser die de zijbalk in Arc-stijl terugbrengt nu Arc niet meer werkt. Er zit geen AI in, maar het geeft je eigen...",
+     "image": "https://i.ytimg.com/vi/z5M4YJ0-zF4/hqdefault.jpg",
+     "videoId": "z5M4YJ0-zF4",
+     "titleOriginal": "Ardia Is BEST browser for Claude Code, Deepseek!",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:WWBsqfzVfUo",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Vraag dit aan Claude vóór je volgende pitch",
+     "url": "https://www.youtube.com/watch?v=WWBsqfzVfUo",
+     "published": "2026-12-27T12:20:01+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/WWBsqfzVfUo/hqdefault.jpg",
+     "videoId": "WWBsqfzVfUo",
+     "titleOriginal": "Ask Claude This Before Your Next Pitch",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "items": [
     {
@@ -1639,126 +1696,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-12-05",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.337",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code: 2 nieuwe versies (v2.1.336 → v2.1.337)",
-     "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
-     "published": "2026-12-04T19:25:32+00:00",
-     "summary": "`overflowY=\"scroll\"` toegevoegd voor het venster van een mod, ongebonden akkoorden in `ui.key`, een spinner voor een lopende `Progress`, en klikbare bestandspaden in de Markdown van een mod · `/plugin install ` toegevoegd in de terminal: typ of plak een `git@`, `https://` of `owner/repo` adres om een plug-in te installeren en deze meteen te gebruiken · Afbeeldingskaarten voor mods toegevoegd: in de terminal een `Button` kan de elementen 'Box' en 'Image' als één besturingselement bevatten",
-     "bullets": [
-      "`overflowY=\"scroll\"` toegevoegd voor het mod-venster, ongebonden akkoorden in `ui.key`, een spinner voor een actieve `Progress` en klikbare bestandspaden in de Markdown van een mod",
-      "`/plugin install ` toegevoegd in de terminal: typ of plak een `git@`, `https://` of `owner/repo` adres om een plug-in te installeren en deze meteen te gebruiken",
-      "Afbeeldingskaarten toegevoegd voor mods: in de terminal kan een 'Button' de elementen 'Box' en 'Image' als één besturingselement bevatten",
-      "`built_in` toegevoegd aan de MCP-serverdetails die hooks ontvangen: Claude Desktop zet het op zijn eigen servers, waarvan sommige opdrachten uitvoeren of de computer besturen",
-      "\"Uitvoeren op de achtergrond\" toegevoegd voor een hardloopvaardigheid in desktop-, cloud- en afstandsbedieningssessies, behalve bij externe providers; `achtergrond: false` in zijn...",
-      "Meer gevallen opgelost waarbij Claude en artefactpublicatieprompts een artefact privé noemden terwijl andere mensen het konden openen",
-      "Probleem opgelost dat Claude de git branch en status verloor na een compressie in mappen waar de `git status` langzaam is",
-      "Een probleem opgelost waarbij opdrachten met meerdere regels die werden gekopieerd uit Claude's antwoorden, waarbij de linkermarge niet correct werd weergegeven wanneer ze in de shell-modus werden geplakt",
-      "Hooks en een statusregel toegevoegd aan de instellingen die Claude Code toepast vanuit een organisatie die wordt beheerd in de Enterprise Admin Console van Anthropic, inclusief hooks...",
-      "Ondersteuning toegevoegd voor een basis-URL op Amazon Bedrock-, Mantle-, Google Cloud's Agent Platform- en Microsoft Foundry-verbindingen in organisaties die worden beheerd in Anthropic's...",
-      "Aanmelding door identiteitsprovider toegevoegd voor een Amazon Bedrock-proxy in Enterprise Admin Console-organisaties: voer `/login` uit, zodra een beheerder de…",
-      "Rijen toegevoegd aan `/status` voor organisaties die worden beheerd in de Enterprise Admin Console van Anthropic: het AWS-profiel dat ze hebben gekozen en hoe hun aanmelding betrekking heeft op uw..."
-     ],
-     "titleOriginal": "claude-code: 2 nieuwe versies (v2.1.336 → v2.1.337)",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50764475",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Claude valt nog steeds voor oude jailbreak-exploits",
-     "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-     "published": "2026-12-04T18:03:19+00:00",
-     "summary": "251 punten · 127 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50764475",
-     "score": 251,
-     "titleOriginal": "Claude still falls for old jailbreak exploits",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:Tdpf7fKePpo",
-     "kind": "video",
-     "source": "AICodeKing",
-     "title": "WAT? Deze 6 skills kunnen van Claude Code een technisch systeem maken",
-     "url": "https://www.youtube.com/watch?v=Tdpf7fKePpo",
-     "published": "2026-12-04T09:15:19+00:00",
-     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video loop ik door de vaardighedenrepository van Matt Pocock met behulp van de momentopname van 27 november 2026 en laat ik zien hoe je deze kunt installeren via plug-ins of npx-skills, en vervolgens de installatievaardigheid kunt uitvoeren.…",
-     "image": "https://i.ytimg.com/vi/Tdpf7fKePpo/hqdefault.jpg",
-     "videoId": "Tdpf7fKePpo",
-     "titleOriginal": "WHAT? These 6 Skills can turn Claude Code into AN ENGINEERING SYSTEM",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50754549",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Persoonlijke financiën in Claude",
-     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-     "published": "2026-12-04T00:23:05+00:00",
-     "summary": "207 punten · 200 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50754549",
-     "score": 207,
-     "titleOriginal": "Personal Finance in Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:hdFfDdPXRVk",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "39 essentiële Claude-codetrucs in slechts 17 minuten",
-     "url": "https://www.youtube.com/watch?v=hdFfDdPXRVk",
-     "published": "2026-12-04T13:00:47+00:00",
-     "summary": "500 gratis Clay Leads: http://clay.link/l00nE7F GRATIS AI OS-sjabloon: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&utm_medium=organic&utm_content=39-claude-code-tricks&sl=yt_39-claude-code-tricks Mijn GRATIS bronnen:…",
-     "image": "https://i.ytimg.com/vi/hdFfDdPXRVk/hqdefault.jpg",
-     "videoId": "hdFfDdPXRVk",
-     "titleOriginal": "39 Essential Claude Code Tricks in Just 17 Minutes",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://www.anthropic.com/news/joint-statement-cryptography",
-     "kind": "anthropic",
-     "source": "Anthropic",
-     "title": "Gezamenlijke verklaring van Anthropic en OpenAI over recente ontwikkelingen op het gebied van cryptografie",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "published": "2026-12-05T00:00:00+00:00",
-     "summary": "Tijdens het testen van nog niet eerder uitgebrachte modellen hebben onderzoekers van Anthropic en OpenAI de afgelopen maanden afzonderlijk zwakke punten ontdekt in een deel van de cryptografie die het internet beschermt. De zwakke punten liggen in de onderliggende wiskunde en hebben altijd bestaan. Deze bevindingen hebben geen invloed op...",
-     "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-     "titleOriginal": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50777628",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Anthropic voldoet niet aan zijn idealen",
-     "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-     "published": "2026-12-05T20:43:01+00:00",
-     "summary": "176 punten · 114 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50777628",
-     "score": 176,
-     "titleOriginal": "Anthropic is not living up to its ideals",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50773686",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Claude weigert informatie te delen over de vrouw van Dario Amodei",
-     "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-     "published": "2026-12-05T14:04:26+00:00",
-     "summary": "152 punten · 76 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50773686",
-     "score": 152,
-     "titleOriginal": "Claude refuses to share information on Dario Amodei's wife",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2585,6 +2522,7 @@
    "hn:51022703",
    "hn:51023360",
    "hn:51025030",
+   "hn:51027369",
    "hn:51050528",
    "hn:51053188",
    "hn:51056347",
@@ -3168,6 +3106,7 @@
    "yt:WAgDpy3XecM",
    "yt:WPWZ8tqrd3Y",
    "yt:WQMj9XC1LAI",
+   "yt:WWBsqfzVfUo",
    "yt:Wbb5g_fJ9Pg",
    "yt:X0dchaShHMQ",
    "yt:XSehihyKFqw",
@@ -3175,6 +3114,7 @@
    "yt:Xd2oJ5Sog24",
    "yt:Xm_Sf2qxRW4",
    "yt:Xt_pAY0Mg4Q",
+   "yt:Y3W1Es5xiMo",
    "yt:Y9Wz2PV404E",
    "yt:YHRCFtHD5yo",
    "yt:YR6uuStJez8",
@@ -3230,6 +3170,7 @@
    "yt:kYJO0y8fVTA",
    "yt:kh-JRyFcs60",
    "yt:mY9lemOtqmU",
+   "yt:mx0oTbSDXE8",
    "yt:n9WfoNW2XnE",
    "yt:nJMwXtD56mA",
    "yt:o4A03TVuadg",
@@ -3271,11 +3212,12 @@
    "yt:xjX3jESpZqs",
    "yt:yZc4JE444FM",
    "yt:ykamGE8Eghg",
+   "yt:z5M4YJ0-zF4",
    "yt:z7cNbsr3b5s",
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-26T20:16:29.606519+00:00"
+  "last_run": "2026-12-27T20:53:13.515889+00:00"
  },
- "generated": "2026-12-26T20:16:29.606519+00:00"
+ "generated": "2026-12-27T20:53:13.515889+00:00"
 }
