@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "id": "hn:51080837",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Antropische ingenieur bevestigt dat er een trojan in Claude Desktop is geplaatst",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "published": "2026-12-28T02:32:15+00:00",
+     "summary": "2867 punten · 757 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51080837",
+     "score": 2867,
+     "titleOriginal": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51086611",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Anthropic steelt het werk van onderzoekers en verbiedt hun accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "published": "2026-12-28T12:36:17+00:00",
+     "summary": "1779 punten · 523 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51086611",
+     "score": 1779,
+     "titleOriginal": "Anthropic is stealing researchers' work and banning their accounts?",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:vRQ1ejsllKA",
+     "kind": "video-official",
+     "source": "Claude",
+     "title": "Samen met Claude een nieuwe dwergplaneet vinden",
+     "url": "https://www.youtube.com/watch?v=vRQ1ejsllKA",
+     "published": "2026-12-28T21:02:30+00:00",
+     "summary": "Een promovendus vroeg Claude om Planeet 9 te vinden. In iets minder dan vijf uur zoeken naar openbare telescoopgegevens vond Claude een nieuwe kandidaat-dwergplaneet die ongeveer een derde zo breed was als Pluto. Een team van MIT heeft hetzelfde object afzonderlijk gevonden en het heet nu WD81 uit 2010. Lees het volledige…",
+     "image": "https://i.ytimg.com/vi/vRQ1ejsllKA/hqdefault.jpg",
+     "videoId": "vRQ1ejsllKA",
+     "titleOriginal": "Finding a new dwarf planet with Claude",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:dTZuvkFCDME",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Anthropic heeft in het geheim SPYWARE (Umber Finch) toegevoegd aan Claude Code!!!",
+     "url": "https://www.youtube.com/watch?v=dTZuvkFCDME",
+     "published": "2026-12-28T11:21:02+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video laat ik je zien wat een verboden Claude-gebruiker op eerste kerstdag in de desktop-app aantrof. Ik zal je door Umber Finch leiden, waarom iedereen het over 136 velden heeft, en wat...",
+     "image": "https://i.ytimg.com/vi/dTZuvkFCDME/hqdefault.jpg",
+     "videoId": "dTZuvkFCDME",
+     "titleOriginal": "Anthropic secretly added SPYWARE (Umber Finch) to Claude Code!!!",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:Z4VF2JsL-GU",
+     "kind": "video",
+     "source": "Wes Roth",
+     "title": "Anthropic kan Claude niet meer volgen...",
+     "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+     "published": "2026-12-28T04:57:50+00:00",
+     "summary": "METR integreerde onderzoekers in Anthropic en injecteerde 861 realistische aanvallen van malafide agenten in de pijplijn voor live productiemonitoring. Nul werd gemarkeerd door menselijke recensenten. In deze video leggen we de nieuwe controlebeoordeling van METR uit, hoe autonome AI-agenten steeds meer...",
+     "image": "https://i.ytimg.com/vi/Z4VF2JsL-GU/hqdefault.jpg",
+     "videoId": "Z4VF2JsL-GU",
+     "titleOriginal": "Anthropic can't track Claude anymore...",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:UTdLYCysIFE",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Hoe Anthropic Claude gebruikt om crashes te voorkomen",
+     "url": "https://www.youtube.com/watch?v=UTdLYCysIFE",
+     "published": "2026-12-28T12:20:04+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/UTdLYCysIFE/hqdefault.jpg",
+     "videoId": "UTdLYCysIFE",
+     "titleOriginal": "How Anthropic Uses Claude to Prevent Crashes",
+     "lang": "nl"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "items": [
     {
@@ -1665,37 +1748,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-12-06",
-   "items": [
-    {
-     "id": "hn:50778976",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Ik gaf Claude een drone van $100 en wat instructies",
-     "url": "https://oleksgorpynich.com/blog/claude-drone",
-     "published": "2026-12-05T23:13:03+00:00",
-     "summary": "317 punten · 119 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50778976",
-     "score": 317,
-     "titleOriginal": "I gave Claude a $100 drone and some instructions",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50779417",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Claude Coke: Zouden Al-agenten cocaïne kopen van het dark web?",
-     "url": "https://ghollbeck.github.io/claude-coke-blog/",
-     "published": "2026-12-06T00:06:27+00:00",
-     "summary": "125 punten · 83 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50779417",
-     "score": 125,
-     "titleOriginal": "Claude Coke: Would Al agents buy cocaine from the dark web?",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2526,6 +2578,14 @@
    "hn:51050528",
    "hn:51053188",
    "hn:51056347",
+   "hn:51079241",
+   "hn:51079731",
+   "hn:51080089",
+   "hn:51080837",
+   "hn:51080871",
+   "hn:51086611",
+   "hn:51093851",
+   "hn:51093899",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -3095,6 +3155,7 @@
    "yt:Tdpf7fKePpo",
    "yt:TqsT28sRag8",
    "yt:UFSDwEjU4k4",
+   "yt:UTdLYCysIFE",
    "yt:UTubvRLX2j4",
    "yt:UWYktifEeEc",
    "yt:Up_Z9sVQdy0",
@@ -3122,6 +3183,7 @@
    "yt:YacP2xlzrlY",
    "yt:YewAJPawE7I",
    "yt:Z3VhrZJ2M3Q",
+   "yt:Z4VF2JsL-GU",
    "yt:Z8ZEPCJ1wMk",
    "yt:ZI-ptTg3tDE",
    "yt:_T-8fcJO9K8",
@@ -3133,6 +3195,7 @@
    "yt:aIrrq3CLSKM",
    "yt:bluAmTHoEow",
    "yt:dPn3GBI8lII",
+   "yt:dTZuvkFCDME",
    "yt:djVUCj5i4sw",
    "yt:eBszYxzE2dk",
    "yt:eDYEtCdAZlA",
@@ -3205,6 +3268,7 @@
    "yt:vEPrVAuMlJY",
    "yt:vGr-k5-8p_I",
    "yt:vQx0NAkGtnQ",
+   "yt:vRQ1ejsllKA",
    "yt:vdYynH177h0",
    "yt:vtI-k9Zt_LI",
    "yt:wxKtyHbCT1w",
@@ -3217,7 +3281,7 @@
    "yt:zTfpVoIT03s",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-27T20:53:13.515889+00:00"
+  "last_run": "2026-12-29T00:43:25.774354+00:00"
  },
- "generated": "2026-12-27T20:53:13.515889+00:00"
+ "generated": "2026-12-29T00:43:25.774354+00:00"
 }

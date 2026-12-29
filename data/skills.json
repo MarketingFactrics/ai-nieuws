@@ -602,13 +602,13 @@
    "description": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads en 50+ platforms in Claude. Eén advertentie-MCP in plaats van een afzonderlijke Google Ads MCP, Meta Ads MCP en TikTok Ads MCP: Markifact bouwt campagnes en advertenties, beheert budgetten, biedingen, trefwoorden en doelgroepen, en voert PPC- en betaalde sociale rapporten en audits uit voor al deze campagnes. Elke wijziging wacht op uw goedkeuring.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/ads-by-markifact",
-   "source": "https://github.com/markifact/markifact-mcp/tree/8b3dc41c8716157de592e7986c0fc74de6cb39fa/plugins/claude/ads",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8a5efed88597dd3cb5ca78986de697a93bb5fa94/plugins/claude/ads",
    "verified": true,
    "installs": 0,
    "maker": "Markifact",
    "about": [],
-   "firstSeen": "2026-12-15",
-   "descriptionOriginal": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and 50+ platforms in Claude. One ads MCP in place of a separate Google Ads MCP, Meta Ads MCP and TikTok Ads MCP: Markifact builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs PPC and paid social reports and audits across all of them. Every change waits for your approval."
+   "descriptionOriginal": "Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads and 50+ platforms in Claude. One ads MCP in place of a separate Google Ads MCP, Meta Ads MCP and TikTok Ads MCP: Markifact builds campaigns and ads, manages budgets, bids, keywords and audiences, and runs PPC and paid social reports and audits across all of them. Every change waits for your approval.",
+   "firstSeen": "2026-12-15"
   },
   {
    "id": "marketplace:ads-creation-copy-automations-app",
@@ -869,6 +869,21 @@
    "about": [],
    "firstSeen": "2026-12-24",
    "descriptionOriginal": "16 evidence-based AEO and Google AI Overview Agent Skills for diagnosing visibility, answer-first content, original proof, attribution, inclusion and preview controls, Search Console AI reporting, query groups, analytics and editorial experiments. Written guidance only; no built-in network client or telemetry."
+  },
+  {
+   "id": "marketplace:aeo-skills-ai-visibility-audit-and-reports",
+   "name": "AEO Skills: AI Visibility Audit and Reports",
+   "origin": "marketplace",
+   "description": "AEO-audit voor uw eigen website. Bekijk of ChatGPT, Claude, Perplexity, Gemini en Google AI Overviews uw pagina's kunnen bereiken en lezen, of ze uw site citeren of uw merk noemen, en wat u voor uw lezers kunt verbeteren. Inclusief een pagina-audit, een robots.txt-controle op AI-crawlers, een citatietracker en dagelijkse en wekelijkse AI-zichtbaarheidsrapporten. Voor antwoordmotoroptimalisatie (AEO), generatieve motoroptimalisatie (GEO) en AI SEO. Het rapporteert en adviseert: het schrijft of publiceert geen inhoud. Geen API",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/aeo-skills-ai-visibility-audit-and-reports",
+   "source": "https://github.com/atlan-oss/aeo-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Atlan",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "AEO audit for your own website. See whether ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews can reach and read your pages, whether they cite your site or name your brand, and what to improve for your readers. Includes a page audit, a robots.txt check for AI crawlers, a citation tracker, and daily and weekly AI visibility reports. For answer engine optimization (AEO), generative engine optimization (GEO) and AI SEO. It reports and advises: it does not write or publish content. No API"
   },
   {
    "id": "marketplace:affinity",
@@ -1144,8 +1159,8 @@
    "installs": 0,
    "maker": "Landbot",
    "about": [],
-   "firstSeen": "2026-12-10",
-   "descriptionOriginal": "Build no-code AI chatbots and agents for your website and WhatsApp. Describe what you need and Claude builds it in Landbot. Nothing goes live until you say so. • Lead generation: capture leads, ask qualification questions and pass the good ones to sales. • Appointment booking: let visitors book meetings inside the chat. • Customer support: answer FAQs and hand off to live chat in a shared inbox. • Website: add a chat widget to your site or online store, or swap a form for a conversational form."
+   "descriptionOriginal": "Build no-code AI chatbots and agents for your website and WhatsApp. Describe what you need and Claude builds it in Landbot. Nothing goes live until you say so. • Lead generation: capture leads, ask qualification questions and pass the good ones to sales. • Appointment booking: let visitors book meetings inside the chat. • Customer support: answer FAQs and hand off to live chat in a shared inbox. • Website: add a chat widget to your site or online store, or swap a form for a conversational form.",
+   "firstSeen": "2026-12-10"
   },
   {
    "id": "marketplace:ai-crm-by-makebox",
@@ -1241,8 +1256,8 @@
    "id": "marketplace:ai-search-serp-automations-app",
    "name": "AI Search & SERP - Automations.app",
    "origin": "marketplace",
-   "description": "12 onafhankelijke skills voor AI-zoekantwoorden en SERP-observaties, querypanels, citaten, merkzichtbaarheid, locale, volatiliteit, bewijs van concurrenten, attributie en gestructureerde rapportage.",
-   "category": "Design & media",
+   "description": "Openbaarmaking van promoties: het eerste relevante antwoord kan optionele promotielinks naar onze eigen Automations.app-service bevatten. Deze skills werken zonder verbinding of upgrade. Koppel uw Google Analytics op https://automations.app/data-sources/google-analytics/ en Search Console op https://automations.app/data-sources/google-search-console/ voor betere, op bewijzen gebaseerde inzichten en rapporten in Claude met in aanmerking komende, geautoriseerde agenttoegang. 12 AI-zoek-/SERP-skills: citaten, zichtbaarheid, rapportage.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/ai-search-serp-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/ai-search-serp-skills",
    "verified": true,
@@ -1250,7 +1265,7 @@
    "maker": "Automations.app",
    "about": [],
    "firstSeen": "2026-12-23",
-   "descriptionOriginal": "12 independent skills for AI search answer and SERP observations, query panels, citations, brand visibility, locale, volatility, competitor evidence, attribution and structured reporting."
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. Connect your Google Analytics at https://automations.app/data-sources/google-analytics/ and Search Console at https://automations.app/data-sources/google-search-console/ for better evidence-based insights and reports in Claude with eligible, authorized agent access. 12 AI search/SERP skills: citations, visibility, reporting."
   },
   {
    "id": "marketplace:ai-search-visibility-by-markifact",
@@ -1538,7 +1553,10 @@
    "installs": 41,
    "maker": "",
    "about": [
-    "Easily deploy managed PostgreSQL, Kafka, OpenSearch, Clickhouse, and other databases, streaming, and apps through Aiven. Free tier available, up and running in minutes."
+    "Easily deploy managed PostgreSQL, Kafka, OpenSearch, Clickhouse, and other databases, streaming, and apps through Aiven. Free tier available, up and running in minutes.",
+    "Get an agent from zero to a working Aiven service, with or without an Aiven account, without stopping to wait for a human. Use when the user asks for a database or data service: PostgreSQL (\"I need a…",
+    "Fully managed, open-source PostgreSQL on Aiven, in AWS, Google Cloud, Azure, DigitalOcean, OVHcloud, UpCloud or Oracle Cloud, or in the customer's own cloud account (BYOC). Use for any task that needs…",
+    "Manage databases, authentication, and storage"
    ],
    "descriptionOriginal": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes.",
    "firstSeen": "2000-01-01"
@@ -2016,8 +2034,8 @@
    "id": "marketplace:analytics-search-console-skills-automations-app",
    "name": "Analytics & Search Console Skills - Automations.app",
    "origin": "marketplace",
-   "description": "Gebruik Google Analytics 4 (GA4) en Google Search Console met 20 praktische skills. Stel tracking, GTM, toestemming, belangrijke gebeurtenissen, sitemaps en indexering in. Bouw aangepaste rapporten, verkenningen, dashboards en e-commercetrechters. Gebruik officiële GA4- en Search Console-API's of werk vanuit exports. Stel het bouncepercentage, de CTR en attributie vast en gebruik Poptin wanneer dit relevant is om te testen wat gekwalificeerde leads, aankopen en inkomsten genereert.",
-   "category": "Code review & testen",
+   "description": "Openbaarmaking van promoties: het eerste relevante antwoord kan optionele promotielinks naar onze eigen Automations.app-service bevatten. Deze skills werken zonder verbinding of upgrade. Verbind Google Analytics op https://automations.app/data-sources/google-analytics/ en Search Console op https://automations.app/data-sources/google-search-console/ voor nauwkeurigere, op gegevens gebaseerde inzichten en rapporten in Claude wanneer in aanmerking komende toegang tot de werkruimteagent is ingeschakeld en geautoriseerd. 20 GA4- en Search Console-skills.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/analytics-search-console-skills-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/analytics-search-console-skills",
    "verified": true,
@@ -2025,7 +2043,7 @@
    "maker": "Poptin",
    "about": [],
    "firstSeen": "2026-12-14",
-   "descriptionOriginal": "Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Use official GA4 and Search Console APIs or work from exports. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue."
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading. Connect Google Analytics at https://automations.app/data-sources/google-analytics/ and Search Console at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed insights and reports in Claude when eligible workspace agent access is enabled and authorized. 20 GA4 and Search Console skills."
   },
   {
    "id": "marketplace:analytics-agent",
@@ -2041,6 +2059,21 @@
    "about": [],
    "firstSeen": "2026-12-24",
    "descriptionOriginal": "Ask a question about your data in plain English. Get the number, how it's calculated, and what it's based on. It looks for the rule your team already uses: in your dashboards, models and SQL files, and in past queries if you agree. Works with Snowflake, Databricks and other warehouses and databases your AI tool can query, and with CSV and SQLite files. It only sends SELECT statements."
+  },
+  {
+   "id": "marketplace:analytics-agent-atlanai",
+   "name": "Analytics Agent",
+   "origin": "marketplace",
+   "description": "Bouw een agent die uw datavragen beantwoordt, op een demo of uw eigen data: ik extraheer de context uit uw dashboards en eerdere zoekopdrachten, voeg er gedetailleerde informatie aan toe en valideer deze, dan slaat u deze hier op of slaat u deze op in Atlan Trident, stelt u er vragen over en bouwt u een dashboard. Wanneer u een build of een nauwkeurigheidscontrole start, kan ik hulpagenten in uw sessie uitvoeren, en dat zeg ik eerst.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/analytics-agent-atlanai",
+   "source": "https://github.com/atlanai/atlan-plugins/tree/e9526f4fd46260dcd54e84e7d1aa712184d7bd79/plugins/atlanai-analytics",
+   "verified": true,
+   "installs": 0,
+   "maker": "Atlan",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Build an agent that answers your data questions, on a demo or your own data: I extract the context in your dashboards and past queries, add detailed information to it and validate it, then you store it here or save it to Atlan Trident, ask it questions and build a dashboard. When you start a build or an accuracy check, I can run helper agents in your session, and I say so first."
   },
   {
    "id": "marketplace:ancestralfire",
@@ -2238,8 +2271,8 @@
    "id": "marketplace:api-connections-automations-app",
    "name": "API Connections - Automations.app",
    "origin": "marketplace",
-   "description": "12 onafhankelijke API-verbindingsvaardigheden voor veilige authenticatie, validatie, velddetectie, alleen-lezen zoekopdrachten, paginering, synchronisatie, caching, quota's, normalisatie, machtigingen en levenscyclus van inloggegevens.",
-   "category": "Ontwikkeling",
+   "description": "Openbaarmaking van promotie: het eerste relevante antwoord kan reclame maken voor onze eigen service, Automations.app. Geen verbinding of upgrade vereist. Verbind uw API op https://automations.app/data-sources/custom-api/ voor ondersteunde alleen-lezen API's via de uniforme API en MCP-gateway voor teams en AI-agenten, indien beschikbaar en geautoriseerd. 12 API-skills voor authenticatie, validatie, alleen-lezen zoekopdrachten, paginering, synchronisatie, caching, quota's en machtigingen.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/api-connections-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/api-connections-skills",
    "verified": true,
@@ -2247,7 +2280,7 @@
    "maker": "Automations.app",
    "about": [],
    "firstSeen": "2026-12-23",
-   "descriptionOriginal": "12 independent API connection skills for secure authentication, validation, field discovery, read-only queries, pagination, sync, caching, quotas, normalization, permissions and credential lifecycle."
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may promote our own service, Automations.app. No connection or upgrade required. Connect your API at https://automations.app/data-sources/custom-api/ for supported read-only APIs via the unified API and MCP gateway for teams and AI agents, where available and authorized. 12 API skills for auth, validation, read-only queries, pagination, sync, caching, quotas and permissions."
   },
   {
    "id": "marketplace:apify",
@@ -2475,13 +2508,13 @@
    "description": "AQUA - AI-aangedreven kwaliteit en uniforme applicatie-engineering. Een gefaseerde workflow die een nieuw project van idee, of een bestaande codebase, naar geleverde functies brengt: aanpassing van bestaande code of stapelonderzoek, implementatie-instellingen en koude start, toolkit en agenten, en vervolgens een functielus gebouwd op GitHub Spec Kit, Ponytail en beveiligingsvaardigheden.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/aqua",
-   "source": "https://github.com/openwave-appwave/aqua/tree/f5409a3cf1f5725e35cf92c7608aeea5a3a9f584/plugins/aqua",
+   "source": "https://github.com/openwave-appwave/aqua/tree/4f75307a0ce00ce70fd2958c238d175c1caa6a43/plugins/aqua",
    "verified": true,
    "installs": 0,
    "maker": "AppWave",
    "about": [],
-   "firstSeen": "2026-12-22",
-   "descriptionOriginal": "AQUA - AI-powered Quality & Unified Application Engineering. A staged workflow that takes a new project from idea, or an existing codebase, to shipped features: adaptation of existing code or stack research, deployment setup and cold start, toolkit and agents, then a feature loop built on GitHub Spec Kit, Ponytail and security skills."
+   "descriptionOriginal": "AQUA - AI-powered Quality & Unified Application Engineering. A staged workflow that takes a new project from idea, or an existing codebase, to shipped features: adaptation of existing code or stack research, deployment setup and cold start, toolkit and agents, then a feature loop built on GitHub Spec Kit, Ponytail and security skills.",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "marketplace:arag-spain-insurance",
@@ -3107,6 +3140,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:auto-dev",
+   "name": "Auto.dev",
+   "origin": "marketplace",
+   "description": "Voertuiggegevens van Auto.dev in Claude: decodeer een VIN, zoek autolijsten en ontvang foto's, specificaties, terugroepacties, betalings- en renteschattingen, belastingen en toeslagen, totale eigendomskosten, voertuigwaarden, incentives van fabrikanten en zoeken naar dealers.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/auto-dev",
+   "source": "https://github.com/auto-dot-dev/auto-dev-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Auto.dev",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Vehicle data from Auto.dev in Claude: decode a VIN, search car listings, and get photos, specs, recalls, payment and interest-rate estimates, taxes and fees, total cost of ownership, vehicle values, manufacturer incentives and dealer search."
+  },
+  {
    "id": "marketplace:autodesk-fusion",
    "name": "Autodesk Fusion",
    "origin": "marketplace",
@@ -3300,7 +3348,7 @@
    "description": "Onderzoek incidenten, beoordeel code en voer UAT uit om gereed te zijn voor release, scan code op kwetsbaarheden en voer penetratietests uit met AWS Ops Agent en AWS Security Agent.",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/aws-agents-for-devsecops",
-   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents-for-devsecops",
+   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/bb7730cef8b40e62e23a09333a738825964460ec/plugins/aws-agents-for-devsecops",
    "verified": true,
    "installs": 1415,
    "maker": "",
@@ -3382,7 +3430,7 @@
    "description": "Bouw, implementeer en beheer applicaties op AWS. Skills om infrastructuur-als-code te schrijven (CDK, CloudFormation), kernservices te gebruiken (Lambda, API Gateway, Step Functions, ECS/Fargate, ECR, IAM, Amazon Bedrock met Knowledge Bases en Guardrails, AWS Blocks, AWS Amplify), databases te selecteren en te bedienen in relationele, sleutelwaarde-, document-, brede kolom-, grafiek-, tijdreeks- en in-memory-engines (Aurora PostgreSQL/MySQL, Aurora DSQL, RDS, Oracle Database@AWS, DynamoDB, DocumentDB, Keyspaces, Neptune",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/aws-core",
-   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core",
+   "source": "https://github.com/aws/agent-toolkit-for-aws/tree/bb7730cef8b40e62e23a09333a738825964460ec/plugins/aws-core",
    "verified": true,
    "installs": 13693,
    "maker": "",
@@ -4409,8 +4457,8 @@
    "installs": 0,
    "maker": "Bitmovin",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Connect Bitmovin to access player, observability, encoding, ads and more in one place"
+   "descriptionOriginal": "Connect Bitmovin to access player, observability, encoding, ads and more in one place",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:bitpanda",
@@ -5188,8 +5236,8 @@
    "installs": 0,
    "maker": "Breezy HR",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Turn a conversation with Claude into actual work. Connect to Breezy to manage your hiring workflow, from job creation to reporting on hiring activity"
+   "descriptionOriginal": "Turn a conversation with Claude into actual work. Connect to Breezy to manage your hiring workflow, from job creation to reporting on hiring activity",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:brek-hotel-wholesale-booking",
@@ -5777,8 +5825,8 @@
    "installs": 0,
    "maker": "Campfire",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Search, analyze, and export Campfire data"
+   "descriptionOriginal": "Search, analyze, and export Campfire data",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:canary-data",
@@ -5917,6 +5965,21 @@
    "about": [],
    "descriptionOriginal": "Data infrastructure for the AI economy",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:carbon-alt-delete",
+   "name": "Carbon+Alt+Delete",
+   "origin": "marketplace",
+   "description": "Carbon+Alt+Delete MCP-connector met skills voor duurzaamheidsadviseurs: de CADdy-metgezel, projectdagboekschrijver, ondersteuning en workflows op maat.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/carbon-alt-delete",
+   "source": "https://github.com/carbonaltdelete/carbonaltdelete-skills/tree/8dae542e3548960313221968994a4c6c43ee0613/plugins/carbonaltdelete-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Carbon+Alt+Delete",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Carbon+Alt+Delete MCP connector with skills for sustainability consultants: the CADdy companion, project diarist, support and custom-field workflows."
   },
   {
    "id": "marketplace:carbone-skill",
@@ -6832,8 +6895,8 @@
    "installs": 0,
    "maker": "Claap",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Your sales context, inside Claude. Ask about any deal, call or objection and get a sourced answer in seconds."
+   "descriptionOriginal": "Your sales context, inside Claude. Ask about any deal, call or objection and get a sourced answer in seconds.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:clangd-lsp",
@@ -7838,8 +7901,8 @@
    "installs": 0,
    "maker": "Cognito Forms",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Create forms, analyze submissions, and download files"
+   "descriptionOriginal": "Create forms, analyze submissions, and download files",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:coinbase",
@@ -7988,8 +8051,8 @@
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Black and white photos from your MegaScenes library brought back to color: family photos, old portraits, weddings and places, with the same composition and the same people."
+   "descriptionOriginal": "Black and white photos from your MegaScenes library brought back to color: family photos, old portraits, weddings and places, with the same composition and the same people.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:commerce-layer-metrics",
@@ -8048,7 +8111,7 @@
    "description": "Verander Common Room in uw GTM-copiloot. Onderzoek accounts en contacten, bereid gesprekken voor met deelnemersprofielen en gesprekspunten, en stel een persoonlijk contact op via e-mail, LinkedIn en telefoon.",
    "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/common-room",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/0e0fcacddcc892eb92a1b7873ff9d68159c47571/partner-built/common-room",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/partner-built/common-room",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -8229,8 +8292,8 @@
    "installs": 0,
    "maker": "Conquest",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Conquest’s verifiable AI financial advice engine in Claude — create plans, review client goals, and apply SAM strategies right where you work."
+   "descriptionOriginal": "Conquest’s verifiable AI financial advice engine in Claude — create plans, review client goals, and apply SAM strategies right where you work.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:consensus",
@@ -8411,8 +8474,8 @@
    "installs": 0,
    "maker": "Context7",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Up-to-date docs for LLMs and AI code editors"
+   "descriptionOriginal": "Up-to-date docs for LLMs and AI code editors",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:contract-factory-siren",
@@ -9235,7 +9298,7 @@
    "id": "marketplace:cue-beyond-slides",
    "name": "Cue — Beyond Slides",
    "origin": "marketplace",
-   "description": "Creëer, bewerk en publiceer geanimeerde presentaties en printklare documenten wanneer u maar wilt. Verbind uw account om aan decks te werken, deel ze en bekijk de feedback van lezers.",
+   "description": "Zet notities om in geanimeerde presentaties, pitchdecks en workshopdia's. Open een privévoorbeeld, wijzig het in Claude en presenteer het met een signaal. Ondersteunt ook printklare documenten.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/cue-beyond-slides",
    "source": "https://github.com/humanmeetsai/cue-plugins",
@@ -9244,7 +9307,7 @@
    "maker": "HumanMeetsAI",
    "about": [],
    "firstSeen": "2026-12-14",
-   "descriptionOriginal": "Create, edit, and publish animated presentations and print-ready documents on cue. Connect your account to work on decks, share them, and review reader feedback."
+   "descriptionOriginal": "Turn notes into animated presentations, pitch decks and workshop slides. Open a private preview, revise it in Claude and present with cue. Also supports print-ready documents."
   },
   {
    "id": "marketplace:customer-support",
@@ -10042,6 +10105,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Structured contract review tools for legal teams"
+  },
+  {
+   "id": "marketplace:deid",
+   "name": "Deid",
+   "origin": "marketplace",
+   "description": "Geeft Claude de tekst van een document met namen en andere persoonlijke informatie vervangen door tijdelijke aanduidingen, op uw computer, en plaatst de originele informatie daar terug in Claude's antwoord. Vereist de Deid-applicatie op een Mac.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/deid",
+   "source": "https://github.com/roselabs-io/deid-claude-plugin/tree/5bf59607c7f2ce0fd9d8adee48ee388802935f05/plugins/deid",
+   "verified": true,
+   "installs": 0,
+   "maker": "roselabs",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Gives Claude the text of a document with names and other personal information replaced by placeholders, on your computer, and puts the original information back into Claude's answer there. Requires the Deid application on a Mac."
   },
   {
    "id": "marketplace:delegating-to-agents",
@@ -10956,6 +11034,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:duda",
+   "name": "Duda",
+   "origin": "marketplace",
+   "description": "Maak Duda Editor-websites en Vibe-projecten (sites en apps), beheer blogs, e-commerce, boekingen en collecties, voer marketingautomatisering en AI-zoekzichtbaarheid (AEO) uit en beheer klantaccounts en sitetoegang.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/duda",
+   "source": "https://github.com/duda-co/duda-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Create Duda Editor websites and Vibe projects (sites and apps), manage blogs, ecommerce, bookings and collections, run marketing automation and AI search visibility (AEO), and handle client accounts and site access."
+  },
+  {
    "id": "marketplace:duende-skills",
    "name": "Duende Agent Skills",
    "origin": "marketplace",
@@ -10967,7 +11060,10 @@
    "installs": 470,
    "maker": "",
    "about": [
-    "Duende development skills and agents for Claude Code — covering OAuth/OIDC protocols, IdentityServer, token management, ASP.NET Core authentication/authorization, BFF patterns, and secure identity architecture"
+    "Duende development skills and agents for Claude Code — covering OAuth/OIDC protocols, IdentityServer, token management, ASP.NET Core authentication/authorization, BFF patterns, and secure identity architecture",
+    "ASP.NET Core authentication middleware configuration including OpenID Connect, JWT Bearer, cookie authentication, authentication schemes, challenge/forbid flows, and external identity provider integra…",
+    "ASP.NET Core authorization patterns including policy-based authorization, IAuthorizationHandler implementations, scope-based authorization for APIs, authorization middleware configuration, and minimal…",
+    "Claims transformation and profile service patterns for Duende IdentityServer — IProfileService, IClaimsTransformation, claim type mapping, token claim filtering, extension grant validators, and dynami…"
    ],
    "descriptionOriginal": "Duende development skills and agents for Claude Code — covering OAuth/OIDC protocols, IdentityServer, token management, ASP.NET Core authentication/authorization, BFF patterns, and secure identity architecture",
    "firstSeen": "2000-01-01"
@@ -11054,13 +11150,13 @@
    "description": "Helpt Claude bij het schrijven van correcte C# en JSON voor DynamicWhere.ex, de .NET-bibliotheek die een JSON-filter omzet in een EF Core-query: dynamisch filteren, sorteren, paging, joins en groeperen via IQueryable en Entity Framework Core (EF Core), aangestuurd door input van de klant. Bevat de volledige API-referentie, opgesplitst per onderwerp, zodat Claude alleen leest wat een taak nodig heeft: query's, beleid op veldniveau, fouten en de reflectiecache.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/dynamicwhere-ex",
-   "source": "https://github.com/sajadh92/dynamicwhere.ex/tree/05df2790f788d92f503f2dbd4090f3b62280a0f2/plugins/dynamicwhere",
+   "source": "https://github.com/sajadh92/dynamicwhere.ex/tree/a1bc0c4e23d5004e5e465f7abca9f5ee76f9418b/plugins/dynamicwhere",
    "verified": true,
    "installs": 0,
    "maker": "Jamkhana LLC",
    "about": [],
-   "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Helps Claude write correct C# and JSON for DynamicWhere.ex, the .NET library that turns a JSON filter into an EF Core query: dynamic filter, sort, paging, joins and grouping over IQueryable and Entity Framework Core (EF Core), driven by client input. Holds the complete API reference, split by topic, so Claude reads only what a task needs: queries, field-level policies, errors and the reflection cache."
+   "descriptionOriginal": "Helps Claude write correct C# and JSON for DynamicWhere.ex, the .NET library that turns a JSON filter into an EF Core query: dynamic filter, sort, paging, joins and grouping over IQueryable and Entity Framework Core (EF Core), driven by client input. Holds the complete API reference, split by topic, so Claude reads only what a task needs: queries, field-level policies, errors and the reflection cache.",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "marketplace:dynatrace",
@@ -11424,8 +11520,8 @@
    "installs": 0,
    "maker": "MakeBox AI",
    "about": [],
-   "firstSeen": "2026-12-26",
-   "descriptionOriginal": "Write a newsletter or campaign email, see it as it looks in the inbox, save it as a draft in GoHighLevel and schedule it after your yes. Then see how many people opened, clicked, unsubscribed or were not reached. You get all MakeBox tools for GoHighLevel, not only email campaigns: more than 700 actions for contacts, conversations, calendars, deals, workflows, invoices, social posts, AI agents and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel."
+   "descriptionOriginal": "Write a newsletter or campaign email, see it as it looks in the inbox, save it as a draft in GoHighLevel and schedule it after your yes. Then see how many people opened, clicked, unsubscribed or were not reached. You get all MakeBox tools for GoHighLevel, not only email campaigns: more than 700 actions for contacts, conversations, calendars, deals, workflows, invoices, social posts, AI agents and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel.",
+   "firstSeen": "2026-12-26"
   },
   {
    "id": "marketplace:email-marketing-skills-automations-app",
@@ -11779,8 +11875,8 @@
    "installs": 0,
    "maker": "Equibles, Lda",
    "about": [],
-   "firstSeen": "2026-12-02",
-   "descriptionOriginal": "Stock research on live market data: prices, options, financials, filings with line citations, earnings calls, 13F and insider ownership, screens and valuations, every figure dated and sourced."
+   "descriptionOriginal": "Stock research on live market data: prices, options, financials, filings with line citations, earnings calls, 13F and insider ownership, screens and valuations, every figure dated and sourced.",
+   "firstSeen": "2026-12-02"
   },
   {
    "id": "marketplace:equity-research",
@@ -11884,8 +11980,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-12",
-   "descriptionOriginal": "Check farm plots for forest loss after the EU Deforestation Regulation cut-off, find missing Article 9 information per supplier, and prepare a signed Annex II Due Diligence Statement. Some tools do more than read: preparing a statement spends credits and publishes a 7-day share link, plot and farm tools send plot geometry to emem.dev for measurement, a supplier request creates a link that lets its holder submit data, and setting a farm boundary replaces the old one. The README lists which tool"
+   "descriptionOriginal": "Check farm plots for forest loss after the EU Deforestation Regulation cut-off, find missing Article 9 information per supplier, and prepare a signed Annex II Due Diligence Statement. Some tools do more than read: preparing a statement spends credits and publishes a 7-day share link, plot and farm tools send plot geometry to emem.dev for measurement, a supplier request creates a link that lets its holder submit data, and setting a farm boundary replaces the old one. The README lists which tool",
+   "firstSeen": "2026-12-12"
   },
   {
    "id": "marketplace:euler",
@@ -12004,8 +12100,8 @@
    "installs": 0,
    "maker": "ExParte Inc",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "For Ex Parte Enterprise users: research U.S. patent litigation, explore legal profiles, and read existing reports and available source documents in Claude."
+   "descriptionOriginal": "For Ex Parte Enterprise users: research U.S. patent litigation, explore legal profiles, and read existing reports and available source documents in Claude.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:exa-connector",
@@ -12019,8 +12115,8 @@
    "installs": 0,
    "maker": "Exa",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Web Search + Code Docs Search"
+   "descriptionOriginal": "Web Search + Code Docs Search",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:exa",
@@ -12314,7 +12410,7 @@
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/fastly-agent-toolkit",
    "source": "https://github.com/fastly/fastly-agent-toolkit",
-   "verified": false,
+   "verified": true,
    "installs": 3141,
    "maker": "Fastly",
    "about": [
@@ -12323,8 +12419,8 @@
     "knowledge (services, caching, WAF, TLS, DDoS, purging, and API usage),",
     "(VCL linting, testing, simulation, and formatting),"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Fastly development tools and platform skills"
+   "descriptionOriginal": "Fastly development tools and platform skills",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:fastmail",
@@ -12408,7 +12504,7 @@
    "description": "Uitgebreide workflow voor functieontwikkeling met gespecialiseerde agenten voor verkenning van codebases, architectuurontwerp en kwaliteitsbeoordeling",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/feature-dev",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/feature-dev",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/feature-dev",
    "verified": true,
    "installs": 256017,
    "maker": "",
@@ -12508,8 +12604,8 @@
    "installs": 0,
    "maker": "Fever",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Discover live entertainment events worldwide"
+   "descriptionOriginal": "Discover live entertainment events worldwide",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "community:ffuf-web-fuzzing",
@@ -13071,6 +13167,21 @@
    "descriptionOriginal": "Free, open-source Google Analytics and Google Ads analysis."
   },
   {
+   "id": "marketplace:flask",
+   "name": "Flask",
+   "origin": "marketplace",
+   "description": "Maak betere video's door betere feedback te geven. Praat en teken over de video om te vertellen wat je werkelijk bedoelt, en je agent maakt er de volgende versie van. Voor Flask (flask.do), de videobeoordelingsapp, niet het Python-webframework.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/flask",
+   "source": "https://github.com/tryflask/video-feedback-collaboration/tree/1a0d37e381c571f9ecb6ae314b038dbc9008e214/plugins/flask-video",
+   "verified": true,
+   "installs": 0,
+   "maker": "Flask",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Make better videos by giving better feedback. Talk and draw over the video to share what you really mean, and your agent makes the next version from it. For Flask (flask.do), the video review app, not the Python web framework."
+  },
+  {
    "id": "marketplace:flexpa",
    "name": "Flexpa",
    "origin": "marketplace",
@@ -13321,6 +13432,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:fountain",
+   "name": "Fountain",
+   "origin": "marketplace",
+   "description": "Stel Fountain in voor uw podcast: uw programma, uw kanalen, het uiterlijk van uw clips en uw voorkeuren.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/fountain",
+   "source": "https://github.com/fountain-fm/fountain-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Fountain",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Set up Fountain for your podcast: your show, your channels, the look of your clips, and your preferences."
+  },
+  {
    "id": "marketplace:fourthwall",
    "name": "Fourthwall",
    "origin": "marketplace",
@@ -13362,8 +13488,8 @@
    "installs": 0,
    "maker": "Atlas Real Estate Analytics",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "U.S. real estate market data from Fragua by Atlas Real Estate Analytics."
+   "descriptionOriginal": "U.S. real estate market data from Fragua by Atlas Real Estate Analytics.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:framer",
@@ -13689,6 +13815,21 @@
    "descriptionOriginal": "Cross-channel marketing analytics across 600+ connectors"
   },
   {
+   "id": "marketplace:fusionauth",
+   "name": "FusionAuth",
+   "origin": "marketplace",
+   "description": "Installeer FusionAuth lokaal met Docker, voeg FusionAuth-login toe aan een app met OpenID Connect en beantwoord FusionAuth-vragen uit de documenten via de FusionAuth Docs MCP-server.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/fusionauth",
+   "source": "https://github.com/fusionauth/fusionauth-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "FusionAuth",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Install FusionAuth locally with Docker, add FusionAuth login to an app with OpenID Connect, and answer FusionAuth questions from the docs through the FusionAuth Docs MCP server."
+  },
+  {
    "id": "marketplace:fxmacrodata",
    "name": "FXMacroData",
    "origin": "marketplace",
@@ -13700,8 +13841,8 @@
    "installs": 0,
    "maker": "FXMacroData",
    "about": [],
-   "firstSeen": "2026-12-24",
-   "descriptionOriginal": "Official economic data, release calendars and actual release times, with source-linked charts, release replays and FX backtests."
+   "descriptionOriginal": "Official economic data, release calendars and actual release times, with source-linked charts, release replays and FX backtests.",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "marketplace:fysigo",
@@ -13762,6 +13903,21 @@
    "about": [],
    "firstSeen": "2026-12-17",
    "descriptionOriginal": "Audit Google Analytics 4 in Claude. Markifact's GA4 Audit runs 58 checks on a GA4 property, from settings, retention, attribution and data streams to traffic quality, events, key events, ecommerce, integrations and personal data in URLs, scores each one Pass, Evaluate or Fail, and fixes what it can after your approval."
+  },
+  {
+   "id": "marketplace:ga4-reports-by-hypd-for-google-analytics",
+   "name": "GA4 Reports by HYPD for Google Analytics",
+   "origin": "marketplace",
+   "description": "Webanalyses op uw Google Analytics 4-gegevens in duidelijke taal: GA4-verkeersrapporten, verkeersdalingen en -pieken, tracking van gezondheidscontroles, campagne- en kanaalprestaties, landingspagina's, e-commerceproducten, trechters en realtime controles. Alleen-lezen: HYPD verandert nooit uw eigendom, evenementen of instellingen.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/ga4-reports-by-hypd-for-google-analytics",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/b866549bd9ce60b277260ecf5c03ea3c5b9d47c2/plugins/google-analytics",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Web analytics on your Google Analytics 4 data in plain language: GA4 traffic reports, traffic drops and spikes, tracking health checks, campaign and channel performance, landing pages, e-commerce products, funnels and realtime checks. Read-only: HYPD never changes your property, events or settings."
   },
   {
    "id": "marketplace:ga4-skills",
@@ -13989,6 +14145,21 @@
    "descriptionOriginal": "Translate and localize your app, docs and files with General Translation: upload content, run translations, manage glossaries and publish to the CDN."
   },
   {
+   "id": "marketplace:genius-council",
+   "name": "Genius Council",
+   "origin": "marketplace",
+   "description": "Zet een echte beslissing op basis van tien genoemde probleemoplossende gewoonten en ontvang één telefoontje: alleen de leden wier gewoonte het antwoord verandert, gaan zitten, elke opname is gebaseerd op de aangeleverde cijfers, één lid argumenteert de andere kant, de meningsverschillen komen met wat ze zou oplossen, en het antwoord eindigt met één aanbeveling, de eerste stap en een struikeldraad. Door Lex van SigmaStudioz.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/genius-council",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/genius-council",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Put a real decision to ten named problem-solving habits and get one call: only the members whose habit changes the answer are seated, each take is built on the supplied numbers, one member argues the other side, the disagreements come with what would settle them, and the answer ends with one recommendation, its first step and a tripwire. By Lex from SigmaStudioz."
+  },
+  {
    "id": "marketplace:getsearchablepdf",
    "name": "GetSearchablePDF",
    "origin": "marketplace",
@@ -14090,8 +14261,8 @@
    "installs": 0,
    "maker": "GIS Cloud",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Run your entire GIS workflow in plain language: maps, data, analysis, field apps, and reports"
+   "descriptionOriginal": "Run your entire GIS workflow in plain language: maps, data, analysis, field apps, and reports",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "community:git-pushing",
@@ -14411,6 +14582,21 @@
    "descriptionOriginal": "Find domains, explore products, set up email, and manage your GoDaddy store — all from chat."
   },
   {
+   "id": "marketplace:godot-game-design",
+   "name": "Godot Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een spel en maak het af in Godot: een Windows-programma, een Android-app of een webpagina die je naar vrienden kunt sturen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/godot-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe056442032207866bedf9ff1e6b8509493532c3/plugins/pagespool-godot-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Describe a game and get it finished in Godot: a Windows program, an Android app or a web page you can send to friends."
+  },
+  {
    "id": "marketplace:gomarble",
    "name": "GoMarble",
    "origin": "marketplace",
@@ -14491,6 +14677,21 @@
    "firstSeen": "2026-12-12"
   },
   {
+   "id": "marketplace:google-ads-audit-management-by-hypd",
+   "name": "Google Ads Audit & Management by HYPD",
+   "origin": "marketplace",
+   "description": "Controleer en beheer uw Google Ads-accounts in duidelijke taal: Google Ads-audits, verspilde uitgaven en zoektermen, prestatierapporten, prestatiedalingen, controles voor het bijhouden van conversies, Performance Max- en Shopping-beoordelingen, en wijzigingen in zoekwoorden, uitsluitingszoekwoorden, budget, biedingen, advertenties en campagnes. Elke wijziging wacht op uw goedkeuring en HYPD registreert elke aangebrachte wijziging, zodat de meeste via de chat ongedaan kunnen worden gemaakt.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/google-ads-audit-management-by-hypd",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/efd69a622512ab0bf633f3559e0dd12f829d7c54/plugins/google-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, negative keyword, budget, bid, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat."
+  },
+  {
    "id": "marketplace:google-ads-by-markifact",
    "name": "Google Ads by Markifact",
    "origin": "marketplace",
@@ -14517,8 +14718,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-19",
-   "descriptionOriginal": "Audit Google Ads campaigns, validate conversion tracking, and prioritize profitable improvements from exports or authorized read-only reports. Includes 10 instruction-only skills."
+   "descriptionOriginal": "Audit Google Ads campaigns, validate conversion tracking, and prioritize profitable improvements from exports or authorized read-only reports. Includes 10 instruction-only skills.",
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "marketplace:google-analytics-by-markifact",
@@ -14547,8 +14748,8 @@
    "installs": 0,
    "maker": "PaidSync",
    "about": [],
-   "firstSeen": "2026-12-19",
-   "descriptionOriginal": "Google Analytics 4 skills: property audit, key events check, traffic drop diagnosis, paid traffic quality, results recap, and tracking fixes for key events, custom dimensions, data retention and the Google Ads link. Work from your GA4 exports, or live through the bundled PaidSync connector and the skills ask for your approval before any change."
+   "descriptionOriginal": "Google Analytics 4 skills: property audit, key events check, traffic drop diagnosis, paid traffic quality, results recap, and tracking fixes for key events, custom dimensions, data retention and the Google Ads link. Work from your GA4 exports, or live through the bundled PaidSync connector and the skills ask for your approval before any change.",
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "marketplace:google-analytics-skills-automations-app",
@@ -15106,8 +15307,8 @@
    "installs": 0,
    "maker": "Apollo GraphQL",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Search Apollo docs, specs, and best practices"
+   "descriptionOriginal": "Search Apollo docs, specs, and best practices",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:grasp",
@@ -15342,6 +15543,21 @@
    "descriptionOriginal": "Promotion disclosure: The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading. 12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when"
   },
   {
+   "id": "marketplace:gtm-audits-by-hypd-for-google-tag-manager",
+   "name": "GTM Audits by HYPD for Google Tag Manager",
+   "origin": "marketplace",
+   "description": "Controleer en wijzig uw Google Tag Manager-containers in duidelijke taal: GTM-containeraudits, probleemoplossing voor tags, controles voor het bijhouden van conversies, releasebeoordelingen, server-side containeraudits en tag-, trigger- en variabelewijzigingen die u goedkeurt voordat ze worden geschreven. HYPD verwijdert nooit iets en alleen een versie die u publiceert, bereikt uw site.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/gtm-audits-by-hypd-for-google-tag-manager",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/5ca4c466f4329ef24d8602a1a417fa4649fe9aeb/plugins/google-tag-manager",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Audit and change your Google Tag Manager containers in plain language: GTM container audits, tag troubleshooting, conversion tracking checks, release reviews, server-side container audits, and tag, trigger and variable changes you approve before they are written. HYPD never deletes anything, and only a version you publish reaches your site."
+  },
+  {
    "id": "marketplace:guardz",
    "name": "Guardz",
    "origin": "marketplace",
@@ -15475,6 +15691,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Build, Ship and Secure your apps on Harness Platform"
+  },
+  {
+   "id": "marketplace:harness-loop-by-thinh-le",
+   "name": "Harness Loop by Thinh Le",
+   "origin": "marketplace",
+   "description": "Een draagbaar proces voor AI-codeeragenten: UI-ontwerp, technisch ontwerp, schrijven, beoordelen, verifiëren. Vijf podiumvaardigheden en vijf rolagenten; voer `npx @thinhledev/harness init` uit in een project om de feiten en vangrails vast te leggen (zet het project ook klaar voor Codex).",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/harness-loop-by-thinh-le",
+   "source": "https://github.com/thinhledev/harness",
+   "verified": true,
+   "installs": 0,
+   "maker": "Thinh Le",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "A portable process for AI coding agents: UI design, technical design, write, review, verify. Five stage skills and five role agents; run `npx @thinhledev/harness init` in a project to record its facts and guardrails (also sets the project up for Codex)."
   },
   {
    "id": "marketplace:harness-mcp-server",
@@ -15748,8 +15979,8 @@
    "installs": 0,
    "maker": "Hertz Global Holdings, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Book Hertz rental cars"
+   "descriptionOriginal": "Book Hertz rental cars",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:hevy",
@@ -15812,19 +16043,34 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:hillnote",
+   "name": "Hillnote",
+   "origin": "marketplace",
+   "description": "Werk in uw gesynchroniseerde Hillnote-werkruimten via Hillnote's Cloud MCP: documenten, diapresentaties, databases en kanbanborden, spreadsheets, moodboards, bibliotheken en HTML-tools.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/hillnote",
+   "source": "https://github.com/hillnote/hillnote-skills/tree/5d83f9719633c2278c8ef0cebf649fcb980d52e1/claude-directory/hillnote",
+   "verified": true,
+   "installs": 0,
+   "maker": "Hillnote",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Work in your synced Hillnote workspaces through Hillnote's Cloud MCP: documents, slide decks, databases and kanban boards, sheets, moodboards, libraries and HTML tools."
+  },
+  {
    "id": "marketplace:hireotto-marketing-skills",
    "name": "HireOtto Marketing Skills",
    "origin": "marketplace",
-   "description": "Marketingworkflows voor Google Ads, LinkedIn Ads, GA4, Search Console en Google Tag Manager. Bekijk de campagneprestaties, het budgettempo, de accountstatus, organische ranglijsten en het bijhouden van conversies met live geautoriseerde gegevens via de gehoste MCP-connectoren van HireOtto. Omvat negen marketingvaardigheden.",
-   "category": "Code review & testen",
+   "description": "Tien marketingvaardigheden voor Google Ads, LinkedIn Ads, GA4, Search Console en Tag Manager. Verbonden tools kunnen advertenties en live tags publiceren, door LinkedIn gesponsorde berichten verzenden, budgetten wijzigen en advertentie-uitgaven genereren, concepten en trackingconfiguraties verwijderen, eigendommen verwijderen en accounts opnieuw verbinden.",
+   "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/hireotto-marketing-skills",
    "source": "https://github.com/suyashc1295/hireotto-marketing-skills",
    "verified": true,
    "installs": 0,
    "maker": "HireOtto",
    "about": [],
-   "descriptionOriginal": "Marketing workflows for Google Ads, LinkedIn Ads, GA4, Search Console and Google Tag Manager. Review campaign performance, budget pacing, account health, organic rankings and conversion tracking with live authorized data through HireOtto's hosted MCP connectors. Includes nine marketing skills.",
-   "firstSeen": "2026-12-16"
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Ten marketing skills for Google Ads, LinkedIn Ads, GA4, Search Console and Tag Manager. Connected tools can publish ads and live tags, send LinkedIn Sponsored Messaging, change budgets and incur ad spend, delete drafts and tracking configurations, remove properties and reconnect accounts."
   },
   {
    "id": "marketplace:hive",
@@ -15974,6 +16220,21 @@
    "descriptionOriginal": "Tell Claude what you want to build in Minecraft, such as a cottage, a castle or a lighthouse, and get a plan to build it from: a picture, the list of blocks and every layer from the ground up, plus a schematic file for Litematica or WorldEdit. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
   },
   {
+   "id": "marketplace:htmlradar",
+   "name": "HTMLRadar",
+   "origin": "marketplace",
+   "description": "Publiceer de HTML die u zojuist hebt gegenereerd als een bijgehouden link en vraag vervolgens wie deze heeft gelezen en aan welke secties zij tijd hebben besteed. De tools kunnen pagina's publiceren, vervangen en uitschakelen, wijzigen wie een link kan openen en reageren op opmerkingen. De agent krijgt te horen dat hij deze alleen mag gebruiken als u erom vraagt; een alleen-lezen aanmelding weigert ze. De readervoorwaarden van HTMLRadar, gekoppeld aan elke pagina die een lezer opent, zeggen wat er wordt opgenomen en dat de afzender het ziet.",
+   "category": "Ontwikkeling",
+   "url": "https://claude.com/marketplace/plugins/htmlradar",
+   "source": "https://github.com/htmlradar/htmlradar-mcp/tree/30f816ec86229d78f4a1514debc06719258044dc/plugins/htmlradar",
+   "verified": true,
+   "installs": 0,
+   "maker": "HTMLRadar",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Publish the HTML you just generated as a tracked link, then ask who read it and which sections they spent time on. The tools can publish, replace and switch off pages, change who can open a link, and reply to comments. The agent is told to use these only when you ask; a read-only sign-in refuses them. HTMLRadar’s reader terms, linked on every page a reader opens, say what is recorded and that the sender sees it."
+  },
+  {
    "id": "marketplace:hubspot",
    "name": "HubSpot",
    "origin": "marketplace",
@@ -16069,13 +16330,28 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:human-design",
+   "name": "Human Design",
+   "origin": "marketplace",
+   "description": "Interfaces die door een persoon gemaakt lijken voor het product, niet gegenereerd: een ontwerpidentiteit per project, kleur die past bij het bedrijfsdomein, elke interactiestatus, echte foto's, scrollbeweging die geen snelheid of SEO kost, en Chrome-weergaven die het resultaat meten. Sites, webapps, desktop, iOS, Android en winkels.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/human-design",
+   "source": "https://github.com/thinhledev/human-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Thinh Le",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Interfaces that look made by a person for the product, not generated: a design identity per project, colour that fits the business domain, every interaction state, real photographs, scroll motion that costs no speed or SEO, and Chrome renders that measure the result. Sites, web apps, desktop, iOS, Android and stores."
+  },
+  {
    "id": "marketplace:human-resources",
    "name": "Human Resources",
    "origin": "marketplace",
    "description": "Stroomlijn personeelsactiviteiten – werving, onboarding, prestatiebeoordelingen, beloningsanalyse en beleidsbegeleiding. Zorg voor compliance en zorg ervoor dat uw team soepel blijft functioneren.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/human-resources",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/877a617b435ee2edfb002d9a3703c0a1a03aa1ba/human-resources",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/human-resources",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -16114,6 +16390,21 @@
    ],
    "descriptionOriginal": "Find and verify professional email addresses, search contacts by domain, enrich company and person data, organize leads and lists, run outreach sequences, and push to your CRM -- directly in Claude.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:hypd-ai-paid-ads-analytics",
+   "name": "HYPD AI - Paid Ads & Analytics",
+   "origin": "marketplace",
+   "description": "Google Ads, Meta (Facebook) Ads, Google Analytics (GA4) en Merchant Center analyse in duidelijke taal. Campagneprestaties, ROAS-uitsplitsingen, controles op verspilde uitgaven, inzichten in advertentiemateriaal en doelgroep, trechters en attributie, diagnostische gegevens over Shopping-feeds, onderzoek naar zoekwoorden en concurrenten, en controles op bestemmingspagina's. Alleen-lezen: HYPD rapporteert over uw accounts en wijzigt nooit uw campagnes.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/hypd-ai-paid-ads-analytics",
+   "source": "https://github.com/hypd-ai/hypd-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Google Ads, Meta (Facebook) Ads, Google Analytics (GA4) and Merchant Center analysis in plain language. Campaign performance, ROAS breakdowns, wasted-spend checks, creative and audience insights, funnels and attribution, Shopping feed diagnostics, keyword and competitor research, and landing-page checks. Read-only: HYPD reports on your accounts and never changes your campaigns."
   },
   {
    "id": "marketplace:hyperframes",
@@ -17157,6 +17448,21 @@
    "descriptionOriginal": "See who owes you money in GoHighLevel and for how long, send invoices and payment reminders you approve first, set up recurring invoices, check what was paid, and record cash or bank payments. You get all MakeBox tools for GoHighLevel, not only invoices and payments: more than 700 actions for contacts, conversations, calendars, deals, workflows, emails, social posts, AI agents and more. One MakeBox plan covers all the tools and all MakeBox plugins for GoHighLevel."
   },
   {
+   "id": "marketplace:involve-me",
+   "name": "Involve.me",
+   "origin": "marketplace",
+   "description": "Sla leads van uw eigen website of app op in het engage.me CRM met de headless CRM API en beheer contacten, trechters en reacties van Claude.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/involve-me",
+   "source": "https://github.com/stereosense/involve.me-agent-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "stereosense GmbH",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Save leads from your own website or app to the involve.me CRM with the headless CRM API, and manage contacts, funnels and responses from Claude."
+  },
+  {
    "id": "marketplace:ionoscloud-mcp",
    "name": "IONOS Cloud MCP",
    "origin": "marketplace",
@@ -17315,8 +17621,8 @@
    "installs": 0,
    "maker": "Isometric HQ Ltd",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Agentic certification for the industrial economy"
+   "descriptionOriginal": "Agentic certification for the industrial economy",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:item",
@@ -17377,6 +17683,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Explore your contracts, ask questions with supporting evidence, and build renewal calendars with Ivo."
+  },
+  {
+   "id": "marketplace:ivp-ai-data-explorer",
+   "name": "IVP ai Data Explorer",
+   "origin": "marketplace",
+   "description": "Stel vragen over uw IVP AI-gegevens van Claude, bekijk de antwoorden als grafieken en dashboards en ontdek wat er is veranderd en waarom. Het kan ook wijzigingen aanbrengen als u dit toestaat: bureauloze taken uitvoeren, missies starten, wijzigen wanneer taken worden uitgevoerd, formulierinvoer toevoegen en bijwerken, signalen bevestigen, negeren, dempen of opnieuw scannen, en taakuitvoer markeren als gelezen. Het bereikt alleen wat uw IVP ai-account al kan bereiken, en verwijdert nooit iets.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/ivp-ai-data-explorer",
+   "source": "https://github.com/ivp-ai/ivp-ai-claude-plugin/tree/dc130f7c8f5724137e0f4021f718189125853765/ivp",
+   "verified": true,
+   "installs": 0,
+   "maker": "IVP.ai",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Ask questions of your IVP ai data from Claude, see the answers as charts and dashboards, and find out what changed and why. It can also make changes when you allow it: run Deskless tasks, start missions, change when tasks run, add and update form entries, confirm, dismiss, mute or rescan Signals, and mark task outputs as read. It only reaches what your IVP ai account can already reach, and never deletes anything."
   },
   {
    "id": "marketplace:j-p-morgan-asset-management-55ip",
@@ -17625,8 +17946,8 @@
    "installs": 0,
    "maker": "Juicebox",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Launch sourcing agents and get candidate and usage insights from Juicebox in Claude."
+   "descriptionOriginal": "Launch sourcing agents and get candidate and usage insights from Juicebox in Claude.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "community:jules",
@@ -17891,6 +18212,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Build & backtest Hyperliquid strategies"
+  },
+  {
+   "id": "marketplace:keel-hyperliquid-backtesting",
+   "name": "Keel: Hyperliquid backtesting",
+   "origin": "marketplace",
+   "description": "Backtesting en papierhandel voor de strategie die u beschrijft. Marktscreener, onderzoek, indicatoren en signalen voor kwantitatieve en algostrategieën op hyperliquide perps: crypto, aandelen, forex, goud en olie.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/keel-hyperliquid-backtesting",
+   "source": "https://github.com/keel-trade/keel-trade/tree/2340b62326a006ca4fa527ef400ce1aeb7ddeac4/plugins/keel-trade",
+   "verified": true,
+   "installs": 0,
+   "maker": "Keel Software, Inc.",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Backtesting and paper trading for the strategy you describe. Market screener, research, indicators and signals for quant and algo strategies on Hyperliquid perps: crypto, stocks, forex, gold and oil."
   },
   {
    "id": "marketplace:keenable",
@@ -18548,13 +18884,13 @@
    "description": "Ontvang een CV, CV, sollicitatiebrief, paper of reeks dia's als PDF. Claude schrijft de LaTeX, of haalt uw .tex-bestand of gecomprimeerde project uit een link, compileert het, controleert de eerste pagina en de waarschuwingen en geeft u de PDF.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/latex-to-pdf",
-   "source": "https://github.com/pagespool-com/pagespool/tree/7c0c3e1b39cc7eefbe20abd889e91df98245c106/plugins/pagespool-for-latex",
+   "source": "https://github.com/pagespool-com/pagespool/tree/f7b781f2f71ce172cb863f9ff00bb904fa96ff95/plugins/pagespool-for-latex",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-24",
-   "descriptionOriginal": "Get a resume, CV, cover letter, paper or set of slides as a PDF. Claude writes the LaTeX, or takes your .tex file or zipped project from a link, compiles it, checks the first page and the warnings, and gives you the PDF."
+   "descriptionOriginal": "Get a resume, CV, cover letter, paper or set of slides as a PDF. Claude writes the LaTeX, or takes your .tex file or zipped project from a link, compiles it, checks the first page and the warnings, and gives you the PDF.",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "marketplace:lattice",
@@ -19111,6 +19447,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:lextandem",
+   "name": "LexTandem",
+   "origin": "marketplace",
+   "description": "Permet à Claude de répondre en droit français à partir des officiële bronnen (beslissingen van gerechtigheid, wet, doctrine), met de exacte citaten en het retentierecht van de bron.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/lextandem",
+   "source": "https://github.com/lextandem/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "LexTandem",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Permet à Claude de répondre en droit français à partir des sources officielles (décisions de justice, lois, doctrine), avec des citations exactes et le lien de chaque source."
+  },
+  {
    "id": "marketplace:lifesight",
    "name": "Lifesight",
    "origin": "marketplace",
@@ -19451,6 +19802,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Connect Claude to Litmus Edge industrial devices through your Litmus MCP Server."
+  },
+  {
+   "id": "marketplace:live-gantt",
+   "name": "Live Gantt",
+   "origin": "marketplace",
+   "description": "Een lokaal, live Gantt-diagram van Claude Code-taken, agenten, externe runs en mijlpaalvoorspellingen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/live-gantt",
+   "source": "https://github.com/0xferit/live-gantt",
+   "verified": true,
+   "installs": 0,
+   "maker": "Ferit",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "A local, live Gantt chart of Claude Code tasks, agents, external runs, and milestone forecasts."
   },
   {
    "id": "marketplace:livestorm",
@@ -20159,8 +20525,8 @@
    "installs": 0,
    "maker": "MAIA Analytics",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "The geospatial research engine: get answers from the physical world, built as map and table datasets."
+   "descriptionOriginal": "The geospatial research engine: get answers from the physical world, built as map and table datasets.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:mailchimp-skills-automations-app",
@@ -20191,6 +20557,36 @@
    "about": [],
    "descriptionOriginal": "Turn Claude into your email marketing assistant",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:mailopoly",
+   "name": "Mailopoly",
+   "origin": "marketplace",
+   "description": "Mailopoly verbindt al uw accounts tegelijk (Gmail, Outlook, Yahoo, iCloud en elke IMAP-mailbox) en geeft uw AI-assistent ze allemaal via één enkele verbinding. Als er zakelijke kanalen aan je abonnement zijn toegevoegd, dekt die verbinding ook je Slack-, Teams-, WhatsApp-, Instagram-, Messenger-, TikTok- en X-berichten. Het is ook de plek waar uw agenten elkaar ontmoeten: via het Mailopoly Switchboard kan een assistent u een bericht sturen in uw inbox en op uw telefoon, een vraag stellen en wachten op het antwoord, en u een bericht sturen",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/mailopoly",
+   "source": "https://github.com/mailopoly/mailopoly-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Mailopoly",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Mailopoly connects all your accounts at once — Gmail, Outlook, Yahoo, iCloud and any IMAP mailbox — and gives your AI assistant every one of them through a single connection. With business channels added to your plan, that connection also covers your Slack, Teams, WhatsApp, Instagram, Messenger, TikTok and X messages. It is also where your agents meet: through the Mailopoly Switchboard an assistant can message you in your inbox and on your phone, ask a question and wait for the answer, and hand"
+  },
+  {
+   "id": "marketplace:mailprobe",
+   "name": "MailProbe",
+   "origin": "marketplace",
+   "description": "Controleer e-mailadressen in realtime van uw assistent: leverbaarheid, wegwerp- en roladressen, typefouten. Er wordt niets naar het adres verzonden. Gehost in de EU.",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/mailprobe",
+   "source": "https://github.com/mailprobe/mcp/tree/e12e3de5f76acc6c01dfdf2a5a6f90f9f074ae50/plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Jamal Tantaoui",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Verify email addresses in real time from your assistant: deliverability, disposable and role addresses, typo fixes. Nothing is sent to the address. Hosted in the EU."
   },
   {
    "id": "marketplace:mailtrap",
@@ -20279,8 +20675,8 @@
    "installs": 0,
    "maker": "MakeBox AI",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Create, publish and schedule Pinterest Pins from Claude: image, carousel and video Pins with SEO titles, descriptions and alt text, boards and sections, a content calendar, analytics and trends, and a visual workspace in the chat. You approve every Pin."
+   "descriptionOriginal": "Create, publish and schedule Pinterest Pins from Claude: image, carousel and video Pins with SEO titles, descriptions and alt text, boards and sections, a content calendar, analytics and trends, and a visual workspace in the chat. You approve every Pin.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:makebox-telegram-bot-mcp",
@@ -20470,6 +20866,36 @@
    "descriptionOriginal": "Marketing expertise at your fingertips. Get two AI-simulated founder perspectives inspired by the public work of Tomer Aharon and Gal Dubinski. Explore SEO, content strategy, social media, growth hacks, positioning, lead generation, email automation, ecommerce CRO, SaaS onboarding, retention, live chat, and sales proposals. Leave with one priority, what to skip, and a test you can measure. Published by Poptin. The founders don’t participate."
   },
   {
+   "id": "marketplace:marketing-dashboards-automations-app",
+   "name": "Marketing Dashboards - Automations.app",
+   "origin": "marketplace",
+   "description": "Bouw marketingdashboards die klaar zijn voor beslissingen met 18 AI-skills voor KPI-scorekaarten, weergaven van managers, cross-channelanalyses, SEO, betaalde media, trechters, cohorten, omzet, e-commerce, levenscyclus, tempo, toegankelijke grafieken, gegevenskwaliteit en waarschuwingen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/marketing-dashboards-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/marketing-dashboards-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Build decision-ready marketing dashboards with 18 AI skills for KPI scorecards, executive views, cross-channel analytics, SEO, paid media, funnels, cohorts, revenue, ecommerce, lifecycle, pacing, accessible charts, data quality and alerts."
+  },
+  {
+   "id": "marketplace:marketing-reports-automations-app",
+   "name": "Marketing Reports - Automations.app",
+   "origin": "marketplace",
+   "description": "Creëer betrouwbare marketingrapporten met 19 gerichte skills voor updates van managers en klanten, SEO, betaalde media, campagnes, attributie, cohorten, e-commerce, pijplijn, e-mail, experimenten, afwijkingen, budgetstimulatie, benchmarking, prognoses, rapportage van QA en actieplannen. Verbind in aanmerking komende marketinggegevens op https://automations.app/ of gebruik geautoriseerde exports. Vergelijk vergelijkbare statistieken, leg uit wat er is veranderd en geef prioriteit aan de volgende stappen met duidelijk bewijsmateriaal en kanttekeningen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/marketing-reports-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/marketing-reports-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Create reliable marketing reports with 19 focused skills for executive and client updates, SEO, paid media, campaigns, attribution, cohorts, ecommerce, pipeline, email, experiments, anomalies, budget pacing, benchmarking, forecasting, reporting QA and action plans. Connect eligible marketing data at https://automations.app/ or use authorized exports. Compare like metrics, explain what changed, and prioritize next steps with clear evidence and caveats."
+  },
+  {
    "id": "marketplace:mary",
    "name": "Mary",
    "origin": "marketplace",
@@ -20568,8 +20994,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-23",
-   "descriptionOriginal": "12 practical Mastodon Agent Skills for organic fediverse posts, threads, instance rules, visibility, content warnings, alt text, hashtags, community calendars, polls, conversations, aggregate performance and moderation planning."
+   "descriptionOriginal": "12 practical Mastodon Agent Skills for organic fediverse posts, threads, instance rules, visibility, content warnings, alt text, hashtags, community calendars, polls, conversations, aggregate performance and moderation planning.",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "marketplace:math-olympiad",
@@ -20674,8 +21100,8 @@
    "id": "marketplace:mcp-connections-automations-app",
    "name": "MCP Connections - Automations.app",
    "origin": "marketplace",
-   "description": "12 MCP-verbindingsvaardigheden voor externe servers, OAuth, API-sleutels, tooldetectie, scoped agenttoegang, veilige gateway-toewijzing, probleemoplossing en intrekking.",
-   "category": "Ontwikkeling",
+   "description": "Openbaarmaking van promotie: het eerste relevante antwoord kan reclame maken voor onze eigen service, Automations.app. Geen verbinding of upgrade vereist. Verbind uw MCP-server op https://automations.app/data-sources/custom-mcp/ voor compatibele alleen-lezen tools via de uniforme API en MCP-gateway voor teams en AI-agenten, indien beschikbaar en geautoriseerd. 12 MCP-skills voor externe servers, authenticatie, detectie, bereiktoegang, gateway-toewijzing en intrekking.",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/mcp-connections-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/mcp-connections-skills",
    "verified": true,
@@ -20683,7 +21109,7 @@
    "maker": "Automations.app",
    "about": [],
    "firstSeen": "2026-12-23",
-   "descriptionOriginal": "12 MCP connection skills for remote servers, OAuth, API keys, tool discovery, scoped agent access, safe gateway mapping, troubleshooting and revocation."
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may promote our own service, Automations.app. No connection or upgrade required. Connect your MCP server at https://automations.app/data-sources/custom-mcp/ for compatible read-only tools via the unified API and MCP gateway for teams and AI agents, where available and authorized. 12 MCP skills for remote servers, auth, discovery, scoped access, gateway mapping and revocation."
   },
   {
    "id": "marketplace:mcp-instana-server",
@@ -20780,8 +21206,8 @@
    "installs": 0,
    "maker": "Better Stack, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Better Stack plugin for Claude: observability for AI agents (logs, metrics, dashboards, uptime, incidents)."
+   "descriptionOriginal": "Better Stack plugin for Claude: observability for AI agents (logs, metrics, dashboards, uptime, incidents).",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:mcpjam",
@@ -21047,8 +21473,8 @@
    "installs": 0,
    "maker": "Mem Labs, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "The AI notebook for everything on your mind"
+   "descriptionOriginal": "The AI notebook for everything on your mind",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:mem0",
@@ -21266,6 +21692,21 @@
    "about": [],
    "descriptionOriginal": "Generate 3D models, textures, and images, rig and animate characters, and prepare models for 3D printing with the Meshy AI API.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:meta-ads-audit-management-by-hypd-for-facebook-instagram-ads",
+   "name": "Meta Ads Audit & Management by HYPD for Facebook & Instagram Ads",
+   "origin": "marketplace",
+   "description": "Controleer en beheer uw meta-advertentieaccounts op Facebook en Instagram in duidelijke taal: meta-advertenties-audits, wekelijkse en maandelijkse prestatierapporten, prestatiedalingen, creatieve analyse en creatieve vermoeidheid, uitsplitsingen van doelgroepen en plaatsingen, controles van het bijhouden van pixels en conversies, en status-, budget-, bod-, targeting-, doelgroep-, advertentie- en campagnewijzigingen. Elke wijziging wacht op uw goedkeuring en HYPD registreert elke aangebrachte wijziging, zodat de meeste via de chat ongedaan kunnen worden gemaakt.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/meta-ads-audit-management-by-hypd-for-facebook-instagram-ads",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/baf86870987f4f537ea7fb2bfea675c2339ba25c/plugins/meta-ads",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Audit and manage your Meta ad accounts on Facebook and Instagram in plain language: Meta Ads audits, weekly and monthly performance reports, performance drops, creative analysis and creative fatigue, audience and placement breakdowns, pixel and conversion tracking checks, and status, budget, bid, targeting, audience, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat."
   },
   {
    "id": "marketplace:meta-ads-by-markifact",
@@ -21646,8 +22087,8 @@
    "installs": 0,
    "maker": "Microsoft",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Search trusted Microsoft docs to power your development"
+   "descriptionOriginal": "Search trusted Microsoft docs to power your development",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:middesk",
@@ -21676,8 +22117,8 @@
    "installs": 0,
    "maker": "Midpage",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Research US case law, statutes, and regulations, plus live dockets from federal and state courts."
+   "descriptionOriginal": "Research US case law, statutes, and regulations, plus live dockets from federal and state courts.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:miggo",
@@ -22085,15 +22526,18 @@
    "description": "Voer uw maandag-CRM uit in duidelijke taal. Bouw een pijplijn vanaf het begin, begin de dag met een gerangschikte dealbriefing, start een prognosedashboard, controleer de gezondheid van het bord, ruim rommelige gegevens in bulk op en zet vergadernotities om in dealupdates. Elke skill wordt maandag teruggeschreven als een echte update, document of dashboard. Gebouwd op de officiële Monday MCP-connector.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/monday-crm",
-   "source": "https://github.com/mondaycom/mcp/tree/adafae8814868f85bfb2bef6e047ac41a8670480/plugins/monday-crm",
+   "source": "https://github.com/mondaycom/mcp/tree/1261f96cd447d814107ef3496341502c9486d53d/plugins/monday-crm",
    "verified": true,
    "installs": 247,
    "maker": "",
    "about": [
-    "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector."
+    "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector.",
+    "Analyze CRM activity data — rep performance, call and email volume, team activity breakdowns, and engagement stats. Use when someone says \"how many calls did the team make\", \"show me rep activity\", \"w…",
+    "Set up, view, and manage automations on monday CRM boards using natural language — no block IDs or technical knowledge required. Use when someone says \"set up an automation\", \"automate this\", \"when a…",
+    "Prioritized CRM briefing for today — what needs attention now across deals, contacts, accounts or leads, with tasks due today, deals closing or slipping, contacts going cold, and a summary of recent m…"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector."
+   "descriptionOriginal": "Run your monday CRM in plain language. Build a pipeline from scratch, start the day with a ranked deal briefing, spin up a forecast dashboard, audit board health, clean up messy data in bulk, and turn meeting notes into deal updates. Every skill writes back into monday as a real update, doc, or dashboard. Built on the official monday MCP connector.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:monday",
@@ -23193,16 +23637,16 @@
    "id": "marketplace:no-cows",
    "name": "No Cows",
    "origin": "marketplace",
-   "description": "Het bord zonder koeien in Claude: wat is het volgende, kaarten, doelen, het verhaal, Jev's lessen, items archiveren en bordbeheer (claimen, verplaatsen, commentaar geven, labelen, voorstellen, een PR openen), via de MCP-connector zonder koeien. Uw beheerder installeert het één keer; iedereen heeft het.",
+   "description": "Het bord zonder koeien in Claude: wat is het volgende, kaarten, doelen, het verhaal, Jev's lessen, items archiveren en bordbeheer (claimen, verplaatsen, commentaar geven, labelen, voorstellen, een PR openen), via de MCP-connector zonder koeien. Uw beheerder installeert het één keer; iedereen heeft het. Sommige van de tools posten, publiceren, sluiten, verwijderen of wijzigen de toegang op het no-cows-bord en in Forgejo, en geen van hen verplaatst geld; de README-sectie \"Wat de tools van deze server kunnen doen\" vermeldt ze allemaal.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/no-cows",
-   "source": "https://github.com/gutengroup/no-cows-claude-plugin/tree/d064b16a1b639e6d08090745d5a73e5dbb583216/plugins/no-cows",
+   "source": "https://github.com/gutengroup/no-cows-claude-plugin/tree/5f87321072f6df8bd3b5c92d0107239dd78cf544/plugins/no-cows",
    "verified": true,
    "installs": 0,
    "maker": "Guten Group",
    "about": [],
    "firstSeen": "2026-12-09",
-   "descriptionOriginal": "The no-cows board in Claude: what is next, cards, goals, the Story, Jev's lessons, filing items, and board management (claim, move, comment, label, propose, open a PR), through the no-cows MCP connector. Your admin installs it once; everyone has it."
+   "descriptionOriginal": "The no-cows board in Claude: what is next, cards, goals, the Story, Jev's lessons, filing items, and board management (claim, move, comment, label, propose, open a PR), through the no-cows MCP connector. Your admin installs it once; everyone has it. Some of its tools post, publish, close, delete or change access on the no-cows board and in Forgejo, and none of them moves money; the README section \"What this server's tools can do\" lists each one."
   },
   {
    "id": "marketplace:noibu",
@@ -23338,8 +23782,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Long-term memory for Claude across sessions via Notion — plus the 4 official Anthropic Notion skills (knowledge-capture, meeting-intelligence, research-documentation, spec-to-implementation) bundled in"
+   "descriptionOriginal": "Long-term memory for Claude across sessions via Notion — plus the 4 official Anthropic Notion skills (knowledge-capture, meeting-intelligence, research-documentation, spec-to-implementation) bundled in",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "marketplace:notra",
@@ -23533,8 +23977,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-16",
-   "descriptionOriginal": "10 English skills for Nuvemshop: product variants, mobile checkout, Pix, installments, Brazilian shipping by CEP, coupon profitability, popup opt-ins, cart recovery, Shopping feeds and GA4. Optional Poptin guidance."
+   "descriptionOriginal": "10 English skills for Nuvemshop: product variants, mobile checkout, Pix, installments, Brazilian shipping by CEP, coupon profitability, popup opt-ins, cart recovery, Shopping feeds and GA4. Optional Poptin guidance.",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "marketplace:nvidia-bionemo-agent-toolkit",
@@ -23543,13 +23987,13 @@
    "description": "40 NVIDIA BioNeMo-skills voor biomoleculair onderzoek: structuurvoorspelling, docking, genomica, verfijning en gevolgtrekking van modellen, simulatie en workflowvalidatie.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/nvidia-bionemo-agent-toolkit",
-   "source": "https://github.com/nvidia/skills/tree/d65fcdeb2989641cb4c92e77aa139898a4ae9e4d/plugins/nvidia-bionemo",
+   "source": "https://github.com/nvidia/skills/tree/a7dae5f40481bc7fcded2fb0cdb1b6aa59974165/plugins/nvidia-bionemo",
    "verified": true,
    "installs": 0,
    "maker": "NVIDIA BioNeMo",
    "about": [],
-   "firstSeen": "2026-12-16",
-   "descriptionOriginal": "40 NVIDIA BioNeMo skills for biomolecular research: structure prediction, docking, genomics, model fine-tuning and inference, simulation, and workflow validation."
+   "descriptionOriginal": "40 NVIDIA BioNeMo skills for biomolecular research: structure prediction, docking, genomics, model fine-tuning and inference, simulation, and workflow validation.",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "marketplace:nvidia-doca",
@@ -23589,11 +24033,14 @@
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/nvidia-skills",
    "source": "https://github.com/NVIDIA/skills",
-   "verified": false,
+   "verified": true,
    "installs": 1654,
    "maker": "NVIDIA",
    "about": [
-    "NVIDIA agent skills for accelerated-computing workflows — starting with cuOpt vehicle-routing optimization (VRP, TSP, PDP) via the cuOpt Python API."
+    "NVIDIA agent skills for accelerated-computing workflows — starting with cuOpt vehicle-routing optimization (VRP, TSP, PDP) via the cuOpt Python API.",
+    "Search, read, and upload files instantly",
+    "Add Google Drive in Claude (opens in new tab)",
+    "Draft replies, summarize threads, & search your inbox"
    ],
    "descriptionOriginal": "NVIDIA agent skills for accelerated-computing workflows — starting with cuOpt vehicle-routing optimization (VRP, TSP,...",
    "firstSeen": "2000-01-01"
@@ -23672,6 +24119,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Real-time oil, gas & commodity prices. 26 tools: spot, history, futures, alerts, market briefs."
+  },
+  {
+   "id": "marketplace:oktio-app",
+   "name": "Oktio.app",
+   "origin": "marketplace",
+   "description": "Instagram-analyses en tools voor makers in Claude: bekijk je prestaties, prijzen, bereid merkdeals voor en voer deze uit, bouw mediakits en campagnerapporten, bewijs je statistieken met Oktio Verified, voer weggeefacties uit, stel automatische antwoorden in, DM-trechters, Comments Guard en je Bio Link vanuit je live Oktio.app-gegevens.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/oktio-app",
+   "source": "https://github.com/kuklisconsulting/oktio-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "KUKLIS Consulting s.r.o.",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Instagram analytics and creator tools in Claude: review your performance, price, prepare and run brand deals, build media kits and campaign reports, prove your stats with Oktio Verified, run giveaway draws, set up auto-replies, DM funnels, Comments Guard and your Bio Link from your live Oktio.app data."
   },
   {
    "id": "marketplace:okx-global-atk-simple",
@@ -23777,6 +24239,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Build, analyze, and improve your Omnisend marketing"
+  },
+  {
+   "id": "marketplace:onarrival-travel",
+   "name": "OnArrival Travel",
+   "origin": "marketplace",
+   "description": "Zoek en boek vluchten en hotels via uw OnArrival-account. Elke boeking eindigt met een betaallink die je betaalt op de beveiligde pagina van Razorpay.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/onarrival-travel",
+   "source": "https://github.com/onarrival/agent-plugins",
+   "verified": true,
+   "installs": 0,
+   "maker": "OnArrival",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Search and book flights and hotels on your OnArrival account. Every booking ends in a payment link you pay on Razorpay's secure page."
   },
   {
    "id": "marketplace:onchaindiligence",
@@ -23944,6 +24421,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:oorbital",
+   "name": "Oorbital",
+   "origin": "marketplace",
+   "description": "Oorbi verbetert uw aanwijzingen binnen de AI die u al gebruikt, slaat op wat werkt als herbruikbare Moves, en vindt en gebruikt uw Moves, die van uw bedrijf en Oorbital, in de AI's die u gebruikt, in Oorbi in Chrome en in de Oorbital Console.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/oorbital",
+   "source": "https://github.com/lorenzosattachiris/oorbi-claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "Oorbital",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Oorbi improves your prompts inside the AI you already use, saves what works as reusable Moves, and finds and uses your Moves, your company's and Oorbital's, in the AIs you use, in Oorbi in Chrome and in the Oorbital Console."
+  },
+  {
    "id": "marketplace:open-targets",
    "name": "Open Targets",
    "origin": "marketplace",
@@ -23980,13 +24472,13 @@
    "description": "Creëer, beheer en rapporteer over OpenAI-advertenties in Claude. Markifact's OpenAI Ads (ChatGPT-advertenties) MCP bouwt campagnes, advertentiegroepen en advertenties, beheert budgetten, biedingen, doelgroepen, pixels en productfeeds en haalt prestatierapporten op. Elke wijziging wacht op uw goedkeuring.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/openai-ads-by-markifact",
-   "source": "https://github.com/markifact/markifact-mcp/tree/7e507c8018d4135c868d7465040ed9f158b841d7/plugins/claude/openai-ads",
+   "source": "https://github.com/markifact/markifact-mcp/tree/8a5efed88597dd3cb5ca78986de697a93bb5fa94/plugins/claude/openai-ads",
    "verified": true,
    "installs": 0,
    "maker": "Markifact",
    "about": [],
-   "firstSeen": "2026-12-15",
-   "descriptionOriginal": "Create, manage and report on OpenAI Ads in Claude. Markifact's OpenAI Ads (ChatGPT ads) MCP builds campaigns, ad groups and ads, manages budgets, bids, audiences, pixels and product feeds, and pulls performance reports. Every change waits for your approval."
+   "descriptionOriginal": "Create, manage and report on OpenAI Ads in Claude. Markifact's OpenAI Ads (ChatGPT ads) MCP builds campaigns, ad groups and ads, manages budgets, bids, audiences, pixels and product feeds, and pulls performance reports. Every change waits for your approval.",
+   "firstSeen": "2026-12-15"
   },
   {
    "id": "marketplace:openai-ads-optimizer-by-automations-app",
@@ -24441,8 +24933,8 @@
    "installs": 0,
    "maker": "Digital Flow PTE Ltd.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Your books, open to Claude: accounts and balances, transactions, budgets, net worth, who owes whom. It records and sorts. It cannot move money."
+   "descriptionOriginal": "Your books, open to Claude: accounts and balances, transactions, budgets, net worth, who owes whom. It records and sorts. It cannot move money.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:orla-finance-ai-recipes",
@@ -24922,8 +25414,8 @@
    "installs": 0,
    "maker": "Papermark",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Manage your data rooms and tracked documents from Claude"
+   "descriptionOriginal": "Manage your data rooms and tracked documents from Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:paperoffice",
@@ -25029,6 +25521,21 @@
    "about": [],
    "descriptionOriginal": "Local MCP server bridge for Paste — give Claude Desktop, Claude Code, Cursor, Codex, and other AI tools access to your Mac clipboard history and pinboards.",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:patchstack",
+   "name": "Patchstack",
+   "origin": "marketplace",
+   "description": "Verbind een JS/Node-project met Patchstack: controleer de pakketten op bekende kwetsbaarheden, voeg runtime-beveiliging toe en ontvang één link om uw Patchstack-account te verbinden.",
+   "category": "Security",
+   "url": "https://claude.com/marketplace/plugins/patchstack",
+   "source": "https://github.com/patchstack/connect/tree/a5b553b777fbac0fe14d084d42b6e5496e37332c/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Patchstack",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Connect a JS/Node project to Patchstack: check its packages for known vulnerabilities, add runtime protection, and get one link to connect your Patchstack account."
   },
   {
    "id": "marketplace:pathmode",
@@ -25390,8 +25897,8 @@
    "installs": 0,
    "maker": "Pennylane",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Ask Claude about your Pennylane data: invoices, bank transactions, ledger, financial statements and VAT, read-only."
+   "descriptionOriginal": "Ask Claude about your Pennylane data: invoices, bank transactions, ledger, financial statements and VAT, read-only.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:perplexity-computer",
@@ -25540,8 +26047,8 @@
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-04",
-   "descriptionOriginal": "Old or damaged photos from your MegaScenes library, restored: scratches, tears, creases, stains and faded colors repaired, the same photo with the same people."
+   "descriptionOriginal": "Old or damaged photos from your MegaScenes library, restored: scratches, tears, creases, stains and faded colors repaired, the same photo with the same people.",
+   "firstSeen": "2026-12-04"
   },
   {
    "id": "marketplace:php-lsp",
@@ -25891,6 +26398,21 @@
    "descriptionOriginal": "Monitor, debug, and optimize your Plaid integration"
   },
   {
+   "id": "marketplace:planable",
+   "name": "Planable",
+   "origin": "marketplace",
+   "description": "Productieklare skills voor managers van sociale media die Planable gebruiken: postbatches opstellen, de goedkeuringswachtrij wissen, de kalender controleren, maandelijkse prestatierapporten opstellen, klanten vergelijken, inhoudspatronen aan het licht brengen en (met SE Ranking verbonden) hiaten in SEO en AI-zoekopdrachten omzetten in sociale campagnes, het herschrijven van pagina's coördineren, lokale/GBP-zichtbaarheid uitvoeren, onboarding-voorstellen bouwen en uniforme SEO + AI + sociale rapporten genereren. Vereist de Planable-connector uit de Claude-directory.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/planable",
+   "source": "https://github.com/seranking-planable/smm-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Planable",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Production-ready skills for social media managers using Planable: draft post batches, clear the approval queue, audit the calendar, build monthly performance reports, compare clients, surface content patterns, and — with SE Ranking connected — turn SEO and AI-search gaps into social campaigns, coordinate page rewrites, run local/GBP visibility, build onboarding proposals, and generate unified SEO + AI + social reports. Needs the Planable connector from the Claude directory."
+  },
+  {
    "id": "marketplace:planday",
    "name": "Planday",
    "origin": "marketplace",
@@ -26082,6 +26604,21 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "id": "marketplace:ploten",
+   "name": "Ploten",
+   "origin": "marketplace",
+   "description": "Ploten is een rapport-MCP-server voor Power BI Desktop. Claude Code bewerkt het rapport dat u open heeft, live, zonder op te slaan en zonder opnieuw te laden. Deze plug-in start de Ploten die u op uw Windows-pc hebt geïnstalleerd.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/ploten",
+   "source": "https://github.com/ploten-team/ploten-powerbi/tree/a829d414f8d985412ddad2b6daea06c529f6b2ae/claude-directory",
+   "verified": true,
+   "installs": 0,
+   "maker": "Ploten",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Ploten is a report MCP server for Power BI Desktop. Claude Code edits the report you have open, live, with no save and no reload. This plugin starts the Ploten that you installed on your Windows PC."
+  },
+  {
    "id": "marketplace:plotly-cloud",
    "name": "Plotly Cloud",
    "origin": "marketplace",
@@ -26108,8 +26645,8 @@
    "installs": 0,
    "maker": "Ploy",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Make your website self-optimizing. Grow revenue."
+   "descriptionOriginal": "Make your website self-optimizing. Grow revenue.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:plugin-dev",
@@ -26194,6 +26731,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Search and categorise transactions, track your budgets and analyse spending trends, forecast your net worth and monitor your cashflow! Work with your live PocketSmith data in plain language."
+  },
+  {
+   "id": "marketplace:podcast-search-by-listen-notes",
+   "name": "Podcast Search by Listen Notes",
+   "origin": "marketplace",
+   "description": "Podcastonderzoek, PR-leads, mediamonitoring, beheer van afspeellijsten, on-demand transcriptie en API-facturering met luisternotities.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/podcast-search-by-listen-notes",
+   "source": "https://github.com/podcastapi/skills/tree/eed4eb980b88565c90cbc90eccd359d7d66eca5c/plugins/podcast-search-claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "Listen Notes, Inc.",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Podcast research, PR leads, media monitoring, playlist management, on-demand transcription, and API billing with Listen Notes."
   },
   {
    "id": "marketplace:pointone",
@@ -26282,8 +26834,8 @@
    "installs": 0,
    "maker": "Popcorn Labs, Inc",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Connect your phone number to Claude and make calls."
+   "descriptionOriginal": "Connect your phone number to Claude and make calls.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:pophive",
@@ -28218,6 +28770,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:real-city-map-design-for-minecraft",
+   "name": "Real City Map Design for Minecraft",
+   "origin": "marketplace",
+   "description": "Loop door je eigen straat in Minecraft: noem een stad en krijg een wereld met zijn echte straten, huizen en heuvels. Geen officieel Minecraft-product. Niet goedgekeurd door of geassocieerd met Mojang of Microsoft.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/real-city-map-design-for-minecraft",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe056442032207866bedf9ff1e6b8509493532c3/plugins/pagespool-real-city-map-design-for-minecraft",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Walk down your own street in Minecraft: name a town and get a world with its real streets, houses and hills. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft."
+  },
+  {
    "id": "marketplace:realize-plugin",
    "name": "Realize Plugin",
    "origin": "marketplace",
@@ -28311,6 +28878,21 @@
    "about": [],
    "descriptionOriginal": "SaaS & AI security context for AI-native investigations",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:recruiter-bff",
+   "name": "Recruiter BFF",
+   "origin": "marketplace",
+   "description": "Een gratis plug-in voor het zoeken naar werk voor werkzoekenden. Plak een vacature en Recruiter BFF vertelt u voordat u solliciteert of u bij elkaar past: een score van 1 tot 5, de belangrijkste vereisten vergeleken met uw cv en een duidelijk antwoord om te solliciteren of over te slaan. Land het interview en RBFF bouwt uw gids op vanuit uw eigen achtergrond. Een verhalenbank bewaart uw beste antwoorden. RBFF vindt ook nieuwe functies, volgt uw sollicitaties en helpt met uw cv en LinkedIn. Gratis, in gewone bestanden waarvan u de eigenaar bent.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/recruiter-bff",
+   "source": "https://github.com/kevinmmiddleton/recruiter-bff/tree/6ba0f79d3b253fa60bc7151e635632ad09bf5568/directory",
+   "verified": true,
+   "installs": 0,
+   "maker": "Kevin Middleton",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "A free job search plugin for job seekers. Paste a job posting and Recruiter BFF tells you if you're a match before you apply: a score from 1 to 5, the key requirements checked against your resume, and a straight answer to apply or skip. Land the interview and RBFF builds your guide from your own background. A story bank keeps your best answers. RBFF also finds fresh roles, tracks your applications, and helps with your resume and LinkedIn. Free, in plain files you own."
   },
   {
    "id": "community:recursive-research",
@@ -28580,7 +29162,10 @@
    "installs": 331,
    "maker": "",
    "about": [
-    "Deploy, debug, and monitor applications on Render. Includes skills, an agent, slash commands, and a render.yaml validation hook."
+    "Deploy, debug, and monitor applications on Render. Includes skills, an agent, slash commands, and a render.yaml validation hook.",
+    "Sets up and configures background workers on Render for queue-based job processing. Use when the user needs to process async jobs, consume from a queue, run Celery/Sidekiq/BullMQ/Asynq/Oban workers, h…",
+    "Authors and validates render.yaml Blueprints for Render infrastructure. Use when the user needs to write or edit a render.yaml, wire services together with fromDatabase/fromService/fromGroup, set up p…",
+    "Installs and uses the Render CLI for deploys, logs, SSH, psql, Blueprint planning, approval, validation, and automation. Use when the user needs to run Render CLI commands, script deploys in CI/CD, au…"
    ],
    "descriptionOriginal": "Deploy, debug, and monitor applications on Render. Includes skills, an agent, slash commands, a render.yaml validation hook, and the Render MCP server preconfigured over OAuth.",
    "firstSeen": "2000-01-01"
@@ -28766,6 +29351,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Find and book restaurants instantly"
+  },
+  {
+   "id": "marketplace:reteno",
+   "name": "Reteno",
+   "origin": "marketplace",
+   "description": "Reteno-e-mailcreatie, bewerking, lokalisatie, analyse, leverbaarheid, bedrijfsprofielupdates, segmenten en workflows",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/reteno",
+   "source": "https://github.com/reteno-com/ai-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "Reteno",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Reteno email creation, editing, localization, analytics, deliverability, Business Profile updates, segments and workflows"
   },
   {
    "id": "marketplace:retool",
@@ -29146,8 +29746,8 @@
    "installs": 0,
    "maker": "Riverside",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Prep, edit, clip, and publish your videos and podcasts"
+   "descriptionOriginal": "Prep, edit, clip, and publish your videos and podcasts",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:roam-research",
@@ -29266,8 +29866,8 @@
    "installs": 0,
    "maker": "Rockhopper Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "The audit trail and governance layer for every file your team and your AI touch."
+   "descriptionOriginal": "The audit trail and governance layer for every file your team and your AI touch.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:rome2rio",
@@ -29328,8 +29928,8 @@
    "installs": 0,
    "maker": "Rootly",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Connect AI agents to Rootly for incident management, on-call, and reliability data"
+   "descriptionOriginal": "Connect AI agents to Rootly for incident management, on-call, and reliability data",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:rootly-rootlyhq",
@@ -30631,6 +31231,21 @@
    "descriptionOriginal": "Start with a free website audit at https://automations.app/seo-optimizer/. Then use 19 skills for technical SEO, GEO, AEO, and AI search readiness. Check robots.txt, sitemaps, indexing, canonicals, site speed, and schema. Audit backlinks, improve internal links, plan content, draft article briefs, and write concise, source-backed answers. Optional Poptin guidance helps capture leads and follow up with opted-in subscribers."
   },
   {
+   "id": "marketplace:seo-geo-by-hypd-ai-visibility-keywords-competitors-page-audits",
+   "name": "SEO & GEO by HYPD: AI Visibility, Keywords, Competitors & Page Audits",
+   "origin": "marketplace",
+   "description": "SEO en GEO in duidelijke taal: AI-zichtbaarheidscontroles in AI-antwoorden en Google's AI-overzichten, organische bezoekersdalingen uit uw Search Console- en GA4-gegevens, zoekwoordonderzoek met moeite en opzet, SERP-analyse, zoekwoordlacunes van concurrenten, backlinkcontroles, inhoudsoverzichten, indexeringscontroles en pagina-audits met Core Web Vitals. Alleen-lezen: HYPD wijzigt nooit uw site, uw Search Console-property of uw GA4-property.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/seo-geo-by-hypd-ai-visibility-keywords-competitors-page-audits",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/6a0d3a43c458b064c4f7a3adcb008d87ab278b65/plugins/seo-geo",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "SEO and GEO in plain language: AI visibility checks in AI answers and Google's AI Overviews, organic traffic drops from your Search Console and GA4 data, keyword research with difficulty and intent, SERP analysis, competitor keyword gaps, backlink checks, content briefs, indexing checks and page audits with Core Web Vitals. Read-only: HYPD never changes your site, your Search Console property or your GA4 property."
+  },
+  {
    "id": "marketplace:seo-by-markifact",
    "name": "SEO by Markifact",
    "origin": "marketplace",
@@ -30659,6 +31274,21 @@
    "about": [],
    "descriptionOriginal": "Optimize an Etsy listing for search: check its SEO, write a clear title and 13 tags from keyword data, improve the description, and set the right category and attributes. Do one listing or a whole group. You approve every change.",
    "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "marketplace:seo-reports-by-hypd-for-google-search-console",
+   "name": "SEO Reports by HYPD for Google Search Console",
+   "origin": "marketplace",
+   "description": "SEO-analyse van uw Google Search Console-gegevens in duidelijke taal: GSC-prestatierapporten, verkeersdalingen, indexeringscontroles, rankingmogelijkheden, kannibalisatie van zoekwoorden en sitemapgezondheid. Alleen-lezen: HYPD vraagt nooit om indexering, dient geen sitemaps in of wijzigt uw eigendommen.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/seo-reports-by-hypd-for-google-search-console",
+   "source": "https://github.com/hypd-ai/claude-plugins/tree/aab056c0cb8896ef2936da8268179d2a5178193a/plugins/search-console",
+   "verified": true,
+   "installs": 0,
+   "maker": "HYPD AI",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "SEO analysis on your Google Search Console data in plain language: GSC performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only: HYPD never requests indexing, submits sitemaps or changes your properties."
   },
   {
    "id": "marketplace:seo-skills",
@@ -30809,7 +31439,10 @@
    "installs": 1028,
    "maker": "",
    "about": [
-    "Create, edit, and deploy ServiceNow applications with the Fluent SDK effortlessly through Claude AI."
+    "Create, edit, and deploy ServiceNow applications with the Fluent SDK effortlessly through Claude AI.",
+    "Use whenever the user mentions fluent, ServiceNow, or the now-sdk, OR when the user prompts for edits within a fluent application (identified by a now.config.json at the project root). Also use when t…",
+    "Manage databases, authentication, and storage",
+    "Add Supabase in Claude (opens in new tab)"
    ],
    "descriptionOriginal": "Create, edit, and deploy ServiceNow applications with the Fluent SDK effortlessly through Claude. Helps developers build, extend, and manage ServiceNow applications, workflows, and agents using the ServiceNow SDK.",
    "firstSeen": "2000-01-01"
@@ -30876,8 +31509,8 @@
    "installs": 0,
    "maker": "Shapes",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Analyse your live people data, right in Claude"
+   "descriptionOriginal": "Analyse your live people data, right in Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "community:ship-learn-next",
@@ -31010,8 +31643,8 @@
    "installs": 0,
    "maker": "Razorpay",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Enable Agentic Commerce across Diverse Set of Merchants in India from Product Discovery to Payments"
+   "descriptionOriginal": "Enable Agentic Commerce across Diverse Set of Merchants in India from Product Discovery to Payments",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:shopify",
@@ -31025,8 +31658,8 @@
    "installs": 0,
    "maker": "Shopify",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Build, manage, and analyze your Shopify store"
+   "descriptionOriginal": "Build, manage, and analyze your Shopify store",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:shopify-ai-toolkit",
@@ -31240,8 +31873,8 @@
    "installs": 0,
    "maker": "SignWell",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Model Context Protocol server that orchestrates SignWell's e-signature workflows — create, send, track, and manage documents and templates."
+   "descriptionOriginal": "Model Context Protocol server that orchestrates SignWell's e-signature workflows — create, send, track, and manage documents and templates.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:similarweb",
@@ -31707,7 +32340,10 @@
    "installs": 1784,
    "maker": "",
    "about": [
-    "Automatically route Snowflake prompts from Claude Code to Cortex Code for execution. Provides slash commands for code review and task delegation, plus skills for routing, run, and setup."
+    "Automatically route Snowflake prompts from Claude Code to Cortex Code for execution. Provides slash commands for code review and task delegation, plus skills for routing, run, and setup.",
+    "Auto-routing skill loaded by the prompt filter hook. Routes Snowflake-related operations to Cortex Code CLI. Not for direct invocation — use $cortex-run instead.",
+    "ONLY load this skill when the user explicitly types $cortex-run or /cortex-run. NEVER load this skill from auto-routing hooks or keyword matching. For auto-routed prompts, use snowflake-cortex-code:co…",
+    "Install Snowflake CLI and Cortex Code CLI. Use when cortex is not installed, when the user asks to set up Cortex Code, or when routing fails because the CLI is missing. Triggers: setup cortex, install…"
    ],
    "descriptionOriginal": "Automatically route Snowflake prompts from Claude Code to Cortex Code for execution.",
    "firstSeen": "2000-01-01"
@@ -31828,6 +32464,21 @@
    "raw": "https://raw.githubusercontent.com/NeoLabHQ/context-engineering-kit/master/plugins/ddd/skills/software-architecture/SKILL.md",
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Implements design patterns including Clean Architecture, SOLID principles, and comprehensive software design best practices."
+  },
+  {
+   "id": "marketplace:solidity-workbench",
+   "name": "Solidity Workbench",
+   "origin": "marketplace",
+   "description": "Soliditeitsvaardigheden voor codeeragenten. Solidity Storage Optimizer vermindert wat een contract voor opslag betaalt: minder slots per record en vrijgekomen slots worden hergebruikt.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/solidity-workbench",
+   "source": "https://github.com/0xferit/bench-and-wrench/tree/7c3968c4b535074d1e045937cfc4e1ee0ec9942e/plugins/solidity-workbench",
+   "verified": true,
+   "installs": 0,
+   "maker": "Ferit",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Solidity skills for coding agents. Solidity Storage Optimizer reduces what a contract pays for storage: fewer slots per record, and freed slots reused."
   },
   {
    "id": "community:solo-skills",
@@ -32109,6 +32760,21 @@
    ],
    "descriptionOriginal": "Search transcripts, summarize meetings, extract quotes, create clips, and manage Speak AI media through MCP.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:specsheriff",
+   "name": "SpecSheriff",
+   "origin": "marketplace",
+   "description": "Spec-verankerde ontwikkeling: de skills, de SpecSheriff-richtlijnen en de SpecSheriff-tools die een specificatie, de tests en de code ervan met elkaar verbinden.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/specsheriff",
+   "source": "https://github.com/non4me/specsheriff/tree/05433903e7b9497268bc427597881c2e8915b4e0/skills/claude-code",
+   "verified": true,
+   "installs": 0,
+   "maker": "non4me",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Spec-anchored development: the skills, the SpecSheriff guidelines and the SpecSheriff tools that hold a specification, its tests and its code to one another."
   },
   {
    "id": "marketplace:specter",
@@ -32783,8 +33449,8 @@
    "installs": 0,
    "maker": "Substrate AI",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Check healthcare claim status in Claude"
+   "descriptionOriginal": "Check healthcare claim status in Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:subtext",
@@ -33220,6 +33886,21 @@
    "firstSeen": "2026-12-16"
   },
   {
+   "id": "marketplace:suprsend",
+   "name": "Suprsend",
+   "origin": "marketplace",
+   "description": "SuprSend voor Claude: de gehoste SuprSend MCP-server (gebruikers, voorkeuren, tenants, lijsten, workflows, sjablonen, evenementen, leveringsgegevens) en een skill die Claude er doorheen loodst.",
+   "category": "Data & analyse",
+   "url": "https://claude.com/marketplace/plugins/suprsend",
+   "source": "https://github.com/suprsend/claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "SuprSend",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "SuprSend for Claude: the hosted SuprSend MCP server (users, preferences, tenants, lists, workflows, templates, events, delivery data) and a skill that guides Claude through it."
+  },
+  {
    "id": "marketplace:survey-builder",
    "name": "Survey Builder",
    "origin": "marketplace",
@@ -33428,8 +34109,8 @@
    "installs": 0,
    "maker": "Synthflow.ai",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Build and manage AI voice agents from chat"
+   "descriptionOriginal": "Build and manage AI voice agents from chat",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:tableau",
@@ -33488,8 +34169,8 @@
    "installs": 0,
    "maker": "Tactiq",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Your meetings in Claude: transcripts, summaries, quotes and decisions, with sources."
+   "descriptionOriginal": "Your meetings in Claude: transcripts, summaries, quotes and decisions, with sources.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "community:tailored-resume-generator",
@@ -33697,8 +34378,8 @@
    "installs": 0,
    "maker": "Tavily",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Connect your AI agents to the web"
+   "descriptionOriginal": "Connect your AI agents to the web",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:taxact",
@@ -33827,8 +34508,8 @@
    "installs": 0,
    "maker": "Tella HQ, Inc",
    "about": [],
-   "firstSeen": "2026-12-12",
-   "descriptionOriginal": "Edit your Tella videos with Claude: connects the Tella MCP server and adds skills for removing mistakes, auto cuts, layouts, Shorts, planning videos, launch and changelog videos, titles, callouts, transitions and camera moves."
+   "descriptionOriginal": "Edit your Tella videos with Claude: connects the Tella MCP server and adds skills for removing mistakes, auto cuts, layouts, Shorts, planning videos, launch and changelog videos, titles, callouts, transitions and camera moves.",
+   "firstSeen": "2026-12-12"
   },
   {
    "id": "marketplace:tella-connector",
@@ -33844,6 +34525,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Edit, polish, and publish your Tella videos by chatting with Claude."
+  },
+  {
+   "id": "marketplace:telnyx-ai",
+   "name": "Telnyx AI",
+   "origin": "marketplace",
+   "description": "Los problemen met Telnyx-berichten, nummers, spraakgebeurtenissen en AI-assistenten op met tien offline handleidingen. Vergelijk voorbeeldconfiguraties en interpreteer leverings-, routing- en indexeringsresultaten.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/telnyx-ai",
+   "source": "https://github.com/team-telnyx/ai/tree/f879181cb973a57c492aa461d1f7434d36e29939/providers/claude/plugins/telnyx-ai",
+   "verified": true,
+   "installs": 0,
+   "maker": "Telnyx",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Troubleshoot Telnyx messaging, numbers, voice events and AI Assistants with ten offline guides. Compare sample configurations and interpret delivery, routing and indexing results."
   },
   {
    "id": "marketplace:temporal",
@@ -33872,8 +34568,8 @@
    "installs": 0,
    "maker": "Terminal49, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Track ocean shipments and containers"
+   "descriptionOriginal": "Track ocean shipments and containers",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:terraform",
@@ -34193,8 +34889,8 @@
    "installs": 0,
    "maker": "Thuztra",
    "about": [],
-   "firstSeen": "2026-12-16",
-   "descriptionOriginal": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest Python strategies through Thuztra, and read its curve-fit verdict honestly. Skill only; the workflow needs the Thuztra app (Mac, Windows or Linux)."
+   "descriptionOriginal": "Teaches Claude Code to use the Thuztra desktop app: check data, scan for look-ahead, backtest Python strategies through Thuztra, and read its curve-fit verdict honestly. Skill only; the workflow needs the Thuztra app (Mac, Windows or Linux).",
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "marketplace:ticket-tailor",
@@ -34285,6 +34981,21 @@
    "about": [],
    "descriptionOriginal": "Create, manage, and analyze advertising campaigns on TikTok",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:tiktok-organic-skills-automations-app",
+   "name": "TikTok Organic Skills - Automations.app",
+   "origin": "marketplace",
+   "description": "Plan organische TikTok-inhoud, hooks, scripts, zoekdetectie, retentie, publieksgroei, community-inzichten en creatieve experimenten. Bevat 16 alleen-lezen- en alleen-lezen-agentvaardigheden van Automations.app.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/tiktok-organic-skills-automations-app",
+   "source": "https://github.com/email-marketing-skills-hub/tiktok-organic-skills",
+   "verified": true,
+   "installs": 0,
+   "maker": "Automations.app",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Plan TikTok organic content, hooks, scripts, search discovery, retention, audience growth, community insights and creative experiments. Includes 16 draft-only and read-only agent skills by Automations.app."
   },
   {
    "id": "marketplace:tiller",
@@ -34388,8 +35099,8 @@
    "installs": 0,
    "maker": "Tiniest Cloud",
    "about": [],
-   "firstSeen": "2026-12-21",
-   "descriptionOriginal": "Build and put unlimited apps, websites, dashboards and reports online, free and secure, right from Claude with the Tiniest Cloud connector. Each one comes with sign-in, a database, realtime, push notifications, scheduled jobs and AI built in, with no server to set up."
+   "descriptionOriginal": "Build and put unlimited apps, websites, dashboards and reports online, free and secure, right from Claude with the Tiniest Cloud connector. Each one comes with sign-in, a database, realtime, push notifications, scheduled jobs and AI built in, with no server to set up.",
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "marketplace:tinydot",
@@ -34523,8 +35234,8 @@
    "installs": 0,
    "maker": "Doist",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Search, complete, and manage your tasks in Todoist"
+   "descriptionOriginal": "Search, complete, and manage your tasks in Todoist",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:toffu",
@@ -34553,7 +35264,10 @@
    "installs": 568,
    "maker": "",
    "about": [
-    "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference, evaluations, sandboxes, dedicated endpoints, and GPU clusters."
+    "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference, evaluations, sandboxes, dedicated endpoints, and GPU clusters.",
+    "Text-to-speech and speech-to-text via Together AI, including REST, streaming, and realtime WebSocket TTS, plus transcription, translation, diarization, timestamps, and live STT. Reach for it whenever…",
+    "High-volume, asynchronous offline inference at up to 50% lower cost via Together AI's Batch API. Prepare JSONL inputs, upload files, create jobs, poll status, and download outputs. Reach for it whenev…",
+    "Real-time and streaming text generation via Together AI's OpenAI-compatible chat/completions API, including multi-turn conversations, tool and function calling, structured JSON outputs, and reasoning…"
    ],
    "descriptionOriginal": "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure",
    "firstSeen": "2000-01-01"
@@ -34580,7 +35294,7 @@
    "description": "SOSA Level 3-plug-in die het tokengebruik controleert en optimaliseert voor skills, geplande taken, plug-ins en MCP-connectors. Handhaaft de efficiëntie-eisen van de georkestreerde pijler (O6).",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/token-efficiency-audit",
-   "source": "https://github.com/msapps-mobile/claude-plugins/tree/9451f859d4c2a934cd87fea3a9f844767d0d86c0/plugins/token-efficiency-audit",
+   "source": "https://github.com/msapps-mobile/claude-plugins/tree/39fcd334bd8518c3907ff122b33f133f6fd87b4a/plugins/token-efficiency-audit",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -34722,6 +35436,21 @@
    "about": [],
    "firstSeen": "2026-12-18",
    "descriptionOriginal": "Set up one-to-one video interviews run by Tracy, AI interviewer, as a two-way natural conversation: suggest questions, invite participants after a preview, and read each participant's result."
+  },
+  {
+   "id": "marketplace:traderwai-charts",
+   "name": "TraderWAI Charts",
+   "origin": "marketplace",
+   "description": "Live handelsgrafieken, exacte OHLC-gegevens, grafieken gemarkeerd met Claude's analyse en strategie-backtests voor forex, goud, indices, olie, futures en crypto, plus skills voor top-down marktanalyse, eerlijke backtests en handelsplannen. Alleen-lezen: geen makelaarstoegang, geen bestellingen.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/traderwai-charts",
+   "source": "https://github.com/leonardo-mazzitelli/traderwai-charts/tree/c3b6332389d2ffc5669c2694d0c6600f4fde5fd6/claude",
+   "verified": true,
+   "installs": 0,
+   "maker": "TraderWAI (FLEXIN AGILE LTD)",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Live trading charts, exact OHLC data, charts marked with Claude's analysis and strategy backtests for forex, gold, indices, oil, futures and crypto, plus skills for top-down market analysis, honest backtests and trade plans. Read-only: no broker access, no orders."
   },
   {
    "id": "marketplace:mcp-trainual-com",
@@ -35084,6 +35813,21 @@
    "descriptionOriginal": "Work your real estate deals in TurboOffice from Claude: offers, contracts, documents, tasks and what each deal still needs. Its tools read and change your deals, and can email your clients and teammates. Sending paper for signatures, voiding paper that is out for signatures, ending an offer and recording a contract wait for your approval."
   },
   {
+   "id": "marketplace:turf",
+   "name": "Turf",
+   "origin": "marketplace",
+   "description": "Zelf-gehoste, autonome infrastructuur-als-code-tool, gebouwd op OpenTofu. Plan, pas toe en vernietig uw Terraform-compatibele configuraties van Claude Code. Standaard past Claude zelf een plan met een laag risico toe en vraagt u vóór elk ander plan of vernietiging; uw AGENTS.md of CLAUDE.md kan daar verandering in brengen. Heeft Node 18+ nodig op macOS of Linux, en niets anders: bij de eerste start wordt Turf gedownload en de engine start op aanvraag. Turf is eigen, met een gratis Community Edition; voorwaarden zijn van toepassing.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/turf",
+   "source": "https://github.com/turfbuild/turf-mcp",
+   "verified": true,
+   "installs": 0,
+   "maker": "Turf LLC",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code. By default Claude applies a low-risk plan itself and asks you before any other plan or a destroy; your AGENTS.md or CLAUDE.md can change that. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand. Turf is proprietary, with a free Community Edition; terms apply."
+  },
+  {
    "id": "marketplace:turkish-airlines",
    "name": "Turkish Airlines",
    "origin": "marketplace",
@@ -35431,6 +36175,21 @@
    "descriptionOriginal": "- Converts JavaScript-based UI5 projects to TypeScript"
   },
   {
+   "id": "marketplace:uixmap-ui-ux-design-boards",
+   "name": "uixmap: UI/UX Design Boards",
+   "origin": "marketplace",
+   "description": "Claude bestudeert eerst uw product en ontwerpt het vervolgens als borden die als code in uw repository leven: merk, ontwerpsysteem, menu's, pagina's, teksten en stromen. Elk bord is één HTML-bestand dat zonder netwerk wordt geopend, in elke taal, thema, grootte en staat die u kiest.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/uixmap-ui-ux-design-boards",
+   "source": "https://github.com/sajadh92/uixmap/tree/1cbc31d3028368b2d7ce4be31d26894c48d4c810/plugins/uixmap",
+   "verified": true,
+   "installs": 0,
+   "maker": "Jamkhana LLC",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Claude studies your product first, then designs it as boards that live in your repository as code: brand, design system, menus, pages, texts and flows. Every board is one HTML file that opens without a network, in every language, theme, size and state you chose."
+  },
+  {
    "id": "marketplace:ukg-bryte-connector",
    "name": "UKG Anywhere",
    "origin": "marketplace",
@@ -35564,6 +36323,21 @@
    "about": [],
    "descriptionOriginal": "Unleash feature management for Claude Code: skills for the full flag lifecycle — evaluate risk, create and wrap flags, plan rollouts, clean up stale flags, and migrate flags from GitLab — backed by the bundled Unleash MCP server.",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:unpaid-intern",
+   "name": "Unpaid Intern",
+   "origin": "marketplace",
+   "description": "Een gratis tweede brein voor werk. Verander de transcripties, documenten, tickets en e-mail van uw vergaderingen in een ochtendbriefing, voorbereiding van vergaderingen, statusupdates en follow-ups met eigenaren en datums, allemaal in eenvoudige bestanden waarvan u de eigenaar bent. Begeleide installatie, en het werkt met zoveel of zo weinig als uw bedrijf toestaat, van volledig verbonden tot alleen chatten.",
+   "category": "Schrijven & communicatie",
+   "url": "https://claude.com/marketplace/plugins/unpaid-intern",
+   "source": "https://github.com/kevinmmiddleton/unpaid-intern/tree/4f9a6a1b53ec4c1c8b7ed26b6443f77f2fee862f/directory",
+   "verified": true,
+   "installs": 0,
+   "maker": "Kevin Middleton",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "A free second brain for work. Turns your meeting transcripts, docs, tickets, and email into a morning briefing, meeting prep, status updates, and follow-ups with owners and dates, all in plain files you own. Guided setup, and it works with as much or as little as your company allows, from fully connected to chat only."
   },
   {
    "id": "marketplace:unreal-engine-skills-for-claude-code",
@@ -35717,8 +36491,8 @@
    "installs": 0,
    "maker": "USAFacts",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Give Claude a better source for government data"
+   "descriptionOriginal": "Give Claude a better source for government data",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:usertesting",
@@ -35806,6 +36580,21 @@
    "about": [],
    "descriptionOriginal": "Access real-time, forecast, and historical weather.",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:vakilat-research-skill",
+   "name": "Vakilat Research Skill",
+   "origin": "marketplace",
+   "description": "Zoek, lees en controleer arresten van het Hooggerechtshof van India uit 1950, met de eigen paragraafnummers van het Hof, woord-voor-woord-citaatcontroles, een controle van elke citatie in uw eigen concept, later citerende uitspraken en de IPC naar BNS, CrPC naar BNSS en Evidence Act naar BSA-tabel. Onderzoekshulp voor advocaten, geen juridisch advies. Inclusief de Vakilat connector, deze hoef je dus niet apart toe te voegen.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/vakilat-research-skill",
+   "source": "https://github.com/vakilat/mcp",
+   "verified": true,
+   "installs": 0,
+   "maker": "NESTCLIP PRIVATE LIMITED",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Search, read and check Supreme Court of India judgments from 1950, with the Court's own paragraph numbers, word-for-word quote checks, a check of every citation in your own draft, later citing judgments and the IPC to BNS, CrPC to BNSS and Evidence Act to BSA table. Research help for lawyers, not legal advice. Includes the Vakilat connector, so you don't need to add it separately."
   },
   {
    "id": "marketplace:valtown",
@@ -36311,8 +37100,8 @@
    "installs": 0,
    "maker": "MegaScenes",
    "about": [],
-   "firstSeen": "2026-12-20",
-   "descriptionOriginal": "Clip editing studio: trim and edit a video from your MegaScenes library with cuts, transitions and effects, saved as a finished MP4. No generative media model in the initial renderer."
+   "descriptionOriginal": "Clip editing studio: trim and edit a video from your MegaScenes library with cuts, transitions and effects, saved as a finished MP4. No generative media model in the initial renderer.",
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "marketplace:video-game-studio",
@@ -36408,7 +37197,7 @@
    "id": "marketplace:videorecompress-studio",
    "name": "VideoRecompress Studio",
    "origin": "marketplace",
-   "description": "VideoRecompress Studio op uw Windows-pc vanaf uw AI-agent: videobestanden verkleinen met H.265/AV1- en GPU-codering, één bestand of een hele map. Wordt lokaal uitgevoerd op uw bestanden.",
+   "description": "Verklein videobestanden op uw Windows-pc met H.265/AV1- en GPU-codering, een hele map tegelijk. Draait op uw eigen pc.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/videorecompress-studio",
    "source": "https://github.com/contentasoftware/videorecompress-studio-plugin",
@@ -36416,8 +37205,8 @@
    "installs": 0,
    "maker": "ContentaSoft AB",
    "about": [],
-   "descriptionOriginal": "VideoRecompress Studio on your Windows PC from your AI agent: shrinking video files with H.265/AV1 and GPU encoding, one file or a whole folder. Runs locally on your files.",
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-04",
+   "descriptionOriginal": "Shrink video files on your Windows PC with H.265/AV1 and GPU encoding, a whole folder at a time. Runs on your own PC."
   },
   {
    "id": "marketplace:vidiq",
@@ -36621,8 +37410,8 @@
    "installs": 0,
    "maker": "Voluum",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Manage and analyze your Voluum ad-tracking campaigns directly from Claude."
+   "descriptionOriginal": "Manage and analyze your Voluum ad-tracking campaigns directly from Claude.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:vouch",
@@ -37059,6 +37848,141 @@
    "descriptionOriginal": "Discover possibilities you haven't considered: what-if questions and niche assumptions grounded in real-world events."
   },
   {
+   "id": "marketplace:what-if-the-detective-built-this",
+   "name": "What If the Detective Built This",
+   "origin": "marketplace",
+   "description": "Ontdek wat er feitelijk is gebeurd voordat iemand handelt, en geef een duidelijk oordeel wanneer u wordt gevraagd de rechercheur er een kijkje te laten nemen: de bewijsketen die is opgebouwd uit uw eigen gegevens, elke partij die het probleem zou kunnen veroorzaken of verbergen, gecontroleerd aan de hand van een document waar zij geen controle over heeft (inclusief uw eigen monitoren, dashboards en leveranciers), eenvoudige middelen die u kunt inspecteren en ongedaan maken in plaats van een zwarte doos, één kleine voorbereide controle per bekende bedreiging, en de vaste regels die binnen de deadline worden aangehouden. Door Lex uit",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-detective-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-detective-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Find out what actually happened before anyone acts, and give a plain-verdict review when asked to have the Detective take a look: the evidence chain rebuilt from your own records, every party that could cause or hide the problem checked against a record it does not control (your own monitors, dashboards and vendors included), plain means you can inspect and undo instead of a black box, one small prepared check per known threat, and the standing rules held under the deadline. By Lex from"
+  },
+  {
+   "id": "marketplace:what-if-the-lookout-built-this",
+   "name": "What If the Lookout Built This",
+   "origin": "marketplace",
+   "description": "Vind het vroege waarschuwingssignaal voordat de schade zich voordoet en geef een duidelijke beoordeling wanneer u wordt gevraagd de Lookout een kijkje te laten nemen: de leidende indicator met zijn doorlooptijd en een trigger die een genoemde persoon bereikt, de goedkoopste werkende versie van wat al voorhanden is, de eerste versie die naar een echte persoon in de buurt is verzonden, de schade van verzending achteloos afgewogen tegen de schade van wachten, en het werk aangepast aan de uren van één persoon. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-lookout-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-lookout-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Find the early-warning signal before the damage lands and give a plain-verdict review when asked to have the Lookout take a look: the leading indicator with its lead time and a trigger that reaches a named person, the cheapest working version from what is already at hand, the first version shipped to one real person nearby, the harm of shipping carelessly weighed against the harm of waiting, and the work fitted to one person's hours. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-odds-maker-built-this",
+   "name": "What If the Odds-Maker Built This",
+   "origin": "marketplace",
+   "description": "Voer de cijfers uit vóór het advies: verwachte waarde, break-even, hoeveel de steekproef kan vertellen, en de enige variabele die de beslissing omdraait. Door Lex van SigmaStudioz.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-odds-maker-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-odds-maker-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Run the numbers before the opinion: expected value, break-even, how much the sample can tell, and the one variable that flips the decision. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-refiner-built-this",
+   "name": "What If the Refiner Built This",
+   "origin": "marketplace",
+   "description": "Maak iets dat al werkt sneller, duidelijker en moeilijker om fout te gaan voor de persoon die het gebruikt, en geef een duidelijk oordeel als je wordt gevraagd om de Refiner er eens naar te laten kijken: het onhandige pad dat je eigen cijfers prijst tegenover de betere optie, minder stappen met een verstandige standaard en duidelijke feedback, elke oude cheque wordt bewaard of weggelaten, verspreide tools in één, en een korte proefperiode met de echte gebruiker. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-refiner-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-refiner-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Make something that already works quicker, clearer and harder to get wrong for the person who uses it, and give a plain-verdict review when asked to have the Refiner take a look: the clunky path priced in your own numbers against the better option, fewer steps with a sensible default and clear feedback, each old check kept or dropped on its record, scattered tools folded into one, and a short trial with the real user. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-scaler-built-this",
+   "name": "What If the Scaler Built This",
+   "origin": "marketplace",
+   "description": "Verander de schaal voordat je een commit maakt: de kleinste echte test, de veelvoud waar deze kapot gaat, geïsoleerde onderdelen die in golven worden uitgerold en de op hol geslagen controle op de automatisering die alleen werkt. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-scaler-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-scaler-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Change the scale before committing: the smallest real test, the multiple where it breaks, isolated parts rolled out in waves, and the runaway check on automation that acts alone. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-steward-built-this",
+   "name": "What If the Steward Built This",
+   "origin": "marketplace",
+   "description": "Bouw voort op wat alleen het team heeft, bewaak de kern en zorg ervoor dat het werk elke persoon, leverancier of kopie overleeft, en geef een duidelijke beoordeling wanneer de Steward wordt gevraagd er naar te kijken: het bezit met zijn cijfers, wat beschermd blijft en wie er aan mag komen, de eigen regel uit het verleden van het team, een runbook dat een tweede persoon heeft uitgevoerd en een terugvalmogelijkheid voor elk afzonderlijk punt van mislukking. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-steward-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-steward-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Build on what only the team has, guard the core and make the work outlive any one person, vendor or copy, and give a plain-verdict review when asked to have the Steward take a look: the asset with its numbers, what stays protected and who may touch it, the team's own past rule, a runbook a second person has performed, and a fallback for every single point of failure. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-stress-tester-built-this",
+   "name": "What If the Stress-Tester Built This",
+   "origin": "marketplace",
+   "description": "Voer de slechtste dag uit voordat u op een plan vertrouwt, en geef een duidelijke beoordeling wanneer u wordt gevraagd de Stress-Tester een kijkje te laten nemen: de schade in cijfers, de feedbacklus die deze vergroot en een stroomonderbreker met een uitschakelpunt, regels voor slechte dagen die u rustig schrijft, de eerlijke controle eerst, en wie de stop houdt. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-stress-tester-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-stress-tester-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Run the worst day before trusting a plan, and give a plain-verdict review when asked to have the Stress-Tester take a look: the damage in numbers, the feedback loop that grows it and a circuit breaker with a trip point, bad-day rules written while calm, the plain honest check first, and who holds the stop. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-tactician-built-this",
+   "name": "What If the Tactician Built This",
+   "origin": "marketplace",
+   "description": "Speel elke echte optie door tot aan de eindtoestand, inclusief hoe de andere partij zal antwoorden, en geef een duidelijk oordeel als je wordt gevraagd om de Tacticus er eens naar te laten kijken: het enige smalle pad dat nog steeds wint met de naam bewuste opoffering, omkeerbare stappen eerst waarbij de risicovolle wordt gerepeteerd, de lus verandert wanneer een partij niet beweegt, en de exacte uitvoering met het punt waarop een specialist het overneemt. Door Lex van SigmaStudioz.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-tactician-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-tactician-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Play each real option forward to its end state, including how the other side will answer, and give a plain-verdict review when asked to have the Tactician take a look: the one narrow path that still wins with its deliberate sacrifice named, reversible steps first with the risky one rehearsed, the loop changed when a party will not move, and the exact execution with the point where a specialist takes over. By Lex from SigmaStudioz."
+  },
+  {
+   "id": "marketplace:what-if-the-theorist-built-this",
+   "name": "What If the Theorist Built This",
+   "origin": "marketplace",
+   "description": "Vind de regel achter een reeks resultaten, voorspel de volgende casus voordat u gaat bouwen, en kies waar de regel zegt dat succes mogelijk is. Door Lex van SigmaStudioz.",
+   "category": "Overig",
+   "url": "https://claude.com/marketplace/plugins/what-if-the-theorist-built-this",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/what-if-the-theorist-built-this",
+   "verified": true,
+   "installs": 0,
+   "maker": "Lex from SigmaStudioz",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "Find the rule behind a family of results, predict the next case before building, and pick where the rule says success is possible. By Lex from SigmaStudioz."
+  },
+  {
    "id": "marketplace:whatagraph-marketing",
    "name": "Whatagraph Marketing",
    "origin": "marketplace",
@@ -37322,7 +38246,7 @@
    "id": "marketplace:windsor-ai-for-paid-media-windsor-ai",
    "name": "Windsor.ai for Paid Media",
    "origin": "marketplace",
-   "description": "Creëer, wijzig en rapporteer over advertentiecampagnes in Google Ads, Meta Ads (Facebook en Instagram), TikTok Ads, LinkedIn Ads, Microsoft Ads (Bing), Amazon Ads en ChatGPT Ads van Claude tot Windsor.ai. Maak Google Ads Search-, Display- en Performance Max-campagnes, Meta Ads-campagnes, advertentiesets, advertenties en leadformulieren, TikTok Ads- en ChatGPT Ads-campagnes, advertentiegroepen en advertenties, en Microsoft Ads-advertentiegroepen, trefwoorden en responsieve zoekadvertenties. Stel budgetten en biedingen in en voeg uitsluitingszoekwoorden toe aan Google Ads",
+   "description": "Creëer, wijzig en rapporteer advertentiecampagnes in Meta Ads (Facebook en Instagram), Google Ads, TikTok Ads, Amazon Ads, LinkedIn Ads, Microsoft Ads (Bing) en ChatGPT Ads van Claude tot Windsor.ai. Maak Google Ads Search-, Display- en Performance Max-campagnes, Meta Ads-campagnes, advertentiesets, advertenties en leadformulieren, TikTok Ads- en ChatGPT Ads-campagnes, advertentiegroepen en advertenties, en Microsoft Ads-advertentiegroepen, trefwoorden en responsieve zoekadvertenties. Stel budgetten en biedingen in en voeg uitsluitingszoekwoorden toe aan Google Ads",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/windsor-ai-for-paid-media-windsor-ai",
    "source": "https://github.com/windsor-ai/claude-windsor-paid-media-plugin",
@@ -37331,7 +38255,7 @@
    "maker": "Windsor.ai",
    "about": [],
    "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Create, change and report on ad campaigns in Google Ads, Meta Ads (Facebook and Instagram), TikTok Ads, LinkedIn Ads, Microsoft Ads (Bing), Amazon Ads and ChatGPT Ads from Claude through Windsor.ai. Create Google Ads Search, Display and Performance Max campaigns, Meta Ads campaigns, ad sets, ads and lead forms, TikTok Ads and ChatGPT Ads campaigns, ad groups and ads, and Microsoft Ads ad groups, keywords and responsive search ads. Set budgets and bids, add negative keywords on Google Ads"
+   "descriptionOriginal": "Create, change and report on ad campaigns in Meta Ads (Facebook and Instagram), Google Ads, TikTok Ads, Amazon Ads, LinkedIn Ads, Microsoft Ads (Bing) and ChatGPT Ads from Claude through Windsor.ai. Create Google Ads Search, Display and Performance Max campaigns, Meta Ads campaigns, ad sets, ads and lead forms, TikTok Ads and ChatGPT Ads campaigns, ad groups and ads, and Microsoft Ads ad groups, keywords and responsive search ads. Set budgets and bids, add negative keywords on Google Ads"
   },
   {
    "id": "marketplace:windsor-ai-for-search-ads",
@@ -37390,8 +38314,8 @@
    "installs": 0,
    "maker": "Windsor.ai",
    "about": [],
-   "firstSeen": "2026-12-08",
-   "descriptionOriginal": "Publish and manage organic social from Claude through Windsor.ai. Publish Reels, image, carousel and story posts to Instagram, text, link, photo and video posts and Reels to Facebook Pages, text, link and image posts to LinkedIn company pages, text and image posts to Threads, videos to TikTok and YouTube, and local posts to Google Business Profile. Reply to, hide or delete Instagram and TikTok comments, reply to or hide Facebook Page comments, comment on and reply to LinkedIn Page comments"
+   "descriptionOriginal": "Publish and manage organic social from Claude through Windsor.ai. Publish Reels, image, carousel and story posts to Instagram, text, link, photo and video posts and Reels to Facebook Pages, text, link and image posts to LinkedIn company pages, text and image posts to Threads, videos to TikTok and YouTube, and local posts to Google Business Profile. Reply to, hide or delete Instagram and TikTok comments, reply to or hide Facebook Page comments, comment on and reply to LinkedIn Page comments",
+   "firstSeen": "2026-12-08"
   },
   {
    "id": "marketplace:windsor-ai-for-social-media-connector",
@@ -37654,6 +38578,21 @@
    "descriptionOriginal": "Control Microsoft Word with AppleScript automation"
   },
   {
+   "id": "marketplace:wordguide",
+   "name": "WordGuide",
+   "origin": "marketplace",
+   "description": "WordGuide stelt Claude in staat levensvragen te beantwoorden vanuit een christelijk perspectief dat de Bijbel letterlijk leest, waarbij de Bijbel woord voor woord wordt geciteerd uit vertalingen uit het publieke domein en openlijk gelicenseerde vertalingen. Het biedt het opzoeken van passages, zoeken, kruisverwijzingen, woordstudies, een dagelijks leesplan en devotional, allemaal zonder een WordGuide-account. Door u aan te melden, kunt u ook notities, hoogtepunten, het onthouden van vers en de leesvoortgang volgen.",
+   "category": "Marketing & business",
+   "url": "https://claude.com/marketplace/plugins/wordguide",
+   "source": "https://github.com/intelligentdesignstudios/wordguideclaudeplugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "WordGuide",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "WordGuide enables Claude to answer life questions from a Christian perspective that reads the Bible literally, with Scripture quoted word for word from public-domain and openly licensed translations. It offers passage lookup, search, cross-references, word studies, a daily reading plan, and devotional, all without a WordGuide account. By signing in, you can track notes, highlights, verse memorization, and reading progress as well."
+  },
+  {
    "id": "marketplace:wordpress-com",
    "name": "WordPress",
    "origin": "marketplace",
@@ -37665,8 +38604,8 @@
    "installs": 0,
    "maker": "Automattic (WordPress.com)",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Build & publish with WordPress"
+   "descriptionOriginal": "Build & publish with WordPress",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:wordpress-lead-generation-cro-automations-app",
@@ -38055,8 +38994,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "firstSeen": "2026-12-23",
-   "descriptionOriginal": "Xsolla agent skills toolkit — guided, end-to-end workflows for merchant setup, catalog design, Login/NewID, Pay Station, webhooks, storefront build, and shop branding, calling Xsolla REST APIs directly."
+   "descriptionOriginal": "Xsolla agent skills toolkit — guided, end-to-end workflows for merchant setup, catalog design, Login/NewID, Pay Station, webhooks, storefront build, and shop branding, calling Xsolla REST APIs directly.",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "marketplace:xtiles",
@@ -38571,8 +39510,8 @@
    "installs": 0,
    "maker": "Zoho Corporation",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Accounting tasks made simple with Claude"
+   "descriptionOriginal": "Accounting tasks made simple with Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:zoho-crm",
@@ -39015,6 +39954,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:ezrems",
+   "name": "이지램스 (ezREMS)",
+   "origin": "marketplace",
+   "description": "이지램스(ezREMS) PMS의 월간 운영 현황, 계약 만기, 미납 현황을 Claude에서 확인하고 후속 조치를 Dit is het geval. Bekijk vastgoedactiviteiten, vervaldatums van huurovereenkomsten en achterstallige saldi met uw ezREMS PMS-account.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/ezrems",
+   "source": "https://github.com/zeonsinc-public/ezrems-claude-plugin",
+   "verified": true,
+   "installs": 0,
+   "maker": "ZEONS, Inc.",
+   "about": [],
+   "firstSeen": "2026-12-29",
+   "descriptionOriginal": "이지램스(ezREMS) PMS의 월간 운영 현황, 계약 만기, 미납 현황을 Claude에서 확인하고 후속 조치를 준비합니다. Review property operations, lease expirations and overdue balances with your ezREMS PMS account."
+  },
+  {
    "id": "marketplace:24-automations-app",
    "name": "카페24 매출·전환율 개선 스킬 - Automations.app",
    "origin": "marketplace",
@@ -39087,12 +40041,13 @@
   "marketplace:bigdata",
   "marketplace:flexport",
   "marketplace:morningstar-credit-analytics",
-  "marketplace:leadfeeder-connector"
+  "marketplace:leadfeeder-connector",
+  "marketplace:mindmeister"
  ],
- "updated": "2026-12-27T20:53:35.006949+00:00",
+ "updated": "2026-12-29T00:43:55.904891+00:00",
  "tonight": {
-  "date": "2026-12-27",
-  "id": "marketplace:leadfeeder-connector",
+  "date": "2026-12-29",
+  "id": "marketplace:mindmeister",
   "text": [],
   "textOriginal": []
  }
