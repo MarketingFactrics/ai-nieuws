@@ -41,6 +41,71 @@
      "videoId": "zr6kxzhLTU0",
      "titleOriginal": "Preserving Japanese woodworking with Claude",
      "lang": "nl"
+    },
+    {
+     "id": "hn:51130170",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Claude Sift Beacon-bewijs",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+     "published": "2026-12-31T08:50:46+00:00",
+     "summary": "1333 punten · 2 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51130170",
+     "score": 1333,
+     "titleOriginal": "Claude Sift Beacon Evidence",
+     "lang": "nl"
+    },
+    {
+     "id": "hn:51127182",
+     "kind": "hn",
+     "source": "Hacker News",
+     "title": "Anthropic verving de spyware Umber Finch door een andere: Glistening Summit",
+     "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+     "published": "2026-12-31T01:14:32+00:00",
+     "summary": "595 punten · 154 reacties",
+     "discussion": "https://news.ycombinator.com/item?id=51127182",
+     "score": 595,
+     "titleOriginal": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:_b5pE6FkpLQ",
+     "kind": "video",
+     "source": "AICodeKing",
+     "title": "Grok werd in het geheim getraind op Claude?!",
+     "url": "https://www.youtube.com/watch?v=_b5pE6FkpLQ",
+     "published": "2026-12-31T09:16:00+00:00",
+     "summary": "Word lid van dit kanaal om toegang te krijgen tot voordelen: https://www.youtube.com/channel/@aicodeking/join De New York Times meldt dat SpaceX-ingenieurs soms de antwoorden van Claude gebruikten om Grok te trainen, en dat ze doorgingen, zelfs nadat ze waren geblokkeerd. Dit is een rapport dat steunt op...",
+     "image": "https://i.ytimg.com/vi/_b5pE6FkpLQ/hqdefault.jpg",
+     "videoId": "_b5pE6FkpLQ",
+     "titleOriginal": "Grok Was Secretly Trained on Claude?!",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:3OdBShBpdpE",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Anthropic heeft in twee dagen tijd $ 200 miljard verloren",
+     "url": "https://www.youtube.com/watch?v=3OdBShBpdpE",
+     "published": "2026-12-31T13:00:03+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/3OdBShBpdpE/hqdefault.jpg",
+     "videoId": "3OdBShBpdpE",
+     "titleOriginal": "Anthropic Just Lost $200 Billion in 2 Days",
+     "lang": "nl"
+    },
+    {
+     "id": "yt:yqNgV3vsnsY",
+     "kind": "video",
+     "source": "Nate Herk",
+     "title": "Antropisch druk gewoon op de paniekknop",
+     "url": "https://www.youtube.com/watch?v=yqNgV3vsnsY",
+     "published": "2026-12-31T05:06:53+00:00",
+     "summary": "",
+     "image": "https://i.ytimg.com/vi/yqNgV3vsnsY/hqdefault.jpg",
+     "videoId": "yqNgV3vsnsY",
+     "titleOriginal": "Anthropic Just Hit The Panic Button",
+     "lang": "nl"
     }
    ]
   },
@@ -1658,143 +1723,6 @@
      "lang": "nl"
     }
    ]
-  },
-  {
-   "date": "2026-12-09",
-   "items": [
-    {
-     "id": "gh:anthropics/claude-code:v2.1.340",
-     "kind": "release",
-     "source": "claude-code",
-     "title": "claude-code v2.1.340",
-     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-     "published": "2026-12-08T22:05:51+00:00",
-     "summary": "`lockedEffortLevel` toegevoegd aan beheerde instellingen, zodat beheerders het inspanningsniveau voor hun organisatie kunnen vergrendelen · Google login toegevoegd aan `/login` voor organisaties die Vertex AI gebruiken en worden beheerd in de Enterprise Admin Console van Anthropic; het wordt gebruikt in plaats van je eigen... · Toegevoegd...",
-     "bullets": [
-      "`lockedEffortLevel` toegevoegd aan beheerde instellingen, zodat beheerders het inspanningsniveau voor hun organisatie kunnen vergrendelen",
-      "Google login toegevoegd in `/login` voor organisaties die Vertex AI gebruiken en worden beheerd in de Enterprise Admin Console van Anthropic; het wordt gebruikt in plaats van je eigen...",
-      "Waarschuwingen toegevoegd wanneer een plug-in die door uw organisatie is ingesteld niet kan worden geïnstalleerd en wanneer `claude -p` het transcript ervan niet kan opslaan",
-      "Gateway: `managed.require_loaded_settings` toegevoegd, waarmee verzoeken worden geweigerd van mensen van wie de Claude Code de instellingen van uw organisatie niet heeft geladen",
-      "Gateway: aanmeldingen en het IP-adres en de user-agent van elk verzoek toegevoegd aan de auditgebeurtenissen",
-      "Gateway: Opstartwaarschuwingen toegevoegd voor vier instellingen die Claude Desktop niet meer accepteert op 17 december 2026, zoals `chatTabEnabled`",
-      "Probleem opgelost dat Claude Code crashte in Intel (x64) Linux-containers op Macs met Apple-silicium",
-      "Probleem opgelost dat er soms berichten ontbraken in een hervat gesprek nadat Claude Code midden in een reactie werd vermoord"
-     ],
-     "titleOriginal": "claude-code v2.1.340",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Claude Tag is nu algemeen beschikbaar in Slack",
-     "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-     "published": "2026-12-08T00:00:00+00:00",
-     "summary": "Claude Tag is nu algemeen beschikbaar in Slack, zodat teams Claude-werk in een thread kunnen doorgeven terwijl beheerders de toegang, het toezicht en de uitgaven controleren.",
-     "image": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack/opengraph-image/og",
-     "titleOriginal": "Claude Tag is now generally available in Slack",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:UFSDwEjU4k4",
-     "kind": "video",
-     "source": "AICodeKing",
-     "title": "Ik heb geprobeerd de nieuwe Sonnet & Opus Checkpoints te testen!",
-     "url": "https://www.youtube.com/watch?v=UFSDwEjU4k4",
-     "published": "2026-12-08T09:17:29+00:00",
-     "summary": "Word lid van dit kanaal om toegang te krijgen tot de voordelen: https://www.youtube.com/channel/@aicodeking/join In deze video zal ik kijken waarom zoveel mensen denken dat ze stilletjes naar Opus 5.6 en Sonnet 5.6 zijn geleid, ook al zegt de modelkiezer nog steeds 5.5, waarom Anthropic's interne grafiek van...",
-     "image": "https://i.ytimg.com/vi/UFSDwEjU4k4/hqdefault.jpg",
-     "videoId": "UFSDwEjU4k4",
-     "titleOriginal": "I tried testing the new Sonnet & Opus Checkpoints!",
-     "lang": "nl"
-    },
-    {
-     "id": "web:https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-     "kind": "claude-blog",
-     "source": "Claude blog",
-     "title": "Het financiële platform van QuickBooks naar Claude brengen",
-     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-     "published": "2026-12-08T00:00:00+00:00",
-     "summary": "Maak kennis met uw AI-denkende partner. Pak complexe problemen aan, analyseer gegevens, schrijf code en werk samen aan uitdagende projecten.",
-     "image": "https://claude.com/resources/articles/intuit-quickbooks-in-claude/opengraph-image/og",
-     "titleOriginal": "Bringing QuickBooks Financial Platform into Claude",
-     "lang": "nl"
-    },
-    {
-     "id": "simon:https://simonwillison.net/2026/Dec/8/earshot/",
-     "kind": "simon",
-     "source": "Simon Willison",
-     "title": "Earshot: spraak naar tekst die op uw apparaat blijft staan",
-     "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-     "published": "2026-12-08T22:38:00+00:00",
-     "summary": "Earshot: spraak naar tekst die op je apparaat blijft staan Ik schreef gisteren over Cohere Transcript 2 Nano en hoe ik het werkend kreeg voor realtime transcriptie op mijn Mac. Dat model is echter nog steeds 933 MB groot, dus te groot om comfortabel in WebAssembly in een browser te draaien... ... of...",
-     "titleOriginal": "Earshot: speech to text that stays on your device",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:7DuqiSJj5kA",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "Nano Banana 3 heeft het webdesign van Claude voor altijd veranderd",
-     "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
-     "published": "2026-12-09T00:28:30+00:00",
-     "summary": "GRATIS scrollcraft-ontwerpvaardigheid: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=857e9cc74b664f44a0751aaca905bcc3&el=nano3-websites&hcategory=youtube-videos&utm_campaign=free-group GRATIS Eerste Client SOP:…",
-     "image": "https://i.ytimg.com/vi/7DuqiSJj5kA/hqdefault.jpg",
-     "videoId": "7DuqiSJj5kA",
-     "titleOriginal": "Nano Banana 3 Just Changed Claude Web Design Forever",
-     "lang": "nl"
-    },
-    {
-     "id": "simon:https://simonwillison.net/2026/Dec/8/anthropic/",
-     "kind": "simon",
-     "source": "Simon Willison",
-     "title": "Ik citeer antropisch",
-     "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-     "published": "2026-12-08T19:17:25+00:00",
-     "summary": "Vanaf vandaag verbiedt ons Gebruiksbeleid het gebruik van Claude om nieuwe of verbeterde methoden te ontwikkelen om veelgebruikte cryptografie te doorbreken, of om de wiskundige problemen op te lossen waarvan de beveiliging afhankelijk is. — Antropisch, updates van ons gebruiksbeleid en cyberbeveiligingen voor cryptanalyse...",
-     "titleOriginal": "Quoting Anthropic",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50809071",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Over de lezing van Donald Knuth “Claude and The Art of Computer Programming”",
-     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-     "published": "2026-12-08T14:48:53+00:00",
-     "summary": "668 punten · 480 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50809071",
-     "score": 668,
-     "titleOriginal": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-     "lang": "nl"
-    },
-    {
-     "id": "yt:BNBex2O6hG4",
-     "kind": "video",
-     "source": "Nate Herk",
-     "title": "De 10 AI-skills die in 2027 miljonairs zullen creëren",
-     "url": "https://www.youtube.com/watch?v=BNBex2O6hG4",
-     "published": "2026-12-08T15:40:39+00:00",
-     "summary": "GRATIS AI OS-cursus: https://www.skool.com/ai-automation-society/about?el=ai-skills-2027&hcategory=youtube-videos&utm_campaign=free-group Hoe ik een AI-bureau opbouwde van 0 tot meer dan $ 1 miljoen per jaar:…",
-     "image": "https://i.ytimg.com/vi/BNBex2O6hG4/hqdefault.jpg",
-     "videoId": "BNBex2O6hG4",
-     "titleOriginal": "The 10 AI Skills That Will Create Millionaires in 2027",
-     "lang": "nl"
-    },
-    {
-     "id": "hn:50812001",
-     "kind": "hn",
-     "source": "Hacker News",
-     "title": "Senatoren bij de hoorzitting van Jensen Huang ontvingen $1,2 miljoen aan antropische donaties",
-     "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-     "published": "2026-12-08T18:09:27+00:00",
-     "summary": "546 punten · 285 reacties",
-     "discussion": "https://news.ycombinator.com/item?id=50812001",
-     "score": 546,
-     "titleOriginal": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-     "lang": "nl"
-    }
-   ]
   }
  ],
  "state": {
@@ -2653,6 +2581,14 @@
    "hn:51117896",
    "hn:51121955",
    "hn:51122825",
+   "hn:51127182",
+   "hn:51128612",
+   "hn:51129158",
+   "hn:51130170",
+   "hn:51132673",
+   "hn:51133791",
+   "hn:51134890",
+   "hn:51137223",
    "reddit:t3_1xg18vv",
    "reddit:t3_1xg1mov",
    "reddit:t3_1xg1q97",
@@ -3116,6 +3052,7 @@
    "yt:2_z9c-6AOSc",
    "yt:2lt4P_xGFL8",
    "yt:32QLqjSITqo",
+   "yt:3OdBShBpdpE",
    "yt:3Zq4cceOTa4",
    "yt:3b0U4_02bAE",
    "yt:3iylmS2k3Is",
@@ -3140,6 +3077,7 @@
    "yt:8ccw0DznyRQ",
    "yt:8nh1dcH4uJU",
    "yt:8uLH3ik23T0",
+   "yt:9Fh08Al6QiA",
    "yt:9GtcbnmldcY",
    "yt:9WxDKVf3DWY",
    "yt:9gZXj1dqp40",
@@ -3258,6 +3196,7 @@
    "yt:ZI-ptTg3tDE",
    "yt:_T-8fcJO9K8",
    "yt:_Ui4ZkYm4ho",
+   "yt:_b5pE6FkpLQ",
    "yt:_f9BfYdYLFU",
    "yt:_frg0xX-RA8",
    "yt:a3H2yuIFMCg",
@@ -3350,13 +3289,14 @@
    "yt:yOYZ9heWHWs",
    "yt:yZc4JE444FM",
    "yt:ykamGE8Eghg",
+   "yt:yqNgV3vsnsY",
    "yt:z5M4YJ0-zF4",
    "yt:z7cNbsr3b5s",
    "yt:zTfpVoIT03s",
    "yt:zr6kxzhLTU0",
    "yt:zwANieI63iM"
   ],
-  "last_run": "2026-12-30T23:37:11.902981+00:00"
+  "last_run": "2026-12-31T22:03:13.225775+00:00"
  },
- "generated": "2026-12-30T23:37:11.902981+00:00"
+ "generated": "2026-12-31T22:03:13.225775+00:00"
 }
