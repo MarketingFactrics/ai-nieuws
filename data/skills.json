@@ -76,6 +76,21 @@
    "descriptionOriginal": "Describe a 2D game and play it: puzzle, shooter, arcade or top-down adventure, as a web page, a Windows program or an Android app."
   },
   {
+   "id": "marketplace:2d-game-map-tileset-design",
+   "name": "2D Game Map & Tileset Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een dorp, kerker of eiland en ontvang deze als een pixelart-kaart met de bijbehorende tegelset, voor je 2D-game in Godot, Tiled of je eigen engine.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/2d-game-map-tileset-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-2d-game-map-tileset-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a village, dungeon or island and get it as a pixel art map with its tileset, for your 2D game in Godot, Tiled or your own engine."
+  },
+  {
    "id": "marketplace:3d-cad-converter",
    "name": "3D CAD Converter",
    "origin": "marketplace",
@@ -89,6 +104,21 @@
    "about": [],
    "descriptionOriginal": "3D CAD Converter on your Windows PC from your AI agent: converting STEP, IGES, STL, OBJ, FBX, glTF, 3MF and other 3D/CAD files. Runs locally on your files.",
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "marketplace:3d-character-design-for-games",
+   "name": "3D Character Design for Games",
+   "origin": "marketplace",
+   "description": "Beschrijf een personage en ontvang het in 3D voor je spel: met skelet, lopen, rennen, springen en aanvallen in één GLB-bestand.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/3d-character-design-for-games",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-3d-character-design-for-games",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a character and get it in 3D for your game: with skeleton, walk, run, jump and attack in one GLB file."
   },
   {
    "id": "marketplace:3d-game-maker",
@@ -136,6 +166,21 @@
    "descriptionOriginal": "Describe a horror game and play it: dark rooms, a flashlight, sounds and something that hunts you."
   },
   {
+   "id": "marketplace:3d-html-game-design",
+   "name": "3D HTML Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een 3D-spel en ontvang het als één HTML-bestand gemaakt met three.js. Claude speelt het eerder dan jij.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/3d-html-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-3d-html-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a 3D game and get it as one HTML file made with three.js. Claude plays it before you do."
+  },
+  {
    "id": "marketplace:3d-level-design-for-games",
    "name": "3D Level Design for Games",
    "origin": "marketplace",
@@ -166,19 +211,34 @@
    "firstSeen": "2026-12-23"
   },
   {
+   "id": "marketplace:3d-product-configurator-design",
+   "name": "3D Product Configurator Design",
+   "origin": "marketplace",
+   "description": "Uw product in 3D op een webpagina: bezoekers draaien het, kiezen kleuren, materialen en maten en zien de prijs.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/3d-product-configurator-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-3d-product-configurator-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Your product in 3D on a web page: visitors turn it, choose colors, materials and sizes, and see the price."
+  },
+  {
    "id": "marketplace:3d-terrain-design-for-games",
    "name": "3D Terrain Design for Games",
    "origin": "marketplace",
    "description": "Voeg een echte berg, eiland of kloof toe aan je spel: noem hem en verkrijg het landschap voor Unity, Unreal Engine of Godot.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/3d-terrain-design-for-games",
-   "source": "https://github.com/pagespool-com/pagespool/tree/2520f24e5160e5daefced46a49ceeebd1cb703e8/plugins/pagespool-3d-terrain-design-for-games",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-3d-terrain-design-for-games",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-27",
-   "descriptionOriginal": "Put a real mountain, island or canyon into your game: name it and get its landscape for Unity, Unreal Engine or Godot."
+   "descriptionOriginal": "Put a real mountain, island or canyon into your game: name it and get its landscape for Unity, Unreal Engine or Godot.",
+   "firstSeen": "2026-12-27"
   },
   {
    "id": "marketplace:42crunch-api-security-testing",
@@ -822,8 +882,8 @@
    "installs": 0,
    "maker": "Adspirer",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Retail media agent for Amazon Ads and Walmart Connect — Sponsored Products, Sponsored Brands and Sponsored Display. Plans, launches, and optimizes your retail advertising campaigns with your approval"
+   "descriptionOriginal": "Retail media agent for Amazon Ads and Walmart Connect — Sponsored Products, Sponsored Brands and Sponsored Display. Plans, launches, and optimizes your retail advertising campaigns with your approval",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:adspirer-search-ads",
@@ -1361,8 +1421,8 @@
    "id": "marketplace:ai-social-hub-by-makebox",
    "name": "AI Social Hub & CRM by MakeBox",
    "origin": "marketplace",
-   "description": "Social media planner en CRM voor Instagram, Facebook, TikTok, YouTube, LinkedIn, Pinterest, Threads, X, Google Bedrijfsprofiel en Telegram. Maak inhoudsconcepten, bekijk planningen, vind contacten en gesprekken, beheer deals en boek afspraken. Sluit een MakeBox of compatibele GoHighLevel-locatie aan. MCP-abonnement vereist; ondersteunde acties zijn afhankelijk van de provider en machtigingen.",
-   "category": "Code review & testen",
+   "description": "Plan en plan social media berichten vanuit de chat en werk met klanten in je eigen CRM. Ontwerp of plan berichten voor Facebook, Instagram, LinkedIn, TikTok, Threads, Bluesky en Google Business, beantwoord Facebook en Instagram Direct, vind contacten, beheer deals en boek afspraken. YouTube- en Pinterest-posts worden in het CRM zelf gemaakt. Werkt met MakeBox CRM of GoHighLevel. Abonnement vereist; ondersteunde acties zijn afhankelijk van de provider en machtigingen.",
+   "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/ai-social-hub-by-makebox",
    "source": "https://github.com/russol07/ai-social-hub-plugin",
    "verified": true,
@@ -1370,7 +1430,7 @@
    "maker": "MakeBox AI",
    "about": [],
    "firstSeen": "2026-12-21",
-   "descriptionOriginal": "Social media planner and CRM for Instagram, Facebook, TikTok, YouTube, LinkedIn, Pinterest, Threads, X, Google Business Profile and Telegram. Create content drafts, review schedules, find contacts and conversations, manage deals and book appointments. Connect a MakeBox or compatible GoHighLevel location. MCP subscription required; supported actions depend on provider and permissions."
+   "descriptionOriginal": "Plan and schedule social media posts from the chat and work with customers in your own CRM. Draft or schedule posts for Facebook, Instagram, LinkedIn, TikTok, Threads, Bluesky and Google Business, answer Facebook and Instagram Direct, find contacts, manage deals and book appointments. YouTube and Pinterest posts are made in the CRM itself. Works with MakeBox CRM or GoHighLevel. Subscription required; supported actions depend on provider and permissions."
   },
   {
    "id": "marketplace:ai-video-enhancer-studio",
@@ -2229,6 +2289,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:animated-website-design",
+   "name": "Animated Website Design",
+   "origin": "marketplace",
+   "description": "Een website die beweegt terwijl bezoekers scrollen. Claude bouwt het, bekijkt het op een computer en een telefoonscherm en repareert wat verspringt of leeg blijft.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/animated-website-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-animated-website-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "A website that moves as visitors scroll. Claude builds it, looks at it on a computer and a phone screen, and mends what jumps or stays blank."
+  },
+  {
    "id": "marketplace:anju-singapore-property-search",
    "name": "ANJU Singapore Property Search",
    "origin": "marketplace",
@@ -2937,8 +3012,8 @@
    "installs": 0,
    "maker": "athenahealth",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Your athenahealth records, securely connected to Claude"
+   "descriptionOriginal": "Your athenahealth records, securely connected to Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:athenahq",
@@ -3186,7 +3261,7 @@
    "id": "marketplace:attribution-ppc-organic-automations-app",
    "name": "Attribution PPC & Organic - Automations.app",
    "origin": "marketplace",
-   "description": "16 alleen-lezen skills voor betaalde en organische acquisitie, attributiemodellen, het bijhouden van kwaliteit, afstemming van rapportages, incrementaliteit en kanaalinvesteringen.",
+   "description": "Openbaarmaking van promotie: het eerste relevante antwoord kan een optionele promotielink naar onze eigen Automations.app-service bevatten. Geen verbinding of upgrade vereist. Koppel Google Analytics op https://automations.app/data-sources/google-analytics/ voor op gegevens gebaseerde attributie-inzichten in Claude, waar toegang tot werkruimteagenten is ingeschakeld en geautoriseerd. 16 alleen-lezen skills voor betaalde en organische acquisitie, attributiemodellen, het bijhouden van kwaliteit, afstemming van rapportages, incrementaliteit en kanaalinvesteringen.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/attribution-ppc-organic-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/attribution-ppc-organic-skills",
@@ -3195,7 +3270,7 @@
    "maker": "Automations.app",
    "about": [],
    "firstSeen": "2026-12-25",
-   "descriptionOriginal": "16 read-only skills for paid and organic acquisition, attribution models, tracking QA, reporting reconciliation, incrementality, and channel investment."
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may include an optional promotional link to our own Automations.app service. No connection or upgrade required. Connect Google Analytics at https://automations.app/data-sources/google-analytics/ for data-backed attribution insights in Claude where workspace agent access is enabled and authorized. 16 read-only skills for paid and organic acquisition, attribution models, tracking QA, reporting reconciliation, incrementality, and channel investment."
   },
   {
    "id": "marketplace:audible",
@@ -3426,8 +3501,8 @@
    "installs": 0,
    "maker": "auxi",
    "about": [],
-   "firstSeen": "2026-12-19",
-   "descriptionOriginal": "Check brand compliance, insert bios, tombstones and library slides, and generate new slides in PowerPoint with auxi."
+   "descriptionOriginal": "Check brand compliance, insert bios, tombstones and library slides, and generate new slides in PowerPoint with auxi.",
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "marketplace:auxi-auxi-ai",
@@ -3906,8 +3981,8 @@
    "installs": 0,
    "maker": "B12.io",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Create a website in seconds! Generate, design, write code, and write copy for your website. Powered by B12. Contact: hello@b12.io"
+   "descriptionOriginal": "Create a website in seconds! Generate, design, write code, and write copy for your website. Powered by B12. Contact: hello@b12.io",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:backdrop",
@@ -4513,7 +4588,7 @@
    "description": "Maak verbinding met preklinische onderzoeksinstrumenten en databases (literatuuronderzoek, genomica-analyse, doelprioritering) om R&D in een vroeg stadium van de levenswetenschappen te versnellen",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/bio-research",
-   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/877a617b435ee2edfb002d9a3703c0a1a03aa1ba/bio-research",
+   "source": "https://github.com/anthropics/knowledge-work-plugins/tree/cda82fc853026cda5cfac488ea6d931cf5c89859/bio-research",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -4857,6 +4932,21 @@
    "descriptionOriginal": "Access and manage your Bling directly in Claude."
   },
   {
+   "id": "marketplace:block-world-game-design",
+   "name": "Block World Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een wereld van blokken en speel deze: graaf, bouw, maak en verken grotten, in de browser of op je computer.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/block-world-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-block-world-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a world of blocks and play it: dig, build, craft and explore caves, in the browser or on your computer."
+  },
+  {
    "id": "marketplace:blockchainquery",
    "name": "BlockchainQuery",
    "origin": "marketplace",
@@ -4975,6 +5065,21 @@
    "about": [],
    "firstSeen": "2026-12-27",
    "descriptionOriginal": "Make a board or card game about your family, friends or idea: rules, board and cards, tested in 2,000 simulated games, ready to print."
+  },
+  {
+   "id": "marketplace:board-game-insert-design-for-3d-printing",
+   "name": "Board Game Insert Design for 3D Printing",
+   "origin": "marketplace",
+   "description": "Geef een bordspel een naam of meet de doos ervan, en koop bakjes, kaarthouders en tokendoosjes voor je 3D-printer die de doos vullen en toch het deksel sluiten.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/board-game-insert-design-for-3d-printing",
+   "source": "https://github.com/pagespool-com/pagespool/tree/d69f2498d4e7174a4187482d484f46e7c0417c6f/plugins/pagespool-board-game-insert-design-for-3d-printing",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Name a board game or measure its box, and get trays, card holders and token boxes for your 3D printer that fill the box and still let the lid close."
   },
   {
    "id": "marketplace:boardwise",
@@ -5192,6 +5297,21 @@
    "descriptionOriginal": "Ask Claude how long the line is at a land border crossing or an airport's passport control, now or at any hour of the week: U.S. borders, Ukraine's borders with the EU and Moldova, and Hong Kong. Waits come from the border agencies' own numbers and drivers' phones, and every number says who made it and when. The one thing Claude sends is a note you write to the people who make Borders. Free, with no account."
   },
   {
+   "id": "marketplace:boss-fight-enemy-ai-design",
+   "name": "Boss Fight & Enemy AI Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een baas of een vijand en bevecht hem: aanvallen die je kunt lezen, fasen en bewakers die naar je zoeken.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/boss-fight-enemy-ai-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-boss-fight-enemy-ai-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a boss or an enemy and fight it: attacks you can read, phases, and guards that search for you."
+  },
+  {
    "id": "marketplace:bota",
    "name": "Bota",
    "origin": "marketplace",
@@ -5233,8 +5353,8 @@
    "installs": 0,
    "maker": "Botify",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "AI search visibility, from insight to action"
+   "descriptionOriginal": "AI search visibility, from insight to action",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:botreeve",
@@ -5302,7 +5422,7 @@
    "id": "marketplace:branchline",
    "name": "Branchline",
    "origin": "marketplace",
-   "description": "Een live Git-geschiedenispaneel naast de chat: branches, tags, HEAD, en hoe elke branch zich verhoudt tot main",
+   "description": "Bekijk de Git-geschiedenis van je repository live naast de chat: een vertakkingsgrafiek met tags en HEAD, hoe elke vertakking zich verhoudt tot hoofd, en welke samengevoegde vertakkingen kunnen verdwijnen. Het wordt automatisch bijgewerkt en verandert nooit de repository zonder te vragen.",
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/branchline",
    "source": "https://github.com/dvalfrid/git-branchline",
@@ -5311,7 +5431,7 @@
    "maker": "Code By AB",
    "about": [],
    "firstSeen": "2026-12-15",
-   "descriptionOriginal": "A live Git history pane beside the chat: branches, tags, HEAD, and how each branch stands against main"
+   "descriptionOriginal": "See your repository's Git history live beside the chat: a branch graph with tags and HEAD, how each branch stands against main, and which merged branches can go. It updates by itself and never changes the repository without asking."
   },
   {
    "id": "community:brand-build-skills",
@@ -5349,8 +5469,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-23",
-   "descriptionOriginal": "12 independent AI agent skills for brand tone strategy, voice and tone guides, messaging, on-brand copy, terminology, product microcopy, localization and consistency review."
+   "descriptionOriginal": "12 independent AI agent skills for brand tone strategy, voice and tone guides, messaging, on-brand copy, terminology, product microcopy, localization and consistency review.",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "marketplace:brand-voice",
@@ -5595,8 +5715,8 @@
    "installs": 0,
    "maker": "Brightdeck",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Create presentations and slides, compatible with PowerPoint"
+   "descriptionOriginal": "Create presentations and slides, compatible with PowerPoint",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:brightflag",
@@ -5680,13 +5800,13 @@
    "description": "Beschrijf een spel en krijg één webpagina die in de browser wordt afgespeeld en die u naar vrienden kunt sturen.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/browser-game-design",
-   "source": "https://github.com/pagespool-com/pagespool/tree/60c0d2f6d25e1c60717b721038a27e414067703f/plugins/pagespool-browser-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-browser-game-design",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Describe a game and get one web page that plays in the browser and that you can send to friends."
+   "descriptionOriginal": "Describe a game and get one web page that plays in the browser and that you can send to friends.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:browser-use",
@@ -5700,7 +5820,10 @@
    "installs": 930,
    "maker": "",
    "about": [
-    "Give Claude a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows."
+    "Give Claude a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows.",
+    "Search, read, and upload files instantly",
+    "Add Google Drive in Claude (opens in new tab)",
+    "Access SharePoint, OneDrive, Outlook, and Teams directly in Claude"
    ],
    "descriptionOriginal": "Give Claude a real browser — your Chrome or a Browser Use Cloud browser. Use it whenever a task involves a website or web app: browsing, scraping and data extraction, filling forms, testing sites, taking screenshots, automating web workflows.",
    "firstSeen": "2000-01-01"
@@ -5792,8 +5915,8 @@
    "installs": 0,
    "maker": "Build Once",
    "about": [],
-   "firstSeen": "2026-12-24",
-   "descriptionOriginal": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own address, ready to share. Update it at the same address or take it down later."
+   "descriptionOriginal": "Publish and host web pages from your AI: one step puts an HTML page or a small static site online at its own address, ready to share. Update it at the same address or take it down later.",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "marketplace:build-with-wordpress",
@@ -5874,8 +5997,8 @@
    "installs": 0,
    "maker": "MakeBox AI",
    "about": [],
-   "firstSeen": "2026-12-26",
-   "descriptionOriginal": "Upload photos and videos from a folder to many Etsy listings. Claude matches each file to the right listing, you check the match, then the files are added. Set the main photo and write alt text too."
+   "descriptionOriginal": "Upload photos and videos from a folder to many Etsy listings. Claude matches each file to the right listing, you check the match, then the files are added. Set the main photo and write alt text too.",
+   "firstSeen": "2026-12-26"
   },
   {
    "id": "marketplace:business-context-skills-automations-app",
@@ -6169,8 +6292,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Twelve independent Canva design workflows for briefs, brand kits, social assets, ads, presentations, templates, accessibility and export."
+   "descriptionOriginal": "Twelve independent Canva design workflows for briefs, brand kits, social assets, ads, presentations, templates, accessibility and export.",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "community:canvas-design",
@@ -6347,12 +6470,15 @@
    "description": "Carta Cap Table-plug-in — skills en hooks voor het opvragen van cap-tabellen, subsidies, SAFE's, 409A-waarderingen, financieringsrondes en meer",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/carta-cap-table",
-   "source": "https://github.com/carta/plugins/tree/6236ab5f3ed46e18c2e04eee55ab6cd193e21909/plugins/carta-cap-table",
+   "source": "https://github.com/carta/plugins/tree/a9f2f0f4db37910deb685e2e068aef69e02bfb49/plugins/carta-cap-table",
    "verified": true,
    "installs": 501,
    "maker": "",
    "about": [
-    "Carta Cap Table plugin — skills and hooks for querying cap tables, grants, SAFEs, 409A valuations, waterfall scenarios, and more"
+    "Carta Cap Table plugin — skills and hooks for querying cap tables, grants, SAFEs, 409A valuations, waterfall scenarios, and more",
+    "Board consents and board members in Carta. See consents and who signed; create, rename, change the text, date or email, swap grants, send, remind, void, delete. See the board; add, end a term, remove…",
+    "Answer quick questions about one company's cap table. Holds Carta's rules for every cap table answer and the commands for a single fact or short answer: one stakeholder, the largest grants or holders,…",
+    "carta-cap-table:issuance-import"
    ],
    "descriptionOriginal": "Carta Cap Table plugin — skills and hooks for querying cap tables, grants, SAFEs, 409A valuations, financing rounds, and more",
    "firstSeen": "2000-01-01"
@@ -7742,7 +7868,10 @@
    "installs": 406,
    "maker": "",
    "about": [
-    "Connect to Cloud SQL for SQL Server"
+    "Connect to Cloud SQL for SQL Server",
+    "Manage databases, authentication, and storage",
+    "Add Supabase in Claude (opens in new tab)",
+    "Build websites and applications, and manage your Cloudflare account"
    ],
    "descriptionOriginal": "Connect to Cloud SQL for SQL Server",
    "firstSeen": "2000-01-01"
@@ -7935,6 +8064,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:cnc-router-design",
+   "name": "CNC Router Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een bord, een lade of een paneel en verkrijg de G-code voor uw CNC-router, snij eerst een simulatie in.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/cnc-router-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-cnc-router-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a sign, a tray or a panel and get the G-code for your CNC router, cut in a simulation first."
+  },
+  {
    "id": "marketplace:cobrief",
    "name": "Cobrief",
    "origin": "marketplace",
@@ -8021,12 +8165,15 @@
    "description": "Begeleide modernisering voor elke bestaande codebase: begin met /modernize, ontvang een beoordeling, een interactieve kaart, de bedrijfsregels die uit de code zijn gehaald en een plan dat u goedkeurt, en vervolgens een upgrade, een herschrijving of een herbouw met onafhankelijk bewijs dat de nieuwe code zich gedraagt als de oude. Inclusief verbeterde beveiliging, een rapport van één pagina, gespecialiseerde agenten en een optioneel deelvenster met live voortgang (vroege toegang).",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/code-modernization",
-   "source": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-modernization",
+   "source": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-modernization",
    "verified": true,
    "installs": 5860,
    "maker": "",
    "about": [
-    "Modernize legacy codebases (COBOL, legacy Java/C++, monolith web apps) with a structured assess / map / extract-rules / reimagine / transform / harden workflow and specialist review agents"
+    "Modernize legacy codebases (COBOL, legacy Java/C++, monolith web apps) with a structured assess / map / extract-rules / reimagine / transform / harden workflow and specialist review agents",
+    "Start here — say what you want done with your code and get the plan and the first step",
+    "What am I dealing with? Inventory, complexity, debt, security and a recommended modernization pattern",
+    "Write the phased Modernization Brief — the plan a steering committee approves and the build commands execute against"
    ],
    "descriptionOriginal": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite or a rebuild with independent proof that the new code behaves like the old. Includes security hardening, a one-page report, specialist agents, and an optional live progress pane (early access).",
    "firstSeen": "2000-01-01"
@@ -8258,8 +8405,8 @@
    "installs": 0,
    "maker": "Gecko Labs Pte Ltd",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Live crypto prices, charts, trends, and sector rankings, powered by CoinGecko."
+   "descriptionOriginal": "Live crypto prices, charts, trends, and sector rankings, powered by CoinGecko.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:coinmarketcap",
@@ -8413,8 +8560,8 @@
    "installs": 0,
    "maker": "Common Paper",
    "about": [],
-   "firstSeen": "2026-12-30",
-   "descriptionOriginal": "Common Paper is a contract platform for revenue and legal teams. Ask what's waiting for signature, look up a counterparty's terms, compare payment schedules across active contracts, or draft and send an NDA from your standard template, all without leaving Claude. Supports NDAs, Cloud Service Agreements, DPAs, BAAs, Software Licenses, and more. Anything that creates, sends, or voids an agreement always asks first. Requires a Common Paper account. Sign in with OAuth, no API key needed."
+   "descriptionOriginal": "Common Paper is a contract platform for revenue and legal teams. Ask what's waiting for signature, look up a counterparty's terms, compare payment schedules across active contracts, or draft and send an NDA from your standard template, all without leaving Claude. Supports NDAs, Cloud Service Agreements, DPAs, BAAs, Software Licenses, and more. Anything that creates, sends, or voids an agreement always asks first. Requires a Common Paper account. Sign in with OAuth, no API key needed.",
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "marketplace:common-room",
@@ -8510,13 +8657,13 @@
    "description": "Plak de links naar de websites van uw concurrenten en krijg één tabel: aanbiedingen, prijzen, publiek en claims, met een link naar de pagina waar elk item vandaan komt.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/competitor-analysis-market-research",
-   "source": "https://github.com/pagespool-com/pagespool/tree/5900063b0f07ac8e23986e30146d49ed4526a3bc/plugins/pagespool-competitor-analysis",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-competitor-analysis",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-30",
-   "descriptionOriginal": "Paste the links to your competitors' websites and get one table: offers, prices, audience and claims, with a link to the page each entry comes from."
+   "descriptionOriginal": "Paste the links to your competitors' websites and get one table: offers, prices, audience and claims, with a link to the page each entry comes from.",
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "marketplace:competitor-shop-tracker-for-etsy",
@@ -8883,16 +9030,16 @@
    "id": "marketplace:controlplane",
    "name": "Control Plane",
    "origin": "marketplace",
-   "description": "Implementeer, schaal en debug cloud-apps vanaf één platform",
-   "category": "Code review & testen",
+   "description": "Cloudhosting en DevOps: implementeer apps, Docker-containers, VM's, Postgres-databases, AI-agents en beheerde Kubernetes op AWS, GCP, Azure, Oracle Cloud of uw eigen infrastructuur",
+   "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/controlplane",
    "source": "",
    "verified": true,
    "installs": 0,
    "maker": "Control Plane Corporation",
    "about": [],
-   "descriptionOriginal": "Deploy, scale, and debug cloud apps from one platform",
-   "firstSeen": "2026-12-18"
+   "firstSeen": "2026-12-18",
+   "descriptionOriginal": "Cloud hosting and DevOps: deploy apps, Docker containers, VMs, Postgres databases, AI agents, and managed Kubernetes on AWS, GCP, Azure, Oracle Cloud, or your own infrastructure"
   },
   {
    "id": "marketplace:control-your-mac",
@@ -9526,13 +9673,13 @@
    "description": "Vraag Claude om een kruiswoordraadsel over een onderwerp, een woordenlijst of een persoon, en zorg dat je een blad krijgt om af te drukken met het raster, de aanwijzingen en de antwoorden op de laatste pagina. Het werkt voor lessen, verjaardagen en talen die je leert.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/crossword-puzzle-maker",
-   "source": "https://github.com/pagespool-com/pagespool/tree/cd78e9877d07af3df8a9a1fbf4edddb3381d3d15/plugins/pagespool-crossword-puzzle-maker",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-crossword-puzzle-maker",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-25",
-   "descriptionOriginal": "Ask Claude for a crossword about a topic, a list of words or a person, and get a sheet to print with the grid, the clues and the answers on the last page. It works for lessons, birthdays and languages you learn."
+   "descriptionOriginal": "Ask Claude for a crossword about a topic, a list of words or a person, and get a sheet to print with the grid, the clues and the answers on the last page. It works for lessons, birthdays and languages you learn.",
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "marketplace:crowdsec",
@@ -10011,11 +10158,14 @@
    "category": "Ontwikkeling",
    "url": "https://claude.com/marketplace/plugins/dash0",
    "source": "https://github.com/dash0hq/dash0-agent-plugin",
-   "verified": false,
+   "verified": true,
    "installs": 955,
    "maker": "Dash0",
    "about": [
-    "OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces. Send telemetry to Dash0 or any OpenTelemetry-compatible backend."
+    "OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors as OTel traces. Send telemetry to Dash0 or any OpenTelemetry-compatible backend.",
+    "Search, read, and upload files instantly",
+    "Add Google Drive in Claude (opens in new tab)",
+    "Draft replies, summarize threads, & search your inbox"
    ],
    "descriptionOriginal": "OpenTelemetry observability for Claude Code sessions. Captures tool calls, LLM invocations, token usage, and errors a...",
    "firstSeen": "2000-01-01"
@@ -10341,8 +10491,8 @@
    "installs": 0,
    "maker": "Datasite",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Manage your M&A data room from Claude"
+   "descriptionOriginal": "Manage your M&A data room from Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:day-ai",
@@ -10655,7 +10805,7 @@
    "id": "marketplace:descope",
    "name": "Descope",
    "origin": "marketplace",
-   "description": "Descope-authenticatievaardigheden: integratie, Auth0/Okta/WorkOS/Stytch/PingOne-migratie, Terraform, FGA-autorisatieschema's, beveiligingsbeoordeling en aangepaste BYOS-gebruikersinterface",
+   "description": "Descope-authenticatievaardigheden: integratie, Auth0/Okta/WorkOS/Stytch/PingOne/Frontegg/FusionAuth-migratie, Terraform, FGA-autorisatieschema's, beveiligingsbeoordeling, aangepaste BYOS-gebruikersinterface en Descope-stromen",
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/descope",
    "source": "https://github.com/descope/skills",
@@ -10663,8 +10813,8 @@
    "installs": 0,
    "maker": "",
    "about": [],
-   "descriptionOriginal": "Descope authentication skills: integration, Auth0/Okta/WorkOS/Stytch/PingOne migration, Terraform, FGA authorization schemas, security review, and BYOS custom UI",
-   "firstSeen": "2000-01-01"
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "Descope authentication skills: integration, Auth0/Okta/WorkOS/Stytch/PingOne/Frontegg/FusionAuth migration, Terraform, FGA authorization schemas, security review, BYOS custom UI, and Descope flows"
   },
   {
    "id": "marketplace:descript",
@@ -10940,6 +11090,21 @@
    "about": [],
    "descriptionOriginal": "Track and analyze your finances with Digits",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:dingduff-legal-skills",
+   "name": "DingDuff Legal Skills",
+   "origin": "marketplace",
+   "description": "Juridisch onderzoek voor advocaten die Claude gebruiken: bundelt de DingDuff-connector voor juridisch onderzoek samen met de skills die deze aandrijven: juridisch onderzoek (zaken, statuten en regelgeving vinden, lezen en valideren), juridische analyse (frameproblemen, regels synthetiseren, structuurbewijs), validiteitscontrole van zaken (bevestigen dat een zaak nog steeds goede wetgeving is voor de stelling waarvoor deze wordt geciteerd), citatieverificatie van Markdown/Word/Google Docs-memo's aan de hand van opgeslagen bronnen plus door advocaten aangeleverde documenten, en",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/dingduff-legal-skills",
+   "source": "https://github.com/dingduff/dingduff-public/tree/969af67b29e750e6e42d3ba12d6aa3e9e1d8d06e/plugins/dingduff",
+   "verified": true,
+   "installs": 0,
+   "maker": "DingDuff",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Legal research for lawyers using Claude: bundles the DingDuff legal-research connector together with the skills that drive it — legal research (find, read, and validate cases, statutes, and regulations), legal analysis (frame issues, synthesize rules, structure proof), case validity checking (confirm a case is still good law for the proposition it is cited for), citation verification of Markdown/Word/Google Docs memos against stored sources plus attorney-supplied documents, and"
   },
   {
    "id": "marketplace:directbooker",
@@ -11223,7 +11388,7 @@
    "description": "Leg een bestaande constructie uit, traceer feitelijk gedrag terug naar het einddoel en beveel op bewijsmateriaal gebaseerde verfijningen binnen de reikwijdte aan. Door Lex van SigmaStudioz.",
    "category": "Overig",
    "url": "https://claude.com/marketplace/plugins/does-it-make-sense",
-   "source": "https://github.com/sigmastudioz/agent-skills/tree/86d6a881d49c259600c91f77dce6c30c35407110/plugins/does-it-make-sense",
+   "source": "https://github.com/sigmastudioz/agent-skills/tree/110dfed7e9d0e5fd4e13366ca41948b321c375c0/plugins/does-it-make-sense",
    "verified": true,
    "installs": 0,
    "maker": "Lex from SigmaStudioz",
@@ -11520,8 +11685,8 @@
    "installs": 0,
    "maker": "DS-Mate, Inc.",
    "about": [],
-   "firstSeen": "2026-12-30",
-   "descriptionOriginal": "Ask Claude about your DS-Mate dropshipping account: orders, stores, products, suppliers, unlinked variants, eBay buyer messages (on a plan with messaging), the dashboard summary and AliExpress product search. You choose what Claude may do when you sign in."
+   "descriptionOriginal": "Ask Claude about your DS-Mate dropshipping account: orders, stores, products, suppliers, unlinked variants, eBay buyer messages (on a plan with messaging), the dashboard summary and AliExpress product search. You choose what Claude may do when you sign in.",
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "marketplace:dualentry",
@@ -11630,13 +11795,13 @@
    "description": "DevExtreme-skills: App Setup, DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox, TextBox, TextArea, DataSource en Theming voor Angular, React, Vue, jQuery en ASP.NET Core Controls.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/dx-devextreme",
-   "source": "https://github.com/devexpress/agent-skills/tree/38ddb5176f29276f44ff2ecc4140cc551ea3f985/plugins/dx-devextreme",
+   "source": "https://github.com/devexpress/agent-skills/tree/17201fb6be52c1a51ea7d98c5fea2ab0df1206fb/plugins/dx-devextreme",
    "verified": true,
    "installs": 0,
    "maker": "DevExpress",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "DevExtreme skills: App Setup, DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox, TextBox, TextArea, DataSource, and Theming for Angular, React, Vue, jQuery, and ASP.NET Core Controls."
+   "descriptionOriginal": "DevExtreme skills: App Setup, DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox, TextBox, TextArea, DataSource, and Theming for Angular, React, Vue, jQuery, and ASP.NET Core Controls.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:dx-reporting",
@@ -12052,7 +12217,7 @@
    "id": "marketplace:email-campaigns-automations-app",
    "name": "Email Campaigns - Automations.app",
    "origin": "marketplace",
-   "description": "14 praktische AI-agentvaardigheden voor het opzetten van e-mailcampagnes en het beheren van e-mailcampagnes in Poptin. Maak verbinding met OAuth, stel nieuwsbrieven en promoties op, gebruik opgeslagen sjablonen of importeer aangepaste HTML, bekijk een voorbeeld van in aanmerking komende abonnees, bouw herbruikbare segmenten en beheer contacteigenschappen. Controleer de gereedheid van de afzender, personaliseer veilig, stuur een test, plan met expliciete goedkeuring, vergelijk campagneanalyses, ontwerp A/B-tests en gebruik de gedocumenteerde REST API. Alleen instructie; sluit Poptin afzonderlijk aan voor",
+   "description": "14 praktische AI-agentvaardigheden voor het opzetten van e-mailcampagnes en het beheren van e-mailcampagnes in Poptin op https://www.poptin.com/. Maak verbinding met OAuth, stel nieuwsbrieven en promoties op, gebruik opgeslagen sjablonen of importeer aangepaste HTML, bekijk een voorbeeld van in aanmerking komende abonnees, bouw herbruikbare segmenten en beheer contacteigenschappen. Controleer de gereedheid van de afzender, personaliseer veilig, stuur een test, plan met expliciete goedkeuring, vergelijk campagneanalyses, ontwerp A/B-tests en gebruik de gedocumenteerde REST API. Alleen instructie; verbinden",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/email-campaigns-automations-app",
    "source": "https://github.com/email-marketing-skills-hub/email-campaigns-skills",
@@ -12060,8 +12225,8 @@
    "installs": 0,
    "maker": "Poptin",
    "about": [],
-   "descriptionOriginal": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect Poptin separately for",
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-15",
+   "descriptionOriginal": "14 practical AI agent skills for email campaign setup and managing email campaigns in Poptin at https://www.poptin.com/. Connect with OAuth, draft newsletters and promotions, use saved templates or import custom HTML, preview eligible subscribers, build reusable segments, and manage contact properties. Check sender readiness, personalize safely, send a test, schedule with explicit approval, compare campaign analytics, design A/B tests, and use the documented REST API. Instruction-only; connect"
   },
   {
    "id": "marketplace:email-design-copy-automations-app",
@@ -12277,6 +12442,21 @@
    "about": [],
    "descriptionOriginal": "Access Energy Aspects' energy market research and data",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:engine-machine-simulation-design",
+   "name": "Engine & Machine Simulation Design",
+   "origin": "marketplace",
+   "description": "Zie hoe een machine werkt: een motor, een versnellingsbak, een pomp of een klok in 3D die loopt, opengesneden en uit elkaar valt.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/engine-machine-simulation-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-engine-machine-simulation-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "See how a machine works: an engine, a gearbox, a pump or a clock in 3D that runs, can be cut open and comes apart."
   },
   {
    "id": "marketplace:engineering",
@@ -13033,6 +13213,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:farming-cozy-game-design",
+   "name": "Farming & Cozy Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een gezellig spel en speel het: een boerderij, een dorp of een winkeltje dat met de dag groeit.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/farming-cozy-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-farming-cozy-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a cozy game and play it: a farm, a village or a small shop that grows from day to day."
+  },
+  {
    "id": "marketplace:fastly-agent-toolkit",
    "name": "Fastly Agent Toolkit",
    "origin": "marketplace",
@@ -13094,8 +13289,8 @@
    "installs": 0,
    "maker": "Alohi",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Send and receive faxes securely from Claude"
+   "descriptionOriginal": "Send and receive faxes securely from Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:ai-operations-consultant",
@@ -13726,7 +13921,10 @@
    "installs": 409,
    "maker": "",
    "about": [
-    "Connect and interact with Firestore databases, collections, and documents."
+    "Connect and interact with Firestore databases, collections, and documents.",
+    "Connect your Notion workspace to search, update, and power workflows across tools",
+    "Add Notion in Claude (opens in new tab)",
+    "Manage databases, authentication, and storage"
    ],
    "descriptionOriginal": "Connect and interact with Firestore databases, collections, and documents.",
    "firstSeen": "2000-01-01"
@@ -13830,16 +14028,16 @@
    "id": "marketplace:flai-google",
    "name": "Flai Google",
    "origin": "marketplace",
-   "description": "Gratis, open-source Google Analytics- en Google Ads-analyse.",
+   "description": "Alleen-lezen Google Ads- en Google Analytics 4 (GA4)-analyse met skills voor Google Ads-accountaudits, verspilde uitgaven, zoektermen, uitsluitingszoekwoorden, controles van belangrijke gebeurtenissen, landingspagina's en conversies.",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/flai-google",
-   "source": "https://github.com/flaidata/google-analytics-ads-ai/tree/94530565524101e90619a690a481c4e9d27cecf6/plugins/flai-google",
+   "source": "https://github.com/flaidata/google-analytics-ads-ai/tree/3029cbd35126130a878c6d891570d07a5c68d792/plugins/flai-google",
    "verified": true,
    "installs": 0,
    "maker": "FlaiData",
    "about": [],
    "firstSeen": "2026-12-24",
-   "descriptionOriginal": "Free, open-source Google Analytics and Google Ads analysis."
+   "descriptionOriginal": "Read-only Google Ads and Google Analytics 4 (GA4) analysis with skills for Google Ads account audits, wasted spend, search terms, negative keywords, key event checks, landing pages and conversions."
   },
   {
    "id": "marketplace:flaim-fantasy",
@@ -14268,8 +14466,8 @@
    "installs": 0,
    "maker": "FreshBooks",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Ask Claude how your business is really doing — straight from your FreshBooks financials"
+   "descriptionOriginal": "Ask Claude how your business is really doing — straight from your FreshBooks financials",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:freshservice",
@@ -14730,13 +14928,28 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:game-menu-hud-design-for-godot",
+   "name": "Game Menu & HUD Design for Godot",
+   "origin": "marketplace",
+   "description": "Beschrijf de menu's van je spel en probeer ze: titel, pauze, instellingen, inventaris, gezondheidsbalken, voor je eigen Godot-project.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/game-menu-hud-design-for-godot",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-game-menu-hud-design-for-godot",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe the menus of your game and try them: title, pause, settings, inventory, health bars, for your own Godot project."
+  },
+  {
    "id": "marketplace:game-tester-for-godot",
    "name": "Game Tester for Godot",
    "origin": "marketplace",
    "description": "Plak je Godot-code en laat hem in de engine afspelen: je krijgt foto's, de fouten en de geteste oplossing.",
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/game-tester-for-godot",
-   "source": "https://github.com/pagespool-com/pagespool/tree/5900063b0f07ac8e23986e30146d49ed4526a3bc/plugins/pagespool-game-tester-for-godot",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-game-tester-for-godot",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
@@ -14775,6 +14988,21 @@
    "firstSeen": "2000-01-01"
   },
   {
+   "id": "marketplace:gear-mechanism-design",
+   "name": "Gear & Mechanism Design",
+   "origin": "marketplace",
+   "description": "Ontwerp tandwielen, scharnieren, cranks en andere bewegende onderdelen om in 3D te printen, getest op storingen, met een STL van elk onderdeel.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/gear-mechanism-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-gear-mechanism-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Design gears, hinges, cranks and other moving parts to 3D print, tested for jams, with an STL of every part."
+  },
+  {
    "id": "marketplace:geekbot",
    "name": "Geekbot",
    "origin": "marketplace",
@@ -14801,8 +15029,8 @@
    "installs": 0,
    "maker": "Gem",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Access, analyze, and manage your Gem data in Claude"
+   "descriptionOriginal": "Access, analyze, and manage your Gem data in Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:gemini-mcp",
@@ -14966,8 +15194,8 @@
    "installs": 0,
    "maker": "Supraise",
    "about": [],
-   "firstSeen": "2026-12-05",
-   "descriptionOriginal": "Find the right gift for anyone: describe the person and budget and get real products from major retailers, then send it once or set up a recurring surprise. You review and pay on Supraise."
+   "descriptionOriginal": "Find the right gift for anyone: describe the person and budget and get real products from major retailers, then send it once or set up a recurring surprise. You review and pay on Supraise.",
+   "firstSeen": "2026-12-05"
   },
   {
    "id": "marketplace:giscloud",
@@ -15000,7 +15228,7 @@
    "id": "marketplace:gitbook",
    "name": "GitBook",
    "origin": "marketplace",
-   "description": "Uitgebreide skills voor GitBook-documentatie: creëer, beheer en schrijf GitBook-sites end-to-end via de GitBook REST API en Git Sync.",
+   "description": "Uitgebreide skills voor GitBook-documentatie: creëer, beheer en schrijf GitBook-sites end-to-end via de GitBook MCP, REST API en Git Sync, plus OpenAPI-referentiedocumenten en -integraties.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/gitbook",
    "source": "https://github.com/gitbookio/gitbook-skills",
@@ -15009,7 +15237,7 @@
    "maker": "",
    "about": [],
    "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Comprehensive skill for GitBook documentation — create, manage, and author GitBook sites end-to-end via the GitBook REST API and Git Sync."
+   "descriptionOriginal": "Comprehensive skill for GitBook documentation — create, manage, and author GitBook sites end-to-end via the GitBook MCP, REST API and Git Sync, plus OpenAPI reference docs and integrations."
   },
   {
    "id": "marketplace:github",
@@ -15408,8 +15636,8 @@
    "installs": 0,
    "maker": "HYPD AI",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, negative keyword, budget, bid, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat."
+   "descriptionOriginal": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, negative keyword, budget, bid, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:google-ads-by-markifact",
@@ -15418,7 +15646,7 @@
    "description": "Creëer, beheer en rapporteer over Google Ads in Claude. Markifact's Google Ads MCP bouwt Search- en Performance Max-campagnes en responsieve zoekadvertenties, beheert budgetten, biedingen, zoekwoorden en negatieven, en voert rapporten en audits uit. Elke wijziging wacht op uw goedkeuring.",
    "category": "Marketing & business",
    "url": "https://claude.com/marketplace/plugins/google-ads-by-markifact",
-   "source": "https://github.com/markifact/markifact-mcp/tree/8a5efed88597dd3cb5ca78986de697a93bb5fa94/plugins/claude/google-ads",
+   "source": "https://github.com/markifact/markifact-mcp/tree/fd0c5741f5ccaf46c0bb0a3556a1dd91f8d41071/plugins/claude/google-ads",
    "verified": true,
    "installs": 0,
    "maker": "Markifact",
@@ -15783,8 +16011,8 @@
    "installs": 0,
    "maker": "PaidSync",
    "about": [],
-   "firstSeen": "2026-12-19",
-   "descriptionOriginal": "Google Tag Manager skills: container audit, conversion tags check, consent mode check, tag build, publish review with rollback, and cleanup of unused tags, triggers and variables. Work from your container export, or live through the bundled PaidSync connector and the skills ask for your approval before any change."
+   "descriptionOriginal": "Google Tag Manager skills: container audit, conversion tags check, consent mode check, tag build, publish review with rollback, and cleanup of unused tags, triggers and variables. Work from your container export, or live through the bundled PaidSync connector and the skills ask for your approval before any change.",
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "community:google-workspace-skills",
@@ -16292,8 +16520,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-23",
-   "descriptionOriginal": "Promotion disclosure: The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading. 12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when"
+   "descriptionOriginal": "Promotion disclosure: The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading. 12 technical Google Search Console optimizer skills for property mapping, authorized read queries, pagination, data freshness, filters, GA4 alignment, bulk export and report QA. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when",
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "marketplace:gtm-audits-by-hypd-for-google-tag-manager",
@@ -16307,8 +16535,8 @@
    "installs": 0,
    "maker": "HYPD AI",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Audit and change your Google Tag Manager containers in plain language: GTM container audits, tag troubleshooting, conversion tracking checks, release reviews, server-side container audits, and tag, trigger and variable changes you approve before they are written. HYPD never deletes anything, and only a version you publish reaches your site."
+   "descriptionOriginal": "Audit and change your Google Tag Manager containers in plain language: GTM container audits, tag troubleshooting, conversion tracking checks, release reviews, server-side container audits, and tag, trigger and variable changes you approve before they are written. HYPD never deletes anything, and only a version you publish reaches your site.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:guardz",
@@ -17016,6 +17244,21 @@
    "about": [],
    "firstSeen": "2026-12-25",
    "descriptionOriginal": "Tell Claude what you want to build in Minecraft, such as a cottage, a castle or a lighthouse, and get a plan to build it from: a picture, the list of blocks and every layer from the ground up, plus a schematic file for Litematica or WorldEdit. NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT."
+  },
+  {
+   "id": "marketplace:house-plan-elevation-design",
+   "name": "House Plan & Elevation Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een huis en krijg de plattegronden, aanzichten, doorsneden en 3D-afbeeldingen in één set, als PDF, DWG en DXF.",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/house-plan-elevation-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-house-plan-elevation-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a house and get its floor plans, elevations, sections and 3D pictures in one set, as PDF, DWG and DXF."
   },
   {
    "id": "marketplace:houtini-ai-detect",
@@ -17768,8 +18011,8 @@
    "installs": 0,
    "maker": "Informatica",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "The Catalog Discovery MCP server allows your AI agents to discover and explore enterprise data assets in Cloud Data Governance and Catalog"
+   "descriptionOriginal": "The Catalog Discovery MCP server allows your AI agents to discover and explore enterprise data assets in Cloud Data Governance and Catalog",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:informatica-data-exploration",
@@ -18010,6 +18253,21 @@
    "about": [],
    "descriptionOriginal": "Securely, compliantly access Intapp Celeste products",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:interactive-3d-website-design",
+   "name": "Interactive 3D Website Design",
+   "origin": "marketplace",
+   "description": "Een website met een 3D-scène die beweegt terwijl bezoekers scrollen, bekeken op een computer en een telefoonscherm voordat je hem krijgt.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/interactive-3d-website-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-interactive-3d-website-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "A website with a 3D scene that moves while visitors scroll, looked at on a computer and a phone screen before you get it."
   },
   {
    "id": "marketplace:interactive-brokers",
@@ -18855,8 +19113,8 @@
    "installs": 0,
    "maker": "Jotform",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Create, share, and edit e-signature documents right inside Claude"
+   "descriptionOriginal": "Create, share, and edit e-signature documents right inside Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:juicebox",
@@ -19224,8 +19482,8 @@
    "installs": 0,
    "maker": "HYPD AI",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Keyword research for paid search and SEO: keyword ideas, search volumes, CPCs, competition and ad traffic forecasts by country and language, with Google Keyword Planner data when Google Ads is connected. Read-only: HYPD never creates or changes campaigns."
+   "descriptionOriginal": "Keyword research for paid search and SEO: keyword ideas, search volumes, CPCs, competition and ad traffic forecasts by country and language, with Google Keyword Planner data when Google Ads is connected. Read-only: HYPD never creates or changes campaigns.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:keyword-research-by-markifact",
@@ -19331,6 +19589,21 @@
    "about": [],
    "firstSeen": "2026-12-30",
    "descriptionOriginal": "Skills para advogados brasileiros: verificação de citações em fonte oficial, limpeza de rastros de IA, perfil de voz do advogado, cronologia probatória, mapa de provas, petição em Word e auditoria antes do protocolo."
+  },
+  {
+   "id": "marketplace:kitchen-design",
+   "name": "Kitchen Design",
+   "origin": "marketplace",
+   "description": "Beschrijf uw keuken en ontvang deze in 3D met elke kast op maat, tekeningen van elke muur en een lijst met de kasten.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/kitchen-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-kitchen-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe your kitchen and get it in 3D with every cabinet to size, drawings of each wall and a list of the cabinets."
   },
   {
    "id": "marketplace:kiteworks-mcp-server",
@@ -19838,7 +20111,7 @@
    "description": "Ontvang een CV, CV, sollicitatiebrief, paper of reeks dia's als PDF. Claude schrijft de LaTeX, of haalt uw .tex-bestand of gecomprimeerde project uit een link, compileert het, controleert de eerste pagina en de waarschuwingen en geeft u de PDF.",
    "category": "Documenten",
    "url": "https://claude.com/marketplace/plugins/latex-to-pdf",
-   "source": "https://github.com/pagespool-com/pagespool/tree/25fa6f0e1c12f26c914dc591d67f5fb46f04abce/plugins/pagespool-for-latex",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-for-latex",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
@@ -19858,8 +20131,8 @@
    "installs": 0,
    "maker": "Lattice",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Lattice, wherever you work."
+   "descriptionOriginal": "Lattice, wherever you work.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:launchdarkly",
@@ -19948,8 +20221,8 @@
    "installs": 0,
    "maker": "Lawve AI",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Discover expert-written skills for legal work"
+   "descriptionOriginal": "Discover expert-written skills for legal work",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:lawvu",
@@ -20182,8 +20455,8 @@
    "installs": 0,
    "maker": "Bengo4.com, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "日本最大級の法律データベースを基盤にした、法務特化AIエージェント"
+   "descriptionOriginal": "日本最大級の法律データベースを基盤にした、法務特化AIエージェント",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:legal-builder-hub",
@@ -20457,8 +20730,8 @@
    "installs": 0,
    "maker": "Light",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Work with your Light finance data in Claude"
+   "descriptionOriginal": "Work with your Light finance data in Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:lightbringer",
@@ -20702,8 +20975,8 @@
    "installs": 0,
    "maker": "LinkTwin",
    "about": [],
-   "firstSeen": "2026-12-30",
-   "descriptionOriginal": "Create short links and deep links that open YouTube, Amazon, Spotify and 100+ apps, QR codes, UTM links and click analytics in your LinkTwin account. Sign in with LinkTwin, no API key needed."
+   "descriptionOriginal": "Create short links and deep links that open YouTube, Amazon, Spotify and 100+ apps, QR codes, UTM links and click analytics in your LinkTwin account. Sign in with LinkTwin, no API key needed.",
+   "firstSeen": "2026-12-30"
   },
   {
    "id": "marketplace:liquid-lsp",
@@ -20741,6 +21014,21 @@
    ],
    "descriptionOriginal": "Liquid language fundamentals, CSS/JS/HTML coding standards, and WCAG accessibility patterns for Shopify themes",
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "marketplace:lisp-routines-for-cad",
+   "name": "LISP Routines for CAD",
+   "origin": "marketplace",
+   "description": "Zeg wat uw CAD-programma voor u moet doen en ontvang een AutoLISP-routine die op een proeftekening is uitgevoerd.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/lisp-routines-for-cad",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-lisp-routines-for-cad",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Say what your CAD program should do for you and get an AutoLISP routine that has run on a test drawing."
   },
   {
    "id": "marketplace:listen-labs",
@@ -21996,8 +22284,8 @@
    "installs": 0,
    "maker": "Maryland State Innovation Team, Office of Governor Wes Moore",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Maryland's neighborhood development data platform."
+   "descriptionOriginal": "Maryland's neighborhood development data platform.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:masjidbox",
@@ -22869,8 +23157,8 @@
    "installs": 0,
    "maker": "Automations.app",
    "about": [],
-   "firstSeen": "2026-12-21",
-   "descriptionOriginal": "Twelve AI agent skills for cross-platform Meta advertising: Business Portfolio, Facebook and Instagram placements, creative QA, Meta Pixel and Conversions API, catalog ads, lead quality, attribution, and experiments."
+   "descriptionOriginal": "Twelve AI agent skills for cross-platform Meta advertising: Business Portfolio, Facebook and Instagram placements, creative QA, Meta Pixel and Conversions API, catalog ads, lead quality, attribution, and experiments.",
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "marketplace:meta-ads-skills-by-paidsync-ai",
@@ -27972,8 +28260,8 @@
    "installs": 0,
    "maker": "Model Context Protocol Community",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Ask Claude to generate and play some sheet music for you with a visual component"
+   "descriptionOriginal": "Ask Claude to generate and play some sheet music for you with a visual component",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:playground",
@@ -28040,6 +28328,21 @@
    "raw": null,
    "firstSeen": "2000-01-01",
    "descriptionOriginal": "Model-invoked Playwright automation for testing and validating web applications."
+  },
+  {
+   "id": "marketplace:plc-ladder-logic-design",
+   "name": "PLC & Ladder Logic Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een machine en zorg dat het PLC-programma ervan wordt uitgeprobeerd op een gesimuleerde machine, met ladderdiagram en timing.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/plc-ladder-logic-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-plc-ladder-logic-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a machine and get its PLC program, tried on a simulated machine, with ladder diagram and timing."
   },
   {
    "id": "marketplace:pliant",
@@ -29270,6 +29573,21 @@
    "descriptionOriginal": "Drive your Pushwoosh project in natural language — build segments, presets, and customer journeys, diagnose delivery, and analyze campaign performance, right from your AI client."
   },
   {
+   "id": "marketplace:puzzle-game-design",
+   "name": "Puzzle Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een puzzelspel en speel het: je eigen regels en een oplosser die de niveaus controleert.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/puzzle-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-puzzle-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a puzzle game and play it: your own rules, and a solver that checks the levels."
+  },
+  {
    "id": "marketplace:pydantic-ai",
    "name": "Pydantic AI",
    "origin": "marketplace",
@@ -29505,7 +29823,7 @@
    "description": "50 functies: Markowitz/BL/risicopariteit, Sharpe/Sortino, Brinson, FF5, PCA, HMM, ESG",
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/pyvar-portfolio-analytics",
-   "source": "https://github.com/fibtecltd/pyvar/tree/fd74de5fc180378b80477b5da380a55a0e21e3a4/plugins/portfolio-analytics",
+   "source": "https://github.com/fibtecltd/pyvar/tree/5746b8dd1bce457638d88c5a34bf2e6d8c26de91/plugins/portfolio-analytics",
    "verified": true,
    "installs": 0,
    "maker": "",
@@ -29551,11 +29869,14 @@
    "category": "Code review & testen",
    "url": "https://claude.com/marketplace/plugins/qdrant-skills",
    "source": "https://github.com/qdrant/skills",
-   "verified": false,
+   "verified": true,
    "installs": 1542,
    "maker": "Qdrant",
    "about": [
-    "Agent skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java."
+    "Agent skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring, deployment, model migration, version upgrades, and SDK usage across Python, TypeScript, Rust, Go, .NET, and Java.",
+    "Search, read, and upload files instantly",
+    "Add Google Drive in Claude (opens in new tab)",
+    "Draft replies, summarize threads, & search your inbox"
    ],
    "descriptionOriginal": "Agent skills for Qdrant vector search covering scaling, performance optimization, search quality, monitoring, deploym...",
    "firstSeen": "2000-01-01"
@@ -29587,8 +29908,8 @@
    "installs": 0,
    "maker": "Qlane",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "AI writes your code. Qlane runs the app and tests it."
+   "descriptionOriginal": "AI writes your code. Qlane runs the app and tests it.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:qlik",
@@ -29633,7 +29954,7 @@
    "category": "Security",
    "url": "https://claude.com/marketplace/plugins/qodo-skills",
    "source": "https://github.com/qodo-ai/qodo-skills",
-   "verified": false,
+   "verified": true,
    "installs": 1160,
    "maker": "",
    "about": [
@@ -29847,8 +30168,8 @@
    "installs": 0,
    "maker": "Oracle NetSuite",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "AI-powered accounting"
+   "descriptionOriginal": "AI-powered accounting",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:quinbook",
@@ -30174,8 +30495,8 @@
    "installs": 0,
    "maker": "Rapid7",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Export and analyze Rapid7 InsightVM vulnerability data via SQL queries"
+   "descriptionOriginal": "Export and analyze Rapid7 InsightVM vulnerability data via SQL queries",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:rapid7-platform-mcp",
@@ -30358,6 +30679,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:real-city-game-design",
+   "name": "Real City Game Design",
+   "origin": "marketplace",
+   "description": "Noem een echte stad en krijg er een 3D-spel in: rijd, loop of race door de straten op een echte kaart.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/real-city-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-real-city-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Name a real town and get a 3D game in it: drive, walk or race through its streets on a real map."
+  },
+  {
    "id": "marketplace:real-city-map-design-for-minecraft",
    "name": "Real City Map Design for Minecraft",
    "origin": "marketplace",
@@ -30386,6 +30722,21 @@
    "about": [],
    "firstSeen": "2026-12-30",
    "descriptionOriginal": "Make a 3D game look real: light, shadows, materials, weather and film colors, for your own idea or a game you made here."
+  },
+  {
+   "id": "marketplace:realistic-3d-graphics-design-for-browser-games",
+   "name": "Realistic 3D Graphics Design for Browser Games",
+   "origin": "marketplace",
+   "description": "Laat een three.js-game er stap voor stap echt uitzien: sneeuw, natte wegen, water, avondlicht. Je ziet voor en na elke stap.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/realistic-3d-graphics-design-for-browser-games",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-realistic-3d-graphics-design-for-browser-games",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Make a three.js game look real, one step at a time: snow, wet roads, water, evening light. You see before and after for each step."
   },
   {
    "id": "marketplace:realize-plugin",
@@ -30971,6 +31322,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:restaurant-layout-design",
+   "name": "Restaurant Layout Design",
+   "origin": "marketplace",
+   "description": "Leg een restaurant of café op schaal neer, met geteld zitplaatsen en gemeten looppaden, als plattegrond en in 3D.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/restaurant-layout-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-restaurant-layout-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Lay out a restaurant or café to scale, with seats counted and walkways measured, as a floor plan and in 3D."
+  },
+  {
    "id": "marketplace:restream",
    "name": "Restream",
    "origin": "marketplace",
@@ -31443,6 +31809,21 @@
    "descriptionOriginal": "Build, search, and run computer vision with Roboflow"
   },
   {
+   "id": "marketplace:robot-rc-car-design-for-3d-printing",
+   "name": "Robot & RC Car Design for 3D Printing",
+   "origin": "marketplace",
+   "description": "Ontwerp robotarmen, grijpers, looprobots en RC-auto's om in 3D te printen, waarbij elk gewricht wordt verplaatst om te vinden waar de onderdelen elkaar raken.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/robot-rc-car-design-for-3d-printing",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-robot-rc-car-design-for-3d-printing",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Design robot arms, grippers, walking robots and RC cars to 3D print, with every joint moved to find where parts hit."
+  },
+  {
    "id": "marketplace:robutler",
    "name": "Robutler",
    "origin": "marketplace",
@@ -31531,6 +31912,21 @@
    "about": [],
    "firstSeen": "2026-12-30",
    "descriptionOriginal": "Informational Romanian 2026 PFA/SRL/Art. 312 tax calculators (not professional tax advice) + RO e-Factura ANAF SPV & invoicing MCP."
+  },
+  {
+   "id": "marketplace:roguelike-dungeon-game-design",
+   "name": "Roguelike & Dungeon Game Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een kerkerspel en speel het, met nieuwe kamers bij elke run, buit, upgrades en bazen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/roguelike-dungeon-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-roguelike-dungeon-game-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a dungeon game and play it, with new rooms on every run, loot, upgrades and bosses."
   },
   {
    "id": "marketplace:rollie-ai-trading-portfolio",
@@ -32046,8 +32442,8 @@
    "installs": 0,
    "maker": "Salesflare",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Manage and explore your CRM in Claude"
+   "descriptionOriginal": "Manage and explore your CRM in Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:salesforce",
@@ -32433,8 +32829,8 @@
    "installs": 0,
    "maker": "Sazabi",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "AI-native observability and security: search production logs, investigate reliability and security issues, and get root causes without leaving Claude."
+   "descriptionOriginal": "AI-native observability and security: search production logs, investigate reliability and security issues, and get root causes without leaving Claude.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:scalable-capital",
@@ -32553,8 +32949,8 @@
    "installs": 0,
    "maker": "Screen Browser",
    "about": [],
-   "firstSeen": "2026-12-24",
-   "descriptionOriginal": "Record demo, tutorial and promo videos of your web app, with AI voiceover. Give your AI the app's address, or let it read your code: it writes the script, Screen Browser records the video and hands it back."
+   "descriptionOriginal": "Record demo, tutorial and promo videos of your web app, with AI voiceover. Give your AI the app's address, or let it read your code: it writes the script, Screen Browser records the video and hands it back.",
+   "firstSeen": "2026-12-24"
   },
   {
    "id": "marketplace:scribemcp",
@@ -32933,8 +33329,8 @@
    "installs": 0,
    "maker": "Sentry.io",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Search, query, and debug errors intelligently"
+   "descriptionOriginal": "Search, query, and debug errors intelligently",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:sentry-cli",
@@ -33254,6 +33650,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:shader-visual-effects-design-for-godot",
+   "name": "Shader & Visual Effects Design for Godot",
+   "origin": "marketplace",
+   "description": "Beschrijf water, vuur, glas of magie voor je Godot-spel en zie de shader draaien voordat je hem kopieert.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/shader-visual-effects-design-for-godot",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-shader-visual-effects-design-for-godot",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe water, fire, glass or magic for your Godot game and see the shader running before you copy it."
+  },
+  {
    "id": "marketplace:shapes",
    "name": "Shapes",
    "origin": "marketplace",
@@ -33282,6 +33693,36 @@
    "about": [],
    "firstSeen": "2026-12-30",
    "descriptionOriginal": "Manage shared email inboxes such as support@ and billing@ with your team and AI. See which emails wait for a reply, find open questions and promises in long threads, avoid double replies and wrong recipients, and hand emails to the right teammate. Learn more at https://chatway.app"
+  },
+  {
+   "id": "marketplace:shed-deck-design",
+   "name": "Shed & Deck Design",
+   "origin": "marketplace",
+   "description": "Ontwerp een schuur, terras of pergola in 3D met elke paal en plank, een lijst met het te kopen hout en tekeningen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/shed-deck-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-shed-deck-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Design a shed, deck or pergola in 3D with every post and board, a list of the lumber to buy, and drawings."
+  },
+  {
+   "id": "marketplace:sheet-metal-design",
+   "name": "Sheet Metal Design",
+   "origin": "marketplace",
+   "description": "Beschrijf een beugel, behuizing of lade en krijg het platte patroon ervan als DXF voor het snijden, met een buigtafel en het gevouwen deel.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/sheet-metal-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-sheet-metal-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a bracket, enclosure or tray and get its flat pattern as a DXF for cutting, with a bend table and the folded part."
   },
   {
    "id": "community:ship-learn-next",
@@ -33866,7 +34307,8 @@
    "about": [
     "The Slack plugin connects Claude Cowork directly to your Slack workspace through the official Slack MCP server. Surface insights from live conversations, synthesize channel activity, and draft structured updates directly within your team's collaboration environment. Analyze discussions, identify key themes, and turn Slack context into shared, actionable communication without leaving your workflow.",
     "Key capabilities include generating channel summaries and digests, surfacing discussions, drafting announcements and standups, and composing and editing messages to be sent to Slack. By embedding Slack-native search and messaging intelligence, the plugin transforms Slack into the interactive layer where agent insights become team-visible work.",
-    "After connecting your Slack workspace, interact naturally with your channels and conversations. Try prompts like \"Summarize the latest activity in #product\", \"Find discussions about Q3 planning\", \"Draft an announcement about the new release\", \"Generate my standup update from yesterday's activity\", or \"Create a digest of #eng and #sales this week\". The plugin handles authentication, permissions, and Slack formatting automatically."
+    "After connecting your Slack workspace, interact naturally with your channels and conversations. Try prompts like \"Summarize the latest activity in #product\", \"Find discussions about Q3 planning\", \"Draft an announcement about the new release\", \"Generate my standup update from yesterday's activity\", or \"Create a digest of #eng and #sales this week\". The plugin handles authentication, permissions, and Slack formatting automatically.",
+    "Use when a developer wants to build or validate Block Kit layouts for Slack messages, modals, or Home tabs: message layouts, modals/forms/dialogs, Home tab interfaces, interactive buttons or menus, or…"
    ],
    "descriptionOriginal": "Slack AI tools for users and developers: interact with your workspace via the Slack MCP server and use skills to develop Slack apps.",
    "firstSeen": "2000-01-01"
@@ -34255,6 +34697,21 @@
    "descriptionOriginal": "15 platform-neutral Agent Skills for organic social post briefs, hooks, copy variants, carousel storyboards, short-video captions, threads, repurposing, calendars, accessibility, community drafts, UGC rights, analytics, experiments, link and CTA review, and editorial approval. Instruction-only; no built-in network client or telemetry."
   },
   {
+   "id": "marketplace:socialapi",
+   "name": "SocialAPI",
+   "origin": "marketplace",
+   "description": "Plan en publiceer posts op sociale media, beantwoord reacties, DM's en recensies en rapporteer over resultaten op Instagram, TikTok, LinkedIn, X en meer.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/socialapi",
+   "source": "https://github.com/socialapi-ai/socialapi-agent/tree/2f26b5040ce405f6e22df5ace6c92cc3372f4f24/plugins/socialapi",
+   "verified": true,
+   "installs": 0,
+   "maker": "SocialAPI",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Schedule and publish social media posts, answer comments, DMs and reviews, and report on results across Instagram, TikTok, LinkedIn, X and more."
+  },
+  {
    "id": "marketplace:socialinsider",
    "name": "Socialinsider",
    "origin": "marketplace",
@@ -34554,8 +35011,8 @@
    "installs": 0,
    "maker": "Spara, Inc.",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Build the agents that run your GTM."
+   "descriptionOriginal": "Build the agents that run your GTM.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:spark",
@@ -34709,8 +35166,8 @@
    "installs": 0,
    "maker": "Spotify",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Music and podcast recommendations, just for you."
+   "descriptionOriginal": "Music and podcast recommendations, just for you.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:spotify-ads-api",
@@ -34756,8 +35213,23 @@
    "installs": 0,
    "maker": "Sprinto",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Manage trust workflows"
+   "descriptionOriginal": "Manage trust workflows",
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:sprite-sheet-design-for-2d-games",
+   "name": "Sprite Sheet Design for 2D Games",
+   "origin": "marketplace",
+   "description": "Beschrijf een personage of dier en verkrijg het bijbehorende spriteblad: inactief, lopen, rennen, springen en aanvallen, vanaf de zijkant of in 4 of 8 richtingen.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/sprite-sheet-design-for-2d-games",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-sprite-sheet-design-for-2d-games",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe a character or animal and get its sprite sheet: idle, walk, run, jump and attack, from the side or in 4 or 8 directions."
   },
   {
    "id": "marketplace:sprites",
@@ -35153,13 +35625,13 @@
    "description": "Beschrijf een strategiespel en speel het: torenverdediging, turn-based tactieken en stadsbouw.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/strategy-game-design",
-   "source": "https://github.com/pagespool-com/pagespool/tree/60c0d2f6d25e1c60717b721038a27e414067703f/plugins/pagespool-strategy-game-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-strategy-game-design",
    "verified": true,
    "installs": 0,
    "maker": "Pagespool",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Describe a strategy game and play it: tower defense, turn-based tactics and city building."
+   "descriptionOriginal": "Describe a strategy game and play it: tower defense, turn-based tactics and city building.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:strava",
@@ -35223,8 +35695,8 @@
     "followed by a Stripe error code or message to get plain English explanations, common causes, and remediation code. Use",
     "to quickly access test card numbers for different scenarios like declined payments, 3D Secure, or fraud testing. Ask Claude about Stripe best practices when implementing payment flows, and it will guide you using Stripe's recommended CheckoutSessions API and modern payment methods."
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Accept payments and manage your business with Stripe. Build and debug integrations with help from the Docs. Set up hosting, domains, and databases. Incorporate your company with Stripe Atlas."
+   "descriptionOriginal": "Accept payments and manage your business with Stripe. Build and debug integrations with help from the Docs. Set up hosting, domains, and databases. Incorporate your company with Stripe Atlas.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:stripe-connector",
@@ -35542,7 +36014,8 @@
    "about": [
     "Connect Claude directly to your Supabase backend for seamless database management, project operations, and development workflows. This plugin provides over 20 tools for managing your Supabase infrastructure through natural conversation.",
     "Key features include SQL query execution, table design with migration tracking, project creation and management, log retrieval for debugging, TypeScript type generation from your schema, Edge Function deployment, and experimental database branching for development workflows.",
-    "After connecting your Supabase account, you can interact with your projects naturally. Try prompts like \"List all my Supabase projects\", \"Run a SQL query to get all users created this month\", \"Generate TypeScript types for my database schema\", \"Show me the logs for my Edge Functions\", or \"Create a new migration to add an email column to the users table\"."
+    "After connecting your Supabase account, you can interact with your projects naturally. Try prompts like \"List all my Supabase projects\", \"Run a SQL query to get all users created this month\", \"Generate TypeScript types for my database schema\", \"Show me the logs for my Edge Functions\", or \"Create a new migration to add an email column to the users table\".",
+    "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js,…"
    ],
    "descriptionOriginal": "Official Supabase plugin for Claude Code with bundled Supabase skills and MCP access for project management, database work, auth, storage, and Postgres best practices.",
    "firstSeen": "2000-01-01"
@@ -35811,16 +36284,16 @@
    "id": "marketplace:supersurf",
    "name": "Supersurf",
    "origin": "marketplace",
-   "description": "Waar en wanneer te surfen: voorspellingen, getijden, spots en surfscholen.",
-   "category": "Overig",
+   "description": "Vraag Claude waar en wanneer hij moet surfen, hoe de golven, de wind en het getij op een plek kijken, en waar hij les kan nemen of een board kan huren. Het bestrijkt meer dan 2.000 surfplekken in 46 landen. Bij elk antwoord staat uit welk voorspellingsmodel het komt en wanneer het is gemaakt. Het enige dat Claude stuurt, is een briefje dat je schrijft aan de mensen die Supersurf maken. Gratis, zonder account. De Supersurf-app voor iPhone houdt je plekken bij en Pro belt bij zonsopgang als de branding goed is.",
+   "category": "Schrijven & communicatie",
    "url": "https://claude.com/marketplace/plugins/supersurf",
-   "source": "https://github.com/systemoperators/claude-plugins/tree/8cffa35736f250cd07a2a869db12bff14af1c95f/supersurf",
+   "source": "https://github.com/systemoperators/claude-plugins/tree/227184ae1de86e40ad5ec287bc627815dc0b5728/supersurf",
    "verified": true,
    "installs": 0,
    "maker": "system operator",
    "about": [],
-   "descriptionOriginal": "Where and when to surf: forecasts, tides, spots and surf schools.",
-   "firstSeen": "2026-12-16"
+   "firstSeen": "2026-12-16",
+   "descriptionOriginal": "Ask Claude where and when to surf, how the waves, wind and tide look at a spot, and where to take a lesson or rent a board. It covers more than 2,000 surf spots in 46 countries. Each answer says which forecast model it comes from and when it was made. The one thing Claude sends is a note you write to the people who make Supersurf. Free, with no account. The Supersurf app for iPhone keeps your spots, and Pro rings at dawn when the surf will be good."
   },
   {
    "id": "marketplace:suprsend",
@@ -36046,8 +36519,8 @@
    "installs": 0,
    "maker": "Synthesize Bio",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Generate gene expression from a virtual human"
+   "descriptionOriginal": "Generate gene expression from a virtual human",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:synthflow",
@@ -36108,6 +36581,21 @@
    "about": [],
    "descriptionOriginal": "Helping agents see and understand data.",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "marketplace:tabletop-terrain-design-for-3d-printing",
+   "name": "Tabletop Terrain Design for 3D Printing",
+   "origin": "marketplace",
+   "description": "Beschrijf kerkertegels, ruïnes of een toren en verkrijg stukken voor je 3D-printer die in elkaar passen, met steen, baksteen en hout erop.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/tabletop-terrain-design-for-3d-printing",
+   "source": "https://github.com/pagespool-com/pagespool/tree/d69f2498d4e7174a4187482d484f46e7c0417c6f/plugins/pagespool-tabletop-terrain-design-for-3d-printing",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe dungeon tiles, ruins or a tower and get pieces for your 3D printer that fit each other, with stone, brick and wood on them."
   },
   {
    "id": "marketplace:tabs",
@@ -37495,6 +37983,21 @@
    "firstSeen": "2026-12-18"
   },
   {
+   "id": "marketplace:trade-show-booth-design",
+   "name": "Trade Show Booth Design",
+   "origin": "marketplace",
+   "description": "Ontwerp een beursstand in 3D vanaf het formaat, met uw naam erop, tekeningen voor de bouwer en een onderdelenlijst.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/trade-show-booth-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-trade-show-booth-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Design a trade show booth in 3D from its size, with your name on it, drawings for the builder and a parts list."
+  },
+  {
    "id": "marketplace:traderwai-charts",
    "name": "TraderWAI Charts",
    "origin": "marketplace",
@@ -37896,8 +38399,8 @@
    "installs": 0,
    "maker": "Turf LLC",
    "about": [],
-   "firstSeen": "2026-12-29",
-   "descriptionOriginal": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code. By default Claude applies a low-risk plan itself and asks you before any other plan or a destroy; your AGENTS.md or CLAUDE.md can change that. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand. Turf is proprietary, with a free Community Edition; terms apply."
+   "descriptionOriginal": "Self-hosted, autonomous infrastructure-as-code tool, built on OpenTofu. Plan, apply and destroy your Terraform-compatible configurations from Claude Code. By default Claude applies a low-risk plan itself and asks you before any other plan or a destroy; your AGENTS.md or CLAUDE.md can change that. Needs Node 18+ on macOS or Linux, and nothing else: the first start downloads Turf, and the engine starts on demand. Turf is proprietary, with a free Community Edition; terms apply.",
+   "firstSeen": "2026-12-29"
   },
   {
    "id": "marketplace:turkish-airlines",
@@ -38075,8 +38578,8 @@
    "installs": 0,
    "maker": "Type",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Bring your team's context, tools, and work to Claude"
+   "descriptionOriginal": "Bring your team's context, tools, and work to Claude",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:typefully",
@@ -38209,7 +38712,7 @@
    "description": "Plug-in voor codeeragenten die werken met UI-themaontwerper. Bundelt twee skills: how-to en conceptuele antwoorden over UI-themaontwerper op BTP, en vragen over het SAP Design System en SAP Fiori-ontwerptokens - themaparameters en parametergebruik op componentniveau in UI5, UI5-webcomponenten en fundamentele stijlen.",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/ui-theme-designer",
-   "source": "https://github.com/sap/ui-theme-designer-plugins-for-coding-agents/tree/4c9e909affb3fade6e433904acab997cbbef7685/plugins/ui-theme-designer",
+   "source": "https://github.com/sap/ui-theme-designer-plugins-for-coding-agents/tree/d90ff0d2d82a88142dc8782784f1c9769e96c157/plugins/ui-theme-designer",
    "verified": true,
    "installs": 614,
    "maker": "",
@@ -38219,8 +38722,8 @@
     "TRIGGER: questions about the SAP Design System and SAP Fiori design tokens — which themes exist, what value a theme parameter (e.g. sapButton_Background, sapHighlightColor) has in a given theme, how p…",
     "Provides customer-facing UI theme designer help from help.sap.com (BTP / Cloud Foundry edition). Use whenever you need to check what is — or is not — documented for customers about UI theme designer:…"
    ],
-   "firstSeen": "2000-01-01",
-   "descriptionOriginal": "Plugin for coding agents working with UI theme designer. Bundles two skills: how-to and conceptual answers about UI theme designer on BTP, and questions about the SAP Design System and SAP Fiori design tokens — theme parameters and component-level parameter usage in UI5, UI5 Web Components, and Fundamental Styles."
+   "descriptionOriginal": "Plugin for coding agents working with UI theme designer. Bundles two skills: how-to and conceptual answers about UI theme designer on BTP, and questions about the SAP Design System and SAP Fiori design tokens — theme parameters and component-level parameter usage in UI5, UI5 Web Components, and Fundamental Styles.",
+   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:ui5",
@@ -38292,6 +38795,21 @@
    "descriptionOriginal": "Claude studies your product first, then designs it as boards that live in your repository as code: brand, design system, menus, pages, texts and flows. Every board is one HTML file that opens without a network, in every language, theme, size and state you chose."
   },
   {
+   "id": "marketplace:ukg-bryte",
+   "name": "UKG Anywhere",
+   "origin": "marketplace",
+   "description": "UKG Anywhere voor Claude — Breng uw HR- en personeelsgegevens naar Claude via de UKG MCP-server. Skills: UKG Directory (werknemerslijst, arbeidsgegevens, werklocatie en organigrammen), verlof en opbouw (saldi, verlofaanvragen en opbouwgeschiedenis), loonoverzicht van werknemers (loonoverzichten, inkomsten, inhoudingen en belastingen) en zoekdocumenten (antwoorden uit het beleid van uw bedrijf en gepubliceerde documenten). Om UKG Anywhere aan te schaffen, kunnen UKG-klantbeheerders een aankoopverzoek indienen",
+   "category": "Documenten",
+   "url": "https://claude.com/marketplace/plugins/ukg-bryte",
+   "source": "https://github.com/ukg/ukg-ai-marketplace",
+   "verified": true,
+   "installs": 0,
+   "maker": "UKG",
+   "about": [],
+   "firstSeen": "2000-01-01",
+   "descriptionOriginal": "UKG Anywhere for Claude — Bring your HR and workforce data into Claude via the UKG MCP server. Skills: UKG Directory (employee directory, employment details, work location, and org charts), Time Off & Accruals (balances, time-off requests, and accrual history), Employee Pay Statement (pay statements, earnings, deductions, and taxes), and Search Documents (answers from your company's policies and published documents). To purchase UKG Anywhere, UKG customer administrators can request purchase"
+  },
+  {
    "id": "marketplace:ukg-bryte-connector",
    "name": "UKG Anywhere",
    "origin": "marketplace",
@@ -38305,21 +38823,6 @@
    "about": [],
    "descriptionOriginal": "UKG Anywhere for Claude connects Claude to employee details, time off, pay statements, and company documents. Visit ukg.com/claude or contact your UKG Account Manager.",
    "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "marketplace:ukg-bryte",
-   "name": "UKG Bryte",
-   "origin": "marketplace",
-   "description": "UKG Bryte voor Claude — Breng uw HR- en personeelsgegevens naar Claude via de openbare UKG MCP-server. Skills: UKG Directory (alleen-lezen werknemerslijst, arbeidsgegevens, werklocatie, e-mail en organigram-/rapportageweergaven) en verlof en toerekeningen (controle van saldi, indienen en volgen van verlofaanvragen, bekijken van de toerekeningsgeschiedenis en weergaven van verlof/planning van managers). Beta Early Access: UKG-klantbeheerders kunnen hier toegang aanvragen: https://forms.cloud.microsoft/r/YW9VYAREkN",
-   "category": "Code review & testen",
-   "url": "https://claude.com/marketplace/plugins/ukg-bryte",
-   "source": "https://github.com/ukg/ukg-ai-marketplace",
-   "verified": true,
-   "installs": 0,
-   "maker": "UKG",
-   "about": [],
-   "descriptionOriginal": "UKG Bryte for Claude — Bring your HR and workforce data into Claude via the public UKG MCP server. Skills: UKG Directory (read-only employee directory, employment details, work location, email, and org-chart/reporting views), and Time Off & Accruals (check balances, submit and track time-off requests, review accrual history, and manager time-off/schedule views). Beta Early Access: UKG customer administrators can apply for access here: https://forms.cloud.microsoft/r/YW9VYAREkN",
-   "firstSeen": "2000-01-01"
   },
   {
    "id": "marketplace:ultipa",
@@ -38738,7 +39241,7 @@
    "category": "Data & analyse",
    "url": "https://claude.com/marketplace/plugins/vals",
    "source": "https://github.com/val-town/plugins",
-   "verified": false,
+   "verified": true,
    "installs": 0,
    "maker": "Val Town",
    "about": [],
@@ -39634,8 +40137,8 @@
    "installs": 0,
    "maker": "Flatirontek LLC",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Send push notifications with personalized sounds via the Vybit platform"
+   "descriptionOriginal": "Send push notifications with personalized sounds via the Vybit platform",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:vylo",
@@ -39862,6 +40365,21 @@
    "descriptionOriginal": "AI visibility + site audits: see if ChatGPT, Perplexity, Claude & Gemini recommend a website."
   },
   {
+   "id": "marketplace:website-customization-css-design",
+   "name": "Website Customization & CSS Design",
+   "origin": "marketplace",
+   "description": "Verander het uiterlijk van de website die u heeft. Claude probeert de CSS op je livepagina en laat de voor- en nabeelden zien, op een computer en een telefoon, zodat je deze kunt plakken.",
+   "category": "Design & media",
+   "url": "https://claude.com/marketplace/plugins/website-customization-css-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-website-customization-css-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Change the look of the website you have. Claude tries the CSS on your live page and shows before and after, on a computer and a phone, for you to paste."
+  },
+  {
    "id": "marketplace:website-generator-by-b12",
    "name": "Website Generator by B12",
    "origin": "marketplace",
@@ -39948,8 +40466,8 @@
    "installs": 0,
    "maker": "WeInc",
    "about": [],
-   "firstSeen": "2026-12-18",
-   "descriptionOriginal": "Make and publish a real website from your Claude chat, with your own domain, a contact form, online booking and changes by chat."
+   "descriptionOriginal": "Make and publish a real website from your Claude chat, with your own domain, a contact form, online booking and changes by chat.",
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "marketplace:wetransfer",
@@ -40203,8 +40721,8 @@
    "installs": 0,
    "maker": "IniTech Software (TimelinesAI)",
    "about": [],
-   "firstSeen": "2026-12-12",
-   "descriptionOriginal": "Manage your WhatsApp API inbox from Claude: find the chats that need a reply, then reply, send approved templates, label, assign and close chats. It can also delete internal comments and saved quick replies. You need a WhatsApp Business API number connected to TimelinesAI. No number yet? You can set one up in TimelinesAI. For sales and support teams. Every action runs under your TimelinesAI permissions. Messages are real, so check them before sending."
+   "descriptionOriginal": "Manage your WhatsApp API inbox from Claude: find the chats that need a reply, then reply, send approved templates, label, assign and close chats. It can also delete internal comments and saved quick replies. You need a WhatsApp Business API number connected to TimelinesAI. No number yet? You can set one up in TimelinesAI. For sales and support teams. Every action runs under your TimelinesAI permissions. Messages are real, so check them before sending.",
+   "firstSeen": "2026-12-12"
   },
   {
    "id": "marketplace:whatsapp-business-customer-support-by-chatway",
@@ -40418,8 +40936,8 @@
    "installs": 0,
    "maker": "Windsor.ai",
    "about": [],
-   "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Report on payments, subscriptions and accounting from Claude through Windsor.ai: QuickBooks, Xero, Stripe, PayPal, Chargebee and Braintree. Ask about revenue, refunds, fees, payouts, MRR and churn, unpaid and overdue invoices, and expenses by category. Create, import, update, recategorize, void and delete QuickBooks transactions, and create Stripe customers and subscriptions."
+   "descriptionOriginal": "Report on payments, subscriptions and accounting from Claude through Windsor.ai: QuickBooks, Xero, Stripe, PayPal, Chargebee and Braintree. Ask about revenue, refunds, fees, payouts, MRR and churn, unpaid and overdue invoices, and expenses by category. Create, import, update, recategorize, void and delete QuickBooks transactions, and create Stripe customers and subscriptions.",
+   "firstSeen": "2026-12-22"
   },
   {
    "id": "marketplace:windsor-ai-for-local-business",
@@ -40440,7 +40958,7 @@
    "id": "marketplace:windsor-ai-for-organic-traffic",
    "name": "Windsor.ai for Organic Traffic",
    "origin": "marketplace",
-   "description": "Rapporteer over organisch zoek- en websiteverkeer van Claude via Windsor.ai. Bekijk Google Search Console-klikken, vertoningen, CTR en positie per zoekopdracht en pagina, merk- en niet-merkzoekopdrachten, en klikken van de generatieve AI-functies van Google (AI-overzichten, AI-modus en Discover); GA4-sessies, betrokkenheid en belangrijke gebeurtenissen van organische zoek- en AI-assistenten per landingspagina; Bing-zoekprestaties van Bing Webmaster Tools; trefwoordrangschikkingen en backlinks van Semrush, Ahrefs, SE Ranking en",
+   "description": "Rapporteer over organisch zoek- en websiteverkeer van Claude via Windsor.ai. Bekijk GA4-sessies, betrokkenheid en belangrijke gebeurtenissen van organische zoek- en AI-assistenten per landingspagina; Google Search Console-klikken, vertoningen, CTR en positie per zoekopdracht en pagina, merk- en niet-merkzoekopdrachten, en klikken van de generatieve AI-functies van Google (AI-overzichten, AI-modus en Discover); Bing-zoekprestaties van Bing Webmaster Tools; Kernwebvitalen van PageSpeed Insights; en trefwoordrangschikkingen en backlinks",
    "category": "Design & media",
    "url": "https://claude.com/marketplace/plugins/windsor-ai-for-organic-traffic",
    "source": "https://github.com/windsor-ai/claude-windsor-organic-traffic-plugin",
@@ -40449,7 +40967,7 @@
    "maker": "Windsor.ai",
    "about": [],
    "firstSeen": "2026-12-22",
-   "descriptionOriginal": "Report on organic search and website traffic from Claude through Windsor.ai. See Google Search Console clicks, impressions, CTR and position by query and page, branded and non-branded queries, and clicks from Google's generative AI features (AI Overviews, AI Mode and Discover); GA4 sessions, engagement and key events from organic search and AI assistants by landing page; Bing search performance from Bing Webmaster Tools; keyword rankings and backlinks from Semrush, Ahrefs, SE Ranking and"
+   "descriptionOriginal": "Report on organic search and website traffic from Claude through Windsor.ai. See GA4 sessions, engagement and key events from organic search and AI assistants by landing page; Google Search Console clicks, impressions, CTR and position by query and page, branded and non-branded queries, and clicks from Google's generative AI features (AI Overviews, AI Mode and Discover); Bing search performance from Bing Webmaster Tools; Core Web Vitals from PageSpeed Insights; and keyword rankings and backlinks"
   },
   {
    "id": "marketplace:windsor-ai-for-paid-media",
@@ -41015,6 +41533,21 @@
    "about": [],
    "firstSeen": "2026-12-26",
    "descriptionOriginal": "Start a WordPress plugin, classic theme or block theme from the wpgenius starters (/wp-repo-standard:new), bring an existing plugin or theme repo up to the standard (/wp-repo-standard:adopt), review its security (/wp-repo-standard:security), or get it through WordPress.org review (/wp-repo-standard:submit): automatic versioned releases, a deploy switch, linked issues, a protected main and WordPress skills for Claude."
+  },
+  {
+   "id": "marketplace:wp-theme-design",
+   "name": "WP Theme Design",
+   "origin": "marketplace",
+   "description": "Beschrijf uw website en ontvang een thema voor WordPress als ZIP om te uploaden. Claude probeert het op een testsite en bekijkt de pagina's op een computer en een telefoon.",
+   "category": "Code review & testen",
+   "url": "https://claude.com/marketplace/plugins/wp-theme-design",
+   "source": "https://github.com/pagespool-com/pagespool/tree/fe41e844cadf08cf586413c7196d9787e06ddc34/plugins/pagespool-wp-theme-design",
+   "verified": true,
+   "installs": 0,
+   "maker": "Pagespool",
+   "about": [],
+   "firstSeen": "2027-01-01",
+   "descriptionOriginal": "Describe your website and get a theme for WordPress as a ZIP to upload. Claude tries it on a test site and looks at its pages on a computer and a phone."
   },
   {
    "id": "marketplace:wrike",
@@ -42316,12 +42849,13 @@
   "marketplace:leadfeeder-connector",
   "marketplace:mindmeister",
   "marketplace:survival-crafting-game-design",
-  "marketplace:rpg-game-design"
+  "marketplace:rpg-game-design",
+  "marketplace:cora"
  ],
- "updated": "2026-12-31T22:03:39.805665+00:00",
+ "updated": "2027-01-01T22:24:23.012117+00:00",
  "tonight": {
-  "date": "2026-12-31",
-  "id": "marketplace:rpg-game-design",
+  "date": "2027-01-01",
+  "id": "marketplace:cora",
   "text": [],
   "textOriginal": []
  }
